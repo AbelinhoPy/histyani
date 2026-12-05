@@ -3,7 +3,8 @@ import { Microscope, Brain, Clock, GitCompare, BookOpen, GraduationCap, Heart, S
 
 export default function Header({ activeTab, setActiveTab, stats }) {
   const tabs = [
-    { id: 'profe', label: 'Simulador Profe (UPE)', icon: Sparkles, badge: '66 Láminas' },
+    { id: 'final', label: 'Examen Final', icon: GraduationCap, badge: '407 Teórico' },
+    { id: 'profe', label: 'Simulador Profe', icon: Sparkles, badge: '66 Láminas' },
     { id: 'atlas', label: 'Atlas & Preparados', icon: Microscope, badge: 'Histology Guide' },
     { id: 'tutor', label: 'DeepTutor Yani', icon: Brain, badge: 'Socrático' },
     { id: 'campana', label: 'Simulador Campana', icon: Clock, badge: '60s' },

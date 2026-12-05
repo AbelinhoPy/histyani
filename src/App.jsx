@@ -6,11 +6,12 @@ import ExamSimulator from './components/ExamSimulator';
 import DuelsView from './components/DuelsView';
 import OfficialQuizView from './components/OfficialQuizView';
 import ProfesorSimulatorView from './components/ProfesorSimulatorView';
+import FinalExamView from './components/FinalExamView';
 import { SLIDES_DATA } from './data/slidesData';
 import { Heart, Sparkles, BookOpen, Microscope, Flame } from 'lucide-react';
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState('profe');
+  const [activeTab, setActiveTab] = useState('final');
   const [selectedSlideForTutor, setSelectedSlideForTutor] = useState(null);
   
   // Persisted bookmarks
@@ -77,6 +78,8 @@ export default function App() {
       <Header activeTab={activeTab} setActiveTab={setActiveTab} stats={stats} />
 
       <main className="flex-1 pb-16">
+        {activeTab === 'final' && <FinalExamView />}
+
         {activeTab === 'profe' && <ProfesorSimulatorView />}
 
         {activeTab === 'atlas' && (
