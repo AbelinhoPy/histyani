@@ -1,4 +1,4 @@
-// Banco Teórico Completo para el Examen Final de Histología y Embriología (407 preguntas · 20 unidades · 3 simulacros)
+// Banco Teórico Completo para el Examen Final de Histología y Embriología (431 preguntas · 21 unidades · 3 simulacros)
 export const FINAL_UNITS = [
   {
     "id": 1,
@@ -63,40 +63,45 @@ export const FINAL_UNITS = [
   {
     "id": 13,
     "title": "Tubo digestivo I y II",
-    "sources": "4. Sistema digestivo I.pdf, 5. Sistema digestivo II.pdf, Sistema Digestivo.pdf, CUESTIONARIO 2° PARCIAL 2026.pdf."
+    "sources": "4. Sistema digestivo I.pdf, 5. Sistema digestivo II.pdf, Sistema Digestivo.pdf, Histologia 2.docx.pdf, CUESTIONARIO 2° PARCIAL 2026.pdf."
   },
   {
     "id": 14,
-    "title": "Hígado, vesícula y páncreas",
+    "title": "Digestivo III — Intestinos, apéndice, recto y conducto anal",
     "sources": "6. Sistema digestivo III.pdf, Sistema Digestivo.pdf, CUESTIONARIO 2° PARCIAL 2026.pdf."
   },
   {
     "id": 15,
+    "title": "Glándulas anexas — Hígado, vesícula y páncreas",
+    "sources": "Sistema Digestivo.pdf, Atlas_Practico_Histologia_Yanina.pdf, 6. Sistema digestivo III.pdf, CUESTIONARIO 2° PARCIAL 2026.pdf."
+  },
+  {
+    "id": 16,
     "title": "Riñón y vías urinarias",
     "sources": "7. Sistema urinário l.pdf, Histologia 2.docx.pdf."
   },
   {
-    "id": 16,
+    "id": 17,
     "title": "Sistema endocrino",
     "sources": "8. Sistema Endocrino.pdf, Atlas_Practico_Histologia_Yanina.pdf, Histologia 3.docx.pdf."
   },
   {
-    "id": 17,
+    "id": 18,
     "title": "Sistema tegumentario",
     "sources": "9. Sistema tegumentario.pdf, Atlas_Practico_Histologia_Yanina.pdf, Histologia 2.docx.pdf."
   },
   {
-    "id": 18,
+    "id": 19,
     "title": "Aparato reproductor masculino",
     "sources": "10. Sistema genital masculino.pptx1.pdf, Atlas_Practico_Histologia_Yanina.pdf, Histologia 3.docx.pdf."
   },
   {
-    "id": 19,
+    "id": 20,
     "title": "Aparato reproductor femenino y placenta",
     "sources": "11. Sistema genital femenino.pdf, Histologia 3.docx.pdf, foliculos-ovaricos-y-desarrollo-embrionario-temprano-resumo.pdf."
   },
   {
-    "id": 20,
+    "id": 21,
     "title": "Ojo y oído",
     "sources": "12. Ojo.pdf, histologia-del-oido-y-globo-ocular-resumo.pdf."
   }
@@ -3914,8 +3919,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H248",
-    "unitId": 13,
-    "unitTitle": "Tubo digestivo I y II",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal",
     "type": "multiple",
     "prompt": "¿Qué glándulas submucosas marcan al duodeno?",
     "options": [
@@ -3995,8 +4000,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H251",
-    "unitId": 13,
-    "unitTitle": "Tubo digestivo I y II",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal",
     "type": "multiple",
     "prompt": "¿Qué elemento caracteriza un corte de colon normal?",
     "options": [
@@ -4022,8 +4027,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H252",
-    "unitId": 13,
-    "unitTitle": "Tubo digestivo I y II",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal",
     "type": "multiple",
     "prompt": "¿Qué célula del intestino delgado secreta defensinas y lisozima desde la base de las criptas?",
     "options": [
@@ -4049,8 +4054,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H253",
-    "unitId": 13,
-    "unitTitle": "Tubo digestivo I y II",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal",
     "type": "multiple",
     "prompt": "¿Dónde se agrupan prominentemente las placas de Peyer?",
     "options": [
@@ -4076,8 +4081,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H254",
-    "unitId": 13,
-    "unitTitle": "Tubo digestivo I y II",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal",
     "type": "multiple",
     "prompt": "¿Qué célula transporta antígenos de la luz al tejido linfoide subyacente?",
     "options": [
@@ -4103,24 +4108,24 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H255",
-    "unitId": 13,
-    "unitTitle": "Tubo digestivo I y II",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal",
     "type": "completar",
     "prompt": "La proyección de mucosa intestinal con eje de lámina propia se llama ______.",
     "answerText": "vellosidad"
   },
   {
     "id": "H256",
-    "unitId": 13,
-    "unitTitle": "Tubo digestivo I y II",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal",
     "type": "completar",
     "prompt": "El capilar linfático central de la vellosidad recibe el nombre de vaso ______.",
     "answerText": "quilífero o lacteal"
   },
   {
     "id": "H257",
-    "unitId": 13,
-    "unitTitle": "Tubo digestivo I y II",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal",
     "type": "completar",
     "prompt": "Las invaginaciones glandulares de la mucosa intestinal se llaman criptas de ______.",
     "answerText": "Lieberkühn"
@@ -4163,8 +4168,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H262",
-    "unitId": 13,
-    "unitTitle": "Tubo digestivo I y II",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal",
     "type": "vf",
     "prompt": "El colon normal presenta vellosidades semejantes a las del yeyuno.",
     "correctBool": false,
@@ -4191,8 +4196,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H265",
-    "unitId": 13,
-    "unitTitle": "Tubo digestivo I y II",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal",
     "type": "desarrollo",
     "prompt": "Diferenciá duodeno, yeyuno e íleon con un rasgo orientador para cada uno.",
     "answerText": "Duodeno: glándulas de Brunner. Yeyuno: pliegues circulares y vellosidades prominentes, sin un marcador glandular exclusivo. Íleon: vellosidades más cortas y placas de Peyer prominentes."
@@ -4215,8 +4220,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H268",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "multiple",
     "prompt": "¿Qué célula hepática almacena vitamina A en condiciones normales?",
     "options": [
@@ -4242,8 +4247,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H269",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "multiple",
     "prompt": "¿Qué célula funciona como macrófago residente del sinusoide hepático?",
     "options": [
@@ -4269,8 +4274,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H270",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "multiple",
     "prompt": "¿Qué estructura separa el endotelio sinusoidal del hepatocito?",
     "options": [
@@ -4296,8 +4301,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H271",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "multiple",
     "prompt": "¿Qué marca el centro del lobulillo hepático clásico?",
     "options": [
@@ -4323,8 +4328,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H272",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "multiple",
     "prompt": "¿Qué célula señala el comienzo del sistema de conductos pancreáticos dentro del acino?",
     "options": [
@@ -4350,8 +4355,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H273",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "multiple",
     "prompt": "¿Qué tipo celular del islote segrega insulina?",
     "options": [
@@ -4377,8 +4382,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H274",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "multiple",
     "prompt": "¿Qué epitelio reviste la vesícula biliar y favorece la concentración de la bilis?",
     "options": [
@@ -4404,48 +4409,48 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H275",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "completar",
     "prompt": "Los pequeños canales de bilis entre hepatocitos adyacentes se llaman ______ biliares.",
     "answerText": "canalículos"
   },
   {
     "id": "H276",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "completar",
     "prompt": "En la organización acinar del hígado, la zona ______ es la más cercana al aporte vascular portal.",
     "answerText": "1 o periportal"
   },
   {
     "id": "H277",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "completar",
     "prompt": "Las células ______ del islote pancreático producen glucagón.",
     "answerText": "alfa"
   },
   {
     "id": "H278",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "completar",
     "prompt": "Las células delta pancreáticas producen ______.",
     "answerText": "somatostatina"
   },
   {
     "id": "H279",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "completar",
     "prompt": "La secreción rica en bicarbonato del páncreas proviene sobre todo de su epitelio ______.",
     "answerText": "ductal"
   },
   {
     "id": "H280",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "vf",
     "prompt": "En el lobulillo clásico, sangre y bilis circulan en el mismo sentido.",
     "correctBool": false,
@@ -4454,8 +4459,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H281",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "vf",
     "prompt": "La vesícula biliar normal tiene muscular de la mucosa y submucosa bien definidas.",
     "correctBool": false,
@@ -4464,8 +4469,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H282",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "vf",
     "prompt": "Los acinos del páncreas exocrino muestran gránulos apicales de zimógeno.",
     "correctBool": true,
@@ -4474,8 +4479,8 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H283",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "vf",
     "prompt": "La zona 3 del acino hepático suele ser más vulnerable a hipoxia.",
     "correctBool": true,
@@ -4484,39 +4489,39 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H284",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "desarrollo",
     "prompt": "Nombrá los tres componentes de una tríada portal clásica.",
     "answerText": "Rama de vena porta, rama de arteria hepática y conducto biliar. El espacio portal también puede incluir linfáticos y nervios."
   },
   {
     "id": "H285",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "desarrollo",
     "prompt": "Compará un islote pancreático con un acino exocrino.",
     "answerText": "El islote es más claro, tiene cordones endocrinos y capilares y libera hormonas a sangre. El acino dispone células serosas alrededor de una luz conectada al sistema ductal."
   },
   {
     "id": "H286",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "desarrollo",
     "prompt": "Explicá cómo concentra la bilis la vesícula biliar.",
     "answerText": "El epitelio absortivo reabsorbe agua y electrolitos. La bilis residual concentra sus componentes orgánicos."
   },
   {
     "id": "H287",
-    "unitId": 14,
-    "unitTitle": "Hígado, vesícula y páncreas",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas",
     "type": "desarrollo",
     "prompt": "Seguí la bilis desde un hepatocito hasta un conducto de un espacio porta.",
     "answerText": "Sale hacia canalículos entre hepatocitos. Pasa a conductos de Hering y luego a conductos biliares interlobulillares en espacios porta."
   },
   {
     "id": "H288",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "multiple",
     "prompt": "¿Qué célula forma la hoja visceral de la cápsula de Bowman?",
@@ -4543,7 +4548,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H289",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "multiple",
     "prompt": "¿Qué segmento presenta un borde en cepillo prominente?",
@@ -4570,7 +4575,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H290",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "multiple",
     "prompt": "¿Qué epitelio reviste el uréter?",
@@ -4597,7 +4602,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H291",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "multiple",
     "prompt": "¿Qué célula del colector inserta acuaporina 2 en respuesta a ADH?",
@@ -4624,7 +4629,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H292",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "multiple",
     "prompt": "¿Qué nefronas tienen asas largas que descienden profundamente en la médula?",
@@ -4651,7 +4656,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H293",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "multiple",
     "prompt": "¿Qué segmento contribuye al gradiente medular mediante reabsorción de sales y baja permeabilidad al agua?",
@@ -4678,7 +4683,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H294",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "multiple",
     "prompt": "¿Qué célula intercalada secreta protones en la luz tubular durante la regulación ácido-base?",
@@ -4705,7 +4710,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H295",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "completar",
     "prompt": "Las prolongaciones terminales de los podocitos se llaman ______.",
@@ -4713,7 +4718,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H296",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "completar",
     "prompt": "La proteína clave del diafragma de la hendidura de filtración se llama ______.",
@@ -4721,7 +4726,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H297",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "completar",
     "prompt": "El corpúsculo renal se encuentra en la ______ renal.",
@@ -4729,7 +4734,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H298",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "completar",
     "prompt": "Las células superficiales grandes del urotelio se denominan células en ______.",
@@ -4737,7 +4742,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H299",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "completar",
     "prompt": "La red de vasos rectos asociada a nefronas profundas se conoce como ______.",
@@ -4745,7 +4750,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H300",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "vf",
     "prompt": "La médula renal normal contiene numerosos corpúsculos renales.",
@@ -4755,7 +4760,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H301",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "vf",
     "prompt": "Los túbulos proximales tienen luz frecuentemente irregular o borrosa en corte por su borde en cepillo.",
@@ -4765,7 +4770,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H302",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "vf",
     "prompt": "La rama descendente delgada suele ser relativamente permeable al agua.",
@@ -4775,7 +4780,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H303",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "vf",
     "prompt": "Las células mesangiales intraglomerulares sostienen asas capilares y pueden retirar material de la matriz.",
@@ -4785,7 +4790,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H304",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "desarrollo",
     "prompt": "Enumerá los componentes de la barrera de filtración glomerular desde la sangre.",
@@ -4793,7 +4798,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H305",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "desarrollo",
     "prompt": "Compará túbulo proximal y distal en un corte descrito verbalmente.",
@@ -4801,7 +4806,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H306",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "desarrollo",
     "prompt": "Distinguí multiplicador e intercambiador a contracorriente en el riñón.",
@@ -4809,7 +4814,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H307",
-    "unitId": 15,
+    "unitId": 16,
     "unitTitle": "Riñón y vías urinarias",
     "type": "desarrollo",
     "prompt": "¿Cómo permite el urotelio que la vejiga se distienda conservando una barrera?",
@@ -4817,7 +4822,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H308",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "multiple",
     "prompt": "¿Qué células foliculares de la tiroides forman y secretan T3 y T4?",
@@ -4844,7 +4849,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H309",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "multiple",
     "prompt": "¿Dónde se acumula extracelularmente tiroglobulina?",
@@ -4871,7 +4876,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H310",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "multiple",
     "prompt": "¿Qué célula sintetiza calcitonina?",
@@ -4898,7 +4903,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H311",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "multiple",
     "prompt": "¿Qué célula de paratiroides secreta PTH?",
@@ -4925,7 +4930,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H312",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "multiple",
     "prompt": "¿Qué zona suprarrenal secreta principalmente cortisol?",
@@ -4952,7 +4957,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H313",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "multiple",
     "prompt": "¿Cuál es la principal población secretora de catecolaminas en médula suprarrenal?",
@@ -4979,7 +4984,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H314",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "multiple",
     "prompt": "¿Qué célula adenohipofisaria produce GH?",
@@ -5006,7 +5011,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H315",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "completar",
     "prompt": "La zona ______ suprarrenal produce principalmente andrógenos como DHEA.",
@@ -5014,7 +5019,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H316",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "completar",
     "prompt": "Los acúmulos neurosecretores visibles en neurohipófisis se llaman cuerpos de ______.",
@@ -5022,7 +5027,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H317",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "completar",
     "prompt": "Las células gliales de sostén de la neurohipófisis se denominan ______.",
@@ -5030,7 +5035,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H318",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "completar",
     "prompt": "El sistema vascular que lleva factores hipotalámicos a la adenohipófisis es el sistema ______ hipofisario.",
@@ -5038,7 +5043,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H319",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "completar",
     "prompt": "La glándula pineal secreta ______.",
@@ -5046,7 +5051,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H320",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "vf",
     "prompt": "La neurohipófisis sintetiza por sí misma oxitocina y vasopresina.",
@@ -5056,7 +5061,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H321",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "vf",
     "prompt": "La zona fasciculada presenta cordones de células con abundantes gotas lipídicas.",
@@ -5066,7 +5071,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H322",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "vf",
     "prompt": "La médula suprarrenal recibe fibras simpáticas preganglionares.",
@@ -5076,7 +5081,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H323",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "vf",
     "prompt": "La TSH procedente de hipófisis actúa sobre las células foliculares tiroideas.",
@@ -5086,7 +5091,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H324",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "desarrollo",
     "prompt": "Ordená las capas de la suprarrenal y asigná una secreción dominante a cada región.",
@@ -5094,7 +5099,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H325",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "desarrollo",
     "prompt": "Compará adenohipófisis y neurohipófisis según tejido y modo de regulación.",
@@ -5102,7 +5107,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H326",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "desarrollo",
     "prompt": "Diferenciá histológicamente la tiroides de la paratiroides.",
@@ -5110,7 +5115,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H327",
-    "unitId": 16,
+    "unitId": 17,
     "unitTitle": "Sistema endocrino",
     "type": "desarrollo",
     "prompt": "Explicá por qué una glándula endocrina suele estar bien vascularizada.",
@@ -5118,7 +5123,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H328",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "multiple",
     "prompt": "¿Qué capa epidérmica es la más mitóticamente activa?",
@@ -5145,7 +5150,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H329",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "multiple",
     "prompt": "¿Qué estrato se distingue bien en piel gruesa y se ubica entre granuloso y córneo?",
@@ -5172,7 +5177,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H330",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "multiple",
     "prompt": "¿Qué célula produce melanina?",
@@ -5199,7 +5204,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H331",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "multiple",
     "prompt": "¿Qué célula epidérmica participa en presentación de antígenos?",
@@ -5226,7 +5231,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H332",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "multiple",
     "prompt": "¿Qué glándula de la piel libera sebo con un mecanismo holocrino?",
@@ -5253,7 +5258,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H333",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "multiple",
     "prompt": "¿Qué glándula se abre generalmente de modo directo a la superficie y participa en termorregulación?",
@@ -5280,7 +5285,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H334",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "multiple",
     "prompt": "¿Qué receptor lamelado profundo percibe vibración de alta frecuencia y presión profunda?",
@@ -5307,7 +5312,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H335",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "completar",
     "prompt": "Las células táctiles basales asociadas a terminaciones nerviosas se llaman células de ______.",
@@ -5315,7 +5320,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H336",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "completar",
     "prompt": "La dermis superficial de conectivo laxo es la capa ______.",
@@ -5323,7 +5328,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H337",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "completar",
     "prompt": "La dermis profunda de conectivo denso irregular es la capa ______.",
@@ -5331,7 +5336,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H338",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "completar",
     "prompt": "El músculo liso unido al folículo piloso se denomina ______ del pelo.",
@@ -5339,7 +5344,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H339",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "completar",
     "prompt": "Los gránulos basófilos conspicuos del estrato granuloso contienen ______.",
@@ -5347,7 +5352,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H340",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "vf",
     "prompt": "La piel gruesa de palmas y plantas tiene folículos pilosos abundantes.",
@@ -5357,7 +5362,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H341",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "vf",
     "prompt": "Los melanocitos transfieren melanosomas a queratinocitos.",
@@ -5367,7 +5372,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H342",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "vf",
     "prompt": "La epidermis se nutre mediante sus propios vasos.",
@@ -5377,7 +5382,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H343",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "vf",
     "prompt": "Los corpúsculos de Meissner se ubican en papilas dérmicas de piel glabra.",
@@ -5387,7 +5392,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H344",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "desarrollo",
     "prompt": "Ordená las capas epidérmicas de la piel gruesa desde la profundidad hacia la superficie.",
@@ -5395,7 +5400,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H345",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "desarrollo",
     "prompt": "Explicá por qué el estrato espinoso tiene un aspecto de puentes entre células.",
@@ -5403,7 +5408,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H346",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "desarrollo",
     "prompt": "Compará conducto y porción secretora de una glándula ecrina.",
@@ -5411,7 +5416,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H347",
-    "unitId": 17,
+    "unitId": 18,
     "unitTitle": "Sistema tegumentario",
     "type": "desarrollo",
     "prompt": "Contrastá apocrinas axilares y ecrinas por desembocadura, luz y distribución.",
@@ -5419,7 +5424,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H348",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "multiple",
     "prompt": "¿Qué células producen testosterona en el intersticio testicular?",
@@ -5446,7 +5451,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H349",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "multiple",
     "prompt": "¿Qué unión establece la barrera hematotesticular?",
@@ -5473,7 +5478,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H350",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "multiple",
     "prompt": "¿Qué epitelio reviste el conducto epididimario?",
@@ -5500,7 +5505,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H351",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "multiple",
     "prompt": "¿Qué glándula aporta secreción rica en fructosa?",
@@ -5527,7 +5532,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H352",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "multiple",
     "prompt": "¿Dónde suelen observarse cuerpos amiláceos en el aparato genital masculino?",
@@ -5554,7 +5559,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H353",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "multiple",
     "prompt": "¿Qué estructura destaca por una pared muscular muy gruesa y luz irregular pequeña?",
@@ -5581,7 +5586,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H354",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "multiple",
     "prompt": "¿En qué célula comienza la meiosis I del linaje germinal masculino?",
@@ -5608,7 +5613,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H355",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "completar",
     "prompt": "La conversión de espermátidas en espermatozoides se llama ______.",
@@ -5616,7 +5621,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H356",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "completar",
     "prompt": "La liberación de espermatozoides hacia la luz seminífera se denomina ______.",
@@ -5624,7 +5629,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H357",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "completar",
     "prompt": "El orgánulo de la cabeza espermática derivado del Golgi se llama ______.",
@@ -5632,7 +5637,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H358",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "completar",
     "prompt": "La hormona hipofisaria que estimula a Leydig en el adulto es ______.",
@@ -5640,7 +5645,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H359",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "completar",
     "prompt": "Las células de Sertoli producen ______ B, relacionada con retroalimentación de FSH.",
@@ -5648,7 +5653,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H360",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "vf",
     "prompt": "Las espermatogonias se ubican cerca de la membrana basal seminífera.",
@@ -5658,7 +5663,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H361",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "vf",
     "prompt": "Durante la espermiogénesis hay una nueva ronda de meiosis.",
@@ -5668,7 +5673,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H362",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "vf",
     "prompt": "Los conductillos eferentes pueden presentar luz ondulada por alternancia de células altas ciliadas y bajas absortivas.",
@@ -5678,7 +5683,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H363",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "vf",
     "prompt": "Los espermatozoides adquieren motilidad progresiva durante el tránsito epididimario.",
@@ -5688,7 +5693,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H364",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "desarrollo",
     "prompt": "Ordená la salida desde los túbulos seminíferos hasta el deferente.",
@@ -5696,7 +5701,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H365",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "desarrollo",
     "prompt": "Contrastá Sertoli y Leydig por ubicación y funciones.",
@@ -5704,7 +5709,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H366",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "desarrollo",
     "prompt": "Enumerá cambios de una espermátida durante la espermiogénesis.",
@@ -5712,7 +5717,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H367",
-    "unitId": 18,
+    "unitId": 19,
     "unitTitle": "Aparato reproductor masculino",
     "type": "desarrollo",
     "prompt": "Compará histológicamente vesícula seminal y próstata.",
@@ -5720,7 +5725,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H368",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "multiple",
     "prompt": "¿En qué zona ovárica se localizan principalmente los folículos?",
@@ -5747,7 +5752,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H369",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "multiple",
     "prompt": "¿Qué epitelio predomina en vagina?",
@@ -5774,7 +5779,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H370",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "multiple",
     "prompt": "¿Qué revestimiento predomina en endocérvix?",
@@ -5801,7 +5806,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H371",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "multiple",
     "prompt": "¿Qué célula ayuda a desplazar el contenido por la trompa uterina mediante batido apical?",
@@ -5828,7 +5833,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H372",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "multiple",
     "prompt": "¿Cómo se llama la capa muscular gruesa del útero?",
@@ -5855,7 +5860,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H373",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "multiple",
     "prompt": "¿Qué células se contraen y favorecen la eyección de leche?",
@@ -5882,7 +5887,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H374",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "multiple",
     "prompt": "¿Qué distingue una vellosidad coriónica terciaria de una secundaria?",
@@ -5909,7 +5914,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H375",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "completar",
     "prompt": "Las glándulas mamarias desembocan hacia el pezón a través de conductos ______.",
@@ -5917,7 +5922,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H376",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "completar",
     "prompt": "La hormona que estimula principalmente la eyección láctea es la ______.",
@@ -5925,7 +5930,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H377",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "completar",
     "prompt": "La zona en la que se encuentran el epitelio escamoso y el glandular del cuello es la unión ______.",
@@ -5933,7 +5938,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H378",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "completar",
     "prompt": "La decidua situada por debajo del sitio de implantación se llama decidua ______.",
@@ -5941,7 +5946,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H379",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "completar",
     "prompt": "La capa serosa externa del útero, donde la recubre el peritoneo, se llama ______.",
@@ -5949,7 +5954,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H380",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "vf",
     "prompt": "La vagina normal tiene glándulas en su propia mucosa.",
@@ -5959,7 +5964,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H381",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "vf",
     "prompt": "En lactancia, la glándula mamaria muestra un mayor desarrollo lobuloalveolar.",
@@ -5969,7 +5974,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H382",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "vf",
     "prompt": "El endometrio presenta glándulas tubulares enclavadas en un estroma especializado.",
@@ -5979,7 +5984,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H383",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "vf",
     "prompt": "En condiciones normales, sangre materna y fetal circulan libremente por los mismos vasos placentarios.",
@@ -5989,7 +5994,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H384",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "desarrollo",
     "prompt": "Describí el revestimiento de la trompa uterina y las dos poblaciones celulares principales.",
@@ -5997,7 +6002,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H385",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "desarrollo",
     "prompt": "Compará cuello uterino y vagina según su epitelio y producción de moco.",
@@ -6005,7 +6010,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H386",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "desarrollo",
     "prompt": "Diferenciá en la placenta la porción fetal de la materna.",
@@ -6013,7 +6018,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H387",
-    "unitId": 19,
+    "unitId": 20,
     "unitTitle": "Aparato reproductor femenino y placenta",
     "type": "desarrollo",
     "prompt": "Explicá cómo cambian las vellosidades coriónicas primarias, secundarias y terciarias.",
@@ -6021,7 +6026,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H388",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "multiple",
     "prompt": "¿Qué componente ocular aporta la mayor parte del poder refractivo en condiciones normales?",
@@ -6048,7 +6053,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H389",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "multiple",
     "prompt": "¿Qué fotorreceptor se especializa en visión tenue sin discriminación cromática?",
@@ -6075,7 +6080,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H390",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "multiple",
     "prompt": "¿Qué región de la retina se especializa en máxima agudeza visual?",
@@ -6102,7 +6107,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H391",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "multiple",
     "prompt": "¿Dónde se ubica el órgano de Corti?",
@@ -6129,7 +6134,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H392",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "multiple",
     "prompt": "¿Qué epitelio especializado produce endolinfa en el conducto coclear?",
@@ -6156,7 +6161,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H393",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "multiple",
     "prompt": "¿Qué estructura vestibular registra aceleración angular mediante una cúpula?",
@@ -6183,7 +6188,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H394",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "multiple",
     "prompt": "¿En qué cámara se encuentra la endolinfa de la cóclea?",
@@ -6210,7 +6215,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H395",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "completar",
     "prompt": "La membrana basal del endotelio corneal se llama membrana de ______.",
@@ -6218,7 +6223,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H396",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "completar",
     "prompt": "La capa pigmentada y vascular entre esclera y retina se llama ______.",
@@ -6226,7 +6231,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H397",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "completar",
     "prompt": "Las estructuras cristalinas sobre las máculas vestibulares se llaman ______.",
@@ -6234,7 +6239,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H398",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "completar",
     "prompt": "La endolinfa es relativamente rica en ______.",
@@ -6242,7 +6247,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H399",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "completar",
     "prompt": "El humor acuoso se produce principalmente en los procesos ______.",
@@ -6250,7 +6255,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H400",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "vf",
     "prompt": "La córnea normal es avascular.",
@@ -6260,7 +6265,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H401",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "vf",
     "prompt": "El disco óptico contiene conos de alta densidad.",
@@ -6270,7 +6275,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H402",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "vf",
     "prompt": "Las células ciliadas externas contribuyen a amplificar el movimiento de la membrana basilar.",
@@ -6280,7 +6285,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H403",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "vf",
     "prompt": "Utrículo y sáculo detectan aceleraciones lineales y posición de la cabeza respecto de la gravedad.",
@@ -6290,7 +6295,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H404",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "desarrollo",
     "prompt": "Enumerá las capas clásicas de la córnea desde la superficie.",
@@ -6298,7 +6303,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H405",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "desarrollo",
     "prompt": "Seguí el humor acuoso desde su formación hasta la salida convencional.",
@@ -6306,7 +6311,7 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H406",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "desarrollo",
     "prompt": "Ordená la vía de transmisión mecánica del oído desde el tímpano a la cóclea.",
@@ -6314,10 +6319,348 @@ export const FINAL_QUESTIONS = [
   },
   {
     "id": "H407",
-    "unitId": 20,
+    "unitId": 21,
     "unitTitle": "Ojo y oído",
     "type": "desarrollo",
     "prompt": "Explicá por qué la base y el ápex de la cóclea responden a frecuencias distintas.",
     "answerText": "La base de la membrana basilar es más rígida y responde mejor a frecuencias altas. Hacia el ápex es más flexible y responde a frecuencias bajas."
+  },
+  {
+    "id": "H408",
+    "type": "multiple",
+    "prompt": "¿Qué capas forman el eje de los pliegues circulares del intestino delgado?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Solo epitelio"
+      },
+      {
+        "key": "B",
+        "text": "Mucosa y submucosa"
+      },
+      {
+        "key": "C",
+        "text": "Muscular externa y serosa"
+      },
+      {
+        "key": "D",
+        "text": "Solo muscular de la mucosa"
+      }
+    ],
+    "correctOption": "B",
+    "answerText": "Mucosa y submucosa",
+    "explanation": "El pliegue circular incluye mucosa y submucosa. La vellosidad tiene un eje de lámina propia.",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal"
+  },
+  {
+    "id": "H409",
+    "type": "desarrollo",
+    "prompt": "Compará pliegue circular, vellosidad, microvellosidad y cripta según nivel de organización y dirección de su relieve.",
+    "answerText": "El pliegue circular es un relieve macroscópico de mucosa y submucosa. La vellosidad es una proyección de mucosa con eje de lámina propia. La microvellosidad es una proyección apical de la membrana celular. La cripta es una invaginación epitelial glandular en la mucosa.",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal"
+  },
+  {
+    "id": "H410",
+    "type": "completar",
+    "prompt": "Las células absortivas intestinales presentan microvellosidades apicales que en conjunto forman la ______.",
+    "answerText": "Chapa estriada o borde estriado",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal"
+  },
+  {
+    "id": "H411",
+    "type": "multiple",
+    "prompt": "¿Qué rasgo diferencia al apéndice del colon típico?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vellosidades anchas y glándulas de Brunner"
+      },
+      {
+        "key": "B",
+        "text": "Glándulas fúndicas con células principales"
+      },
+      {
+        "key": "C",
+        "text": "Nódulos linfoides prominentes y capa longitudinal externa sin tenias"
+      },
+      {
+        "key": "D",
+        "text": "Epitelio escamoso queratinizado en toda la mucosa"
+      }
+    ],
+    "correctOption": "C",
+    "answerText": "Nódulos linfoides prominentes y capa longitudinal externa sin tenias",
+    "explanation": "El apéndice tiene abundante tejido linfoide y su capa longitudinal externa no forma tenias.",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal"
+  },
+  {
+    "id": "H412",
+    "type": "completar",
+    "prompt": "Las tres bandas de músculo longitudinal externo del colon se llaman ______.",
+    "answerText": "Tenias del colon o tenias cólicas",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal"
+  },
+  {
+    "id": "H413",
+    "type": "vf",
+    "prompt": "El intestino delgado y el colon cuentan con células progenitoras en las criptas. Justificá.",
+    "correctBool": true,
+    "explanation": "Las células troncales o progenitoras de las criptas sostienen la renovación del epitelio en ambos segmentos.",
+    "answerText": "Verdadero. Las células troncales o progenitoras de las criptas sostienen la renovación del epitelio en ambos segmentos.",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal"
+  },
+  {
+    "id": "H414",
+    "type": "desarrollo",
+    "prompt": "¿Cómo cambia el epitelio desde la mucosa rectal hasta la piel perianal?",
+    "answerText": "La región superior conserva epitelio cilíndrico de tipo colorrectal. Sigue una región de transición con fenotipos variables, luego epitelio plano estratificado no queratinizado, que pasa a queratinizado hacia la piel perianal.",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal"
+  },
+  {
+    "id": "H415",
+    "type": "multiple",
+    "prompt": "¿Qué combinación describe a los esfínteres anales?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Interno estriado y externo liso"
+      },
+      {
+        "key": "B",
+        "text": "Ambos estriados"
+      },
+      {
+        "key": "C",
+        "text": "Ambos lisos"
+      },
+      {
+        "key": "D",
+        "text": "Interno liso y externo estriado"
+      }
+    ],
+    "correctOption": "D",
+    "answerText": "Interno liso y externo estriado",
+    "explanation": "El interno es un engrosamiento de músculo liso circular. El externo es músculo estriado esquelético.",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal"
+  },
+  {
+    "id": "H416",
+    "type": "completar",
+    "prompt": "Los pliegues longitudinales de la parte superior del conducto anal se llaman ______.",
+    "answerText": "Columnas anales o columnas de Morgagni",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal"
+  },
+  {
+    "id": "H417",
+    "type": "desarrollo",
+    "prompt": "Compará colon y recto por la organización de su músculo longitudinal externo.",
+    "answerText": "En el colon, la capa longitudinal externa está concentrada principalmente en tres tenias. Hacia el recto, estas se expanden y se continúan como una capa longitudinal distribuida alrededor de la pared.",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal"
+  },
+  {
+    "id": "H418",
+    "type": "multiple",
+    "prompt": "¿Qué célula enteroendocrina duodenal libera secretina cuando llega quimo ácido?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Célula S"
+      },
+      {
+        "key": "B",
+        "text": "Célula G"
+      },
+      {
+        "key": "C",
+        "text": "Célula D"
+      },
+      {
+        "key": "D",
+        "text": "Célula de Paneth"
+      }
+    ],
+    "correctOption": "A",
+    "answerText": "Célula S",
+    "explanation": "Las células S responden al ácido luminal y liberan secretina, que favorece la secreción ductal de bicarbonato.",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal"
+  },
+  {
+    "id": "H419",
+    "type": "desarrollo",
+    "prompt": "Compará la acción típica de secretina y colecistoquinina sobre páncreas y vías biliares.",
+    "answerText": "La secretina estimula sobre todo la secreción rica en bicarbonato del sistema ductal pancreático. La colecistoquinina favorece la secreción de enzimas por los acinos pancreáticos y la contracción de la vesícula biliar.",
+    "unitId": 14,
+    "unitTitle": "Digestivo III — Intestinos, apéndice, recto y conducto anal"
+  },
+  {
+    "id": "H420",
+    "type": "multiple",
+    "prompt": "¿Qué glándula salival mayor es mixta con predominio seroso?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sublingual"
+      },
+      {
+        "key": "B",
+        "text": "Submandibular"
+      },
+      {
+        "key": "C",
+        "text": "Parótida"
+      },
+      {
+        "key": "D",
+        "text": "De von Ebner"
+      }
+    ],
+    "correctOption": "B",
+    "answerText": "Submandibular",
+    "explanation": "La submandibular es mixta con predominio seroso. La parótida es esencialmente serosa y la sublingual tiene predominio mucoso.",
+    "unitId": 13,
+    "unitTitle": "Tubo digestivo I y II"
+  },
+  {
+    "id": "H421",
+    "type": "completar",
+    "prompt": "Los ______ producen esmalte y los ______ producen dentina.",
+    "answerText": "Ameloblastos y odontoblastos, respectivamente",
+    "unitId": 13,
+    "unitTitle": "Tubo digestivo I y II"
+  },
+  {
+    "id": "H422",
+    "type": "desarrollo",
+    "prompt": "Compará esmalte, dentina y cemento por ubicación y función. Indicá dónde se encuentra la pulpa dental.",
+    "answerText": "El esmalte cubre y protege la corona. La dentina constituye gran parte del cuerpo del diente y rodea su cavidad pulpar. El cemento recubre la raíz y recibe fibras del ligamento periodontal. La pulpa es el conectivo vascularizado e inervado de la cavidad central y el conducto radicular.",
+    "unitId": 13,
+    "unitTitle": "Tubo digestivo I y II"
+  },
+  {
+    "id": "H423",
+    "type": "vf",
+    "prompt": "La mucosa masticatoria incluye típicamente encía y paladar duro. Justificá.",
+    "correctBool": true,
+    "explanation": "La encía y el paladar duro resisten la fricción durante la masticación y presentan habitualmente un epitelio queratinizado o paraqueratinizado.",
+    "answerText": "Verdadero. La encía y el paladar duro resisten la fricción durante la masticación y presentan habitualmente un epitelio queratinizado o paraqueratinizado.",
+    "unitId": 13,
+    "unitTitle": "Tubo digestivo I y II"
+  },
+  {
+    "id": "H424",
+    "type": "desarrollo",
+    "prompt": "Diferenciá glándulas esofágicas propiamente dichas y glándulas esofágicas cardiales por su localización en la pared.",
+    "answerText": "Las glándulas esofágicas propiamente dichas están en la submucosa. Las cardiales esofágicas se ubican en la lámina propia, principalmente cerca de la unión gastroesofágica.",
+    "unitId": 13,
+    "unitTitle": "Tubo digestivo I y II"
+  },
+  {
+    "id": "H425",
+    "type": "multiple",
+    "prompt": "¿Qué región gástrica tiene típicamente fositas profundas y glándulas predominantemente mucosas con células G?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fondo"
+      },
+      {
+        "key": "B",
+        "text": "Cuerpo"
+      },
+      {
+        "key": "C",
+        "text": "Región pilórica"
+      },
+      {
+        "key": "D",
+        "text": "Unión esofágica escamosa"
+      }
+    ],
+    "correctOption": "C",
+    "answerText": "Región pilórica",
+    "explanation": "En la región pilórica, las fositas son profundas y se abren a glándulas mucosas donde se encuentran células G productoras de gastrina.",
+    "unitId": 13,
+    "unitTitle": "Tubo digestivo I y II"
+  },
+  {
+    "id": "H426",
+    "type": "desarrollo",
+    "prompt": "Compará lobulillo hepático clásico, lobulillo portal y acino hepático. ¿Qué aspecto funcional resalta cada modelo?",
+    "answerText": "El lobulillo clásico se organiza en torno a una vena central y resalta el drenaje sanguíneo. El portal se organiza en torno a un conducto biliar y resalta el drenaje de bilis. El acino destaca los gradientes de perfusión y las zonas 1 a 3.",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas"
+  },
+  {
+    "id": "H427",
+    "type": "completar",
+    "prompt": "En el páncreas exocrino, el sistema ductal comienza en el conducto ______, cuyas células iniciales visibles dentro del acino se denominan centroacinares.",
+    "answerText": "Intercalar",
+    "unitId": 15,
+    "unitTitle": "Glándulas anexas — Hígado, vesícula y páncreas"
+  },
+  {
+    "id": "H428",
+    "type": "multiple",
+    "prompt": "¿Dónde se sitúan los somas de las células de Purkinje del cerebelo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "En toda la capa molecular"
+      },
+      {
+        "key": "B",
+        "text": "En una hilera entre las capas molecular y granulosa"
+      },
+      {
+        "key": "C",
+        "text": "En el centro de la sustancia blanca"
+      },
+      {
+        "key": "D",
+        "text": "Dentro de la capa granulosa profunda"
+      }
+    ],
+    "correctOption": "B",
+    "answerText": "En una hilera entre las capas molecular y granulosa",
+    "explanation": "Forman la capa de Purkinje, entre la molecular y la granulosa.",
+    "unitId": 2,
+    "unitTitle": "Neurona y tejido nervioso"
+  },
+  {
+    "id": "H429",
+    "type": "completar",
+    "prompt": "La capa más superficial de la corteza cerebelosa es la ______ y la más profunda de sus tres capas es la ______.",
+    "answerText": "Molecular y granulosa, respectivamente",
+    "unitId": 2,
+    "unitTitle": "Neurona y tejido nervioso"
+  },
+  {
+    "id": "H430",
+    "type": "desarrollo",
+    "prompt": "Compará la distribución de sustancia gris y blanca en médula espinal y cerebelo.",
+    "answerText": "En médula espinal, la sustancia gris es central y se organiza en astas, con sustancia blanca periférica. En cerebelo, la corteza de sustancia gris es periférica y rodea la sustancia blanca central, donde también hay núcleos profundos.",
+    "unitId": 2,
+    "unitTitle": "Neurona y tejido nervioso"
+  },
+  {
+    "id": "H431",
+    "type": "vf",
+    "prompt": "Las células ependimarias revisten los ventrículos y el conducto central de la médula espinal. Justificá.",
+    "correctBool": true,
+    "explanation": "El epéndimo tapiza las cavidades ventriculares y el conducto central. Sus células suelen presentar cilios y microvellosidades en su superficie apical.",
+    "answerText": "Verdadero. El epéndimo tapiza las cavidades ventriculares y el conducto central. Sus células suelen presentar cilios y microvellosidades en su superficie apical.",
+    "unitId": 2,
+    "unitTitle": "Neurona y tejido nervioso"
   }
 ];

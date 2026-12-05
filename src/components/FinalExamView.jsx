@@ -27,16 +27,17 @@ function normalizeText(str) {
 function checkCompletarMatch(userVal, expectedRaw) {
   const userNorm = normalizeText(userVal);
   if (!userNorm) return false;
+  const cleanedExpected = String(expectedRaw || '').replace(/,?\s*respectivamente\.?$/i, '');
   // Split alternatives like "hCG o gonadotropina coriónica humana" or "1 o periportal"
-  const variants = expectedRaw
+  const variants = cleanedExpected
     .split(/\s+o\s+/)
     .map(v => normalizeText(v))
     .filter(Boolean);
-  variants.push(normalizeText(expectedRaw));
+  variants.push(normalizeText(cleanedExpected));
 
   return variants.some(v => {
     if (v === userNorm) return true;
-    // Allow matching when both words match regardless of "e"/"y" order like "epiblasto e hipoblasto"
+    // Allow matching multi-word answers regardless of connector order (e.g. "epiblasto e hipoblasto" / "ameloblastos, odontoblastos")
     const vTokens = v.split(' ').filter(t => t.length > 1 && t !== 'y' && t !== 'e' && t !== 'de' && t !== 'la' && t !== 'el');
     const uTokens = userNorm.split(' ').filter(t => t.length > 1 && t !== 'y' && t !== 'e' && t !== 'de' && t !== 'la' && t !== 'el');
     if (vTokens.length >= 2 && vTokens.length === uTokens.length) {
@@ -207,6 +208,11 @@ export default function FinalExamView() {
   // Global stats
   const totalMastered = Object.values(progress).filter(v => v === 'correct').length;
   const totalWrong = Object.values(progress).filter(v => v === 'wrong').length;
+  const typeCounts = useMemo(() => {
+    const c = { multiple: 0, completar: 0, vf: 0, desarrollo: 0 };
+    FINAL_QUESTIONS.forEach(q => { c[q.type] = (c[q.type] || 0) + 1; });
+    return c;
+  }, []);
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-8">
@@ -215,13 +221,13 @@ export default function FinalExamView() {
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-500/20 text-rose-200 border border-rose-400/30 text-xs font-semibold mb-3">
-              <GraduationCap className="w-4 h-4" /> Examen Final Teórico · Programa Completo UPE (20 Unidades)
+              <GraduationCap className="w-4 h-4" /> Examen Final Teórico · Programa Completo UPE ({FINAL_UNITS.length} Unidades)
             </div>
             <h2 className="text-2xl md:text-3xl font-black tracking-tight">
               Banco Teórico del Final · {FINAL_QUESTIONS.length} Preguntas
             </h2>
             <p className="text-slate-300 text-sm mt-1 max-w-2xl">
-              Entrenamiento integral con selección múltiple, completar espacios, verdadero/falso con justificación y preguntas de desarrollo oral/escrito alineadas a los 34 PDFs de la cátedra.
+              Entrenamiento integral con selección múltiple, completar espacios, verdadero/falso con justificación y desarrollo (incluye ampliación Digestivo I–III, Glándulas anexas y Neurohistología).
             </p>
           </div>
 
@@ -270,14 +276,14 @@ export default function FinalExamView() {
               <AlertCircle className="w-4 h-4" /> Por reforzar: {totalWrong}
             </span>
             <span className="text-slate-400">
-              140 Selección · 97 Completar · 80 V/F · 90 Desarrollo
+              {typeCounts.multiple} Selección · {typeCounts.completar} Completar · {typeCounts.vf} V/F · {typeCounts.desarrollo} Desarrollo
             </span>
           </div>
 
           {(totalMastered > 0 || totalWrong > 0) && (
             <button
               onClick={() => {
-                if (window.confirm('¿Reiniciar todo el progreso guardado de las 407 preguntas?')) {
+                if (window.confirm(`¿Reiniciar todo el progreso guardado de las ${FINAL_QUESTIONS.length} preguntas?`)) {
                   setProgress({});
                 }
               }}
@@ -314,7 +320,7 @@ export default function FinalExamView() {
                   onChange={(e) => setSelectedUnit(e.target.value)}
                   className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700 bg-white focus:outline-hidden focus:ring-2 focus:ring-indigo-500"
                 >
-                  <option value="all">Todas las unidades (20)</option>
+                  <option value="all">Todas las unidades ({FINAL_UNITS.length})</option>
                   {FINAL_UNITS.map(u => (
                     <option key={u.id} value={u.id}>
                       {u.id}. {u.title}
@@ -448,39 +454,46 @@ export default function FinalExamView() {
 
                   {/* --- TYPE: MULTIPLE --- */}
                   {q.type === 'multiple' && (
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                      {q.options.map(opt => {
-                        const chosen = userInput === opt.key;
-                        const isCorrectOpt = opt.key === q.correctOption;
-                        let cls = 'border-slate-200 bg-slate-50/70 hover:bg-indigo-50/60 hover:border-indigo-300 text-slate-800';
-                        if (isRevealed) {
-                          if (isCorrectOpt) {
-                            cls = 'border-emerald-500 bg-emerald-50 text-emerald-950 font-bold ring-1 ring-emerald-400';
-                          } else if (chosen && !isCorrectOpt) {
-                            cls = 'border-rose-400 bg-rose-50 text-rose-900';
-                          } else {
-                            cls = 'border-slate-200 bg-white text-slate-400 opacity-75';
+                    <div className="space-y-3">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        {q.options.map(opt => {
+                          const chosen = userInput === opt.key;
+                          const isCorrectOpt = opt.key === q.correctOption;
+                          let cls = 'border-slate-200 bg-slate-50/70 hover:bg-indigo-50/60 hover:border-indigo-300 text-slate-800';
+                          if (isRevealed) {
+                            if (isCorrectOpt) {
+                              cls = 'border-emerald-500 bg-emerald-50 text-emerald-950 font-bold ring-1 ring-emerald-400';
+                            } else if (chosen && !isCorrectOpt) {
+                              cls = 'border-rose-400 bg-rose-50 text-rose-900';
+                            } else {
+                              cls = 'border-slate-200 bg-white text-slate-400 opacity-75';
+                            }
                           }
-                        }
 
-                        return (
-                          <button
-                            key={opt.key}
-                            disabled={isRevealed}
-                            onClick={() => {
-                              setPracticeInputs(p => ({ ...p, [q.id]: opt.key }));
-                              setPracticeRevealed(p => ({ ...p, [q.id]: true }));
-                              markProgress(q.id, opt.key === q.correctOption ? 'correct' : 'wrong');
-                            }}
-                            className={`text-left p-3.5 rounded-xl border text-xs md:text-sm transition-all flex items-start gap-2.5 cursor-pointer disabled:cursor-default ${cls}`}
-                          >
-                            <span className="font-black shrink-0">{opt.key}.</span>
-                            <span className="flex-1">{opt.text}</span>
-                            {isRevealed && isCorrectOpt && <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />}
-                            {isRevealed && chosen && !isCorrectOpt && <XCircle className="w-4 h-4 text-rose-600 shrink-0 mt-0.5" />}
-                          </button>
-                        );
-                      })}
+                          return (
+                            <button
+                              key={opt.key}
+                              disabled={isRevealed}
+                              onClick={() => {
+                                setPracticeInputs(p => ({ ...p, [q.id]: opt.key }));
+                                setPracticeRevealed(p => ({ ...p, [q.id]: true }));
+                                markProgress(q.id, opt.key === q.correctOption ? 'correct' : 'wrong');
+                              }}
+                              className={`text-left p-3.5 rounded-xl border text-xs md:text-sm transition-all flex items-start gap-2.5 cursor-pointer disabled:cursor-default ${cls}`}
+                            >
+                              <span className="font-black shrink-0">{opt.key}.</span>
+                              <span className="flex-1">{opt.text}</span>
+                              {isRevealed && isCorrectOpt && <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />}
+                              {isRevealed && chosen && !isCorrectOpt && <XCircle className="w-4 h-4 text-rose-600 shrink-0 mt-0.5" />}
+                            </button>
+                          );
+                        })}
+                      </div>
+                      {isRevealed && q.explanation && (
+                        <div className="p-3 rounded-xl bg-indigo-50/70 border border-indigo-200 text-xs text-indigo-950">
+                          <b>Explicación:</b> {q.explanation}
+                        </div>
+                      )}
                     </div>
                   )}
 
@@ -713,7 +726,7 @@ export default function FinalExamView() {
               </div>
               <h3 className="text-xl font-black text-slate-900">Simulacro Mixto Nuevo (40 preguntas)</h3>
               <p className="text-xs text-slate-700 mt-1 leading-relaxed">
-                Arma un examen inédito cada vez mezclando 14 de selección múltiple, 10 de completar, 8 de verdadero/falso y 8 de desarrollo de las 20 unidades.
+                Arma un examen inédito cada vez mezclando 14 de selección múltiple, 10 de completar, 8 de verdadero/falso y 8 de desarrollo de las {FINAL_UNITS.length} unidades.
               </p>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -1019,6 +1032,11 @@ export default function FinalExamView() {
                         <b>Clave oficial:</b>{' '}
                         {q.type === 'multiple' ? `${q.correctOption}. ${q.answerText}` : q.answerText}
                       </p>
+                      {q.type === 'multiple' && q.explanation && (
+                        <p className="text-indigo-900">
+                          <b>Explicación:</b> {q.explanation}
+                        </p>
+                      )}
                     </div>
 
                     {(q.type === 'desarrollo' || (q.type === 'completar' && !isCorrect)) && (
@@ -1057,7 +1075,7 @@ export default function FinalExamView() {
         <div className="bg-white rounded-3xl border border-slate-200 p-6 shadow-xs">
           <div className="mb-6">
             <h3 className="text-xl font-black text-slate-900">
-              Progreso por Unidad y Fuentes de Estudio (20 Unidades)
+              Progreso por Unidad y Fuentes de Estudio ({FINAL_UNITS.length} Unidades)
             </h3>
             <p className="text-xs text-slate-500 mt-1">
               Tocá cualquier unidad para practicar directamente sus preguntas o mirá qué PDF abrir para reforzarla.
