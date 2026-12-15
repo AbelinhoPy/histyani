@@ -56,6 +56,8 @@ function shuffled(values) {
 
 function Quiz({initialBolilla}) {
   const [unit, setUnit] = useState(String(initialBolilla));
+  const [size, setSize] = useState('25');
+  const [seenByUnit, setSeenByUnit] = useState({});
   const [round, setRound] = useState([]);
   const [picks, setPicks] = useState([]);
   const [position, setPosition] = useState(0);
@@ -69,20 +71,38 @@ function Quiz({initialBolilla}) {
   const eligible = unit === 'mezcladas' ? bolillaQuestions
     : Number(unit) ? bolillaQuestions.filter(q => q.bolilla === Number(unit))
     : questions.filter(q => q.unit === unit);
+  const seen = seenByUnit[unit] ?? [];
+  const remaining = eligible.filter(q => !seen.includes(q.q));
+  function startNewRound() {
+    if (size === 'all') {
+      start(eligible);
+      return;
+    }
+    if (!remaining.length) setSeenByUnit(prev => ({...prev, [unit]:[]}));
+    start(shuffled(remaining.length ? remaining : eligible).slice(0, Number(size)));
+  }
   if (!current) return (
     <section className="rounded-2xl border border-slate-200 bg-white p-5">
       <h2 className="text-lg font-bold">Selección múltiple</h2>
-      <p className="mt-1 text-sm text-slate-600">Cada bolilla tiene entre 25 y 26 preguntas. También podés hacer una ronda mezclada de diez.</p>
+      <p className="mt-1 text-sm text-slate-600">Cada bolilla tiene 50 o 51 preguntas. Practicá toda la bolilla o por tandas sin repetir hasta recorrer el banco elegido.</p>
       <label className="mt-4 block text-sm font-semibold" htmlFor="anat-unit">Banco de práctica</label>
-      <select className={quiet+' mt-2 mr-2'} id="anat-unit" value={unit} onChange={e=>setUnit(e.target.value)}>
+      <select className={quiet+' mt-2 mr-2'} id="anat-unit" value={unit} onChange={e=>{setUnit(e.target.value);if(!Number(e.target.value)&&size==='all')setSize('25');}}>
         {bolillas.map(b=><option key={b.id} value={b.id}>Bolilla {String(b.id).padStart(2,'0')}</option>)}
         <option value="mezcladas">Mezclar las 25 bolillas</option>
         <optgroup label="Bancos complementarios">
           {['Mesa de examen','Miembro superior'].map(name=><option key={name}>{name}</option>)}
         </optgroup>
       </select>
-      <button type="button" className={primary+' mt-2'} onClick={()=>start(unit==='mezcladas'||!Number(unit)?shuffled(eligible).slice(0,10):eligible)}>Empezar ronda</button>
-      <span className="ml-2 text-sm text-slate-600" aria-live="polite">{eligible.length} preguntas disponibles</span>
+      <label className="mt-3 block text-sm font-semibold" htmlFor="anat-round-size">Preguntas por ronda</label>
+      <select className={quiet+' mt-2 mr-2'} id="anat-round-size" value={size==='all'&&!Number(unit)?'25':size} onChange={e=>setSize(e.target.value)}>
+        <option value="15">15 preguntas</option>
+        <option value="25">25 preguntas</option>
+        {Number(unit)>0 && <option value="all">Toda la bolilla</option>}
+      </select>
+      <button type="button" className={primary+' mt-2'} onClick={startNewRound}>Empezar ronda</button>
+      <p className="mt-2 text-sm text-slate-600" aria-live="polite">
+        {eligible.length} preguntas disponibles · {remaining.length} pendientes en este recorrido
+      </p>
       {round.length>0 && <div className="mt-5 rounded-xl bg-indigo-50 p-4" role="status">
         <strong>{round.length-mistakes.length} de {round.length} correctas</strong>
         {mistakes.length>0 && <button className={quiet+' ml-3'} onClick={()=>start(mistakes)}>Reintentar falladas</button>}
@@ -100,7 +120,10 @@ function Quiz({initialBolilla}) {
       <h2 className="my-3 text-lg font-bold">{current.q}</h2>
       <div className="grid gap-2">
         {current.choices.map(option=><button key={option.label} disabled={answered}
-          onClick={()=>setPicks([...picks,option.correct])}
+          onClick={()=>{
+            setPicks([...picks,option.correct]);
+            if (!seen.includes(current.q)) setSeenByUnit(prev => ({...prev,[unit]:[...seen,current.q]}));
+          }}
           className={quiet+' text-left '+(answered&&option.correct?'border-emerald-600 bg-emerald-50':'')}>
           {answered&&option.correct&&'✓ '}{option.label}
         </button>)}
