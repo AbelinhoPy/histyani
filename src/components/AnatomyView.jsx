@@ -3,6 +3,7 @@ import { BookOpen, Check, ChevronDown, CircleHelp, Dices, Mic } from 'lucide-rea
 import { bolillas, questions } from '../data/anatomyData.json';
 import { completions } from '../data/anatomyCompletions';
 import examBank from '../data/anatomyExamBank.json';
+import bolillaQuestions from '../data/anatomyBolillaQuiz.json';
 
 const storageKey = 'histyani_anatomia_oral_v1';
 const levels = [['repasar', 'Repasar'], ['parcial', 'Me faltó algo'], ['dominado', 'Lo expliqué']];
@@ -53,27 +54,35 @@ function shuffled(values) {
   return copy;
 }
 
-function Quiz() {
-  const [unit, setUnit] = useState('Todas');
+function Quiz({initialBolilla}) {
+  const [unit, setUnit] = useState(String(initialBolilla));
   const [round, setRound] = useState([]);
   const [picks, setPicks] = useState([]);
   const [position, setPosition] = useState(0);
   function start(pool) {
-    setRound(shuffled(pool).slice(0,10).map(q => ({...q, choices: shuffled(q.a.map((label,i)=>({label, correct:i===q.c})))})));
+    setRound(shuffled(pool).map(q => ({...q, choices: shuffled(q.a.map((label,i)=>({label, correct:i===q.c})))})));
     setPicks([]);
     setPosition(0);
   }
   const current=round[position];
   const mistakes=round.filter((q,i)=>!picks[i]);
+  const eligible = unit === 'mezcladas' ? bolillaQuestions
+    : Number(unit) ? bolillaQuestions.filter(q => q.bolilla === Number(unit))
+    : questions.filter(q => q.unit === unit);
   if (!current) return (
     <section className="rounded-2xl border border-slate-200 bg-white p-5">
       <h2 className="text-lg font-bold">Selección múltiple</h2>
-      <p className="mt-1 text-sm text-slate-600">Cada ronda sortea hasta 10 preguntas y explica cada respuesta.</p>
+      <p className="mt-1 text-sm text-slate-600">Practicá una bolilla completa o elegí una ronda mezclada de diez preguntas.</p>
       <label className="mt-4 block text-sm font-semibold" htmlFor="anat-unit">Banco de práctica</label>
       <select className={quiet+' mt-2 mr-2'} id="anat-unit" value={unit} onChange={e=>setUnit(e.target.value)}>
-        {['Todas','Mesa de examen','Miembro superior'].map(name=><option key={name}>{name}</option>)}
+        {bolillas.map(b=><option key={b.id} value={b.id}>Bolilla {String(b.id).padStart(2,'0')}</option>)}
+        <option value="mezcladas">Mezclar las 25 bolillas</option>
+        <optgroup label="Bancos complementarios">
+          {['Mesa de examen','Miembro superior'].map(name=><option key={name}>{name}</option>)}
+        </optgroup>
       </select>
-      <button type="button" className={primary+' mt-2'} onClick={()=>start(questions.filter(q=>unit==='Todas'||q.unit===unit))}>Empezar ronda</button>
+      <button type="button" className={primary+' mt-2'} onClick={()=>start(unit==='mezcladas'||!Number(unit)?shuffled(eligible).slice(0,10):eligible)}>Empezar ronda</button>
+      <span className="ml-2 text-sm text-slate-600" aria-live="polite">{eligible.length} preguntas disponibles</span>
       {round.length>0 && <div className="mt-5 rounded-xl bg-indigo-50 p-4" role="status">
         <strong>{round.length-mistakes.length} de {round.length} correctas</strong>
         {mistakes.length>0 && <button className={quiet+' ml-3'} onClick={()=>start(mistakes)}>Reintentar falladas</button>}
@@ -84,7 +93,10 @@ function Quiz() {
   const answered=picks.length>position;
   return (
     <section className="rounded-2xl border border-slate-200 bg-white p-5">
-      <p className="text-sm text-slate-600">{current.unit} · Pregunta {position+1} de {round.length}</p>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <p className="text-sm text-slate-600">{current.bolilla ? `Bolilla ${current.bolilla} · ${current.topic}` : current.unit} · Pregunta {position+1} de {round.length}</p>
+        <button className={quiet} onClick={()=>{setRound([]);setPicks([]);setPosition(0);}}>Cambiar selección</button>
+      </div>
       <h2 className="my-3 text-lg font-bold">{current.q}</h2>
       <div className="grid gap-2">
         {current.choices.map(option=><button key={option.label} disabled={answered}
@@ -95,7 +107,7 @@ function Quiz() {
       </div>
       {answered && <div className="mt-4 rounded-xl bg-indigo-50 p-4" role="status">
         <p className="font-bold">{picks[position]?'Correcto':'Para repasar'}</p>
-        <p className="mt-1">{current.e}</p>
+        <p className="mt-1"><strong>Respuesta:</strong> {current.a[current.c]}</p><p className="mt-1">{current.e}</p>
         <button className={primary+' mt-3'} onClick={()=>setPosition(position+1)}>{position+1===round.length?'Ver resultado':'Siguiente'}</button>
       </div>}
     </section>
@@ -266,7 +278,7 @@ export default function AnatomyView() {
         <h1 className="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">Anatomía</h1>
         <p className="mt-2 max-w-2xl text-indigo-100">Estudiá por bolilla, explicá de memoria y abrí el desarrollo para comprobar lo que recordaste.</p>
         <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm" aria-label="Progreso de Anatomía">
-          <span><strong>{bolillas.length}</strong> bolillas</span><span><strong>{examBank.length+questions.length+completions.length}</strong> consignas</span>
+          <span><strong>{bolillas.length}</strong> bolillas</span><span><strong>{examBank.length+bolillaQuestions.length+questions.length+completions.length}</strong> consignas</span>
           <span><strong>{mastered}/{topicCount}</strong> temas explicados</span>
           <span><strong>{due}</strong> para repasar</span>
         </div>
@@ -276,7 +288,7 @@ export default function AnatomyView() {
           <button key={value} aria-pressed={mode===value} className={mode===value?primary:quiet+' inline-flex items-center gap-2'}
             onClick={()=>{setMode(value);setCycle(cycle+1);}}><Icon size={16} aria-hidden="true"/>{label}</button>)}
       </div>
-      {mode==='written'?<WrittenExam initialBolilla={id}/>:mode==='quiz'?<Quiz/>:mode==='fill'?<CompletionRound/>:<>
+      {mode==='written'?<WrittenExam initialBolilla={id}/>:mode==='quiz'?<Quiz initialBolilla={id}/>:mode==='fill'?<CompletionRound/>:<>
         <div className="flex flex-wrap items-end gap-2 rounded-2xl border border-slate-200 bg-white p-4">
           <div>
             <label htmlFor="anatomy-ball" className="mb-1 block text-sm font-semibold">Bolilla</label>
