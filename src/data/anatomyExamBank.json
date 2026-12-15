@@ -1,0 +1,3530 @@
+[
+  {
+    "id": "1-h-1",
+    "bolilla": 1,
+    "topic": "Costillas",
+    "kind": "corta",
+    "prompt": "¿Dónde va el surco costal y qué aloja?",
+    "answer": "En el borde inferior interno. Aloja el paquete intercostal, habitualmente vena, arteria y nervio de superior a inferior."
+  },
+  {
+    "id": "1-h-2",
+    "bolilla": 1,
+    "topic": "Costillas",
+    "kind": "corta",
+    "prompt": "¿Qué separa el tubérculo del escaleno anterior en la primera costilla?",
+    "answer": "El surco anterior de la vena subclavia y el posterior de la arteria subclavia."
+  },
+  {
+    "id": "1-h-oral",
+    "bolilla": 1,
+    "topic": "Costillas",
+    "kind": "oral",
+    "prompt": "Costillas. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Son 12 pares. De la 1.ª a la 7.ª llegan al esternón por cartílago propio, de la 8.ª a la 10.ª indirectamente y la 11.ª y 12.ª son flotantes. Orientá una costilla típica por cabeza, cuello, tubérculo y cuerpo. El surco costal va por el borde inferior.\n\nCostillas: Huesos planos y alargados (12 pares, 24 huesos). Verdaderas (1-7): cartílago propio directo al esternón. Falsas (8-10): cartílago común unido a la 7ª costilla. Flotantes (11-12): sin unión esternal. Atípicas: 1ª (corta, ancha, eje horizontal; tubérculo de Lisfranc entre el surco de la Vena Subclavia adelante y Arteria Subclavia atrás), 2ª (oblicua), 11ª y 12ª (sin carilla en tubérculo; 12ª sin surco costal). Típicas (3-10): cabeza (2 carillas), cuello, tubérculo (apófisis transversa) y surco costal inferior para el PVN intercostal (VAN: Vena, Arteria, Nervio). La 7ª es la más larga."
+  },
+  {
+    "id": "1-a-1",
+    "bolilla": 1,
+    "topic": "Glenohumeral",
+    "kind": "corta",
+    "prompt": "¿Qué estructuras óseas se articulan y qué aporta el labrum?",
+    "answer": "Cabeza humeral y glenoides escapular. El labrum profundiza la cavidad y aumenta su congruencia."
+  },
+  {
+    "id": "1-a-2",
+    "bolilla": 1,
+    "topic": "Glenohumeral",
+    "kind": "corta",
+    "prompt": "¿Qué músculos aportan estabilidad activa a la cabeza humeral?",
+    "answer": "Supraespinoso, infraespinoso, redondo menor y subescapular."
+  },
+  {
+    "id": "1-a-oral",
+    "bolilla": 1,
+    "topic": "Glenohumeral",
+    "kind": "oral",
+    "prompt": "Glenohumeral. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "La cabeza humeral se articula con la cavidad glenoidea, ampliada por el labrum. La gran movilidad depende de la forma de las superficies y la cápsula. La estabilidad dinámica depende del manguito rotador.\n\nGlenohumeral: Diartrosis, esferoidea (enartrosis), multiaxial. Cabeza del húmero (1/3 de esfera) con cavidad glenoidea y rodete/labrum glenoideo. Cápsula y ligamentos: coracohumeral y glenohumerales (superior, medio e inferior; delimitan el foramen de Weitbrecht). Refuerzo activo por manguito rotador. Todos los movimientos."
+  },
+  {
+    "id": "1-m-1",
+    "bolilla": 1,
+    "topic": "Cuádriceps femoral",
+    "kind": "corta",
+    "prompt": "¿Qué músculos forman el cuádriceps?",
+    "answer": "Recto femoral y vastos lateral, medial e intermedio."
+  },
+  {
+    "id": "1-m-2",
+    "bolilla": 1,
+    "topic": "Cuádriceps femoral",
+    "kind": "corta",
+    "prompt": "¿Qué componente también flexiona la cadera y por qué?",
+    "answer": "El recto femoral, porque cruza tanto la cadera como la rodilla."
+  },
+  {
+    "id": "1-m-oral",
+    "bolilla": 1,
+    "topic": "Cuádriceps femoral",
+    "kind": "oral",
+    "prompt": "Cuádriceps femoral. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Recto femoral y vastos medial, lateral e intermedio confluyen hacia la rótula, y la fuerza sigue por el ligamento patelar hasta la tuberosidad tibial. Los inerva el femoral. Todos extienden la rodilla. El recto femoral también flexiona la cadera.\n\nCuádriceps femoral: Compartimiento anterior del muslo. Extensor de la pierna. Cuatro porciones: Recto femoral (EIAI y surco supracetabular; flexor de cadera), Vasto lateral (labio lateral línea áspera y trocánter mayor), Vasto medial (labio medial línea áspera) y Vasto intermedio (cara anterior/lateral fémur). Inserción común: tendón del cuádriceps, rótula y ligamento rotuliano a la tuberosidad tibial. Inervación: Nervio femoral (L3-L4). Irrigación: Arteria circunfleja femoral lateral."
+  },
+  {
+    "id": "1-o-1",
+    "bolilla": 1,
+    "topic": "Colon (ciego, ascendente, transverso, descendente, sigmoides)",
+    "kind": "corta",
+    "prompt": "Ordená el colon desde el ciego hasta el recto.",
+    "answer": "Ciego, ascendente, flexura cólica derecha, transverso, flexura izquierda, descendente y sigmoide; luego recto."
+  },
+  {
+    "id": "1-o-2",
+    "bolilla": 1,
+    "topic": "Colon (ciego, ascendente, transverso, descendente, sigmoides)",
+    "kind": "corta",
+    "prompt": "¿Qué tres rasgos externos orientan al reconocimiento del colon?",
+    "answer": "Tenias cólicas, haustras y apéndices epiploicos."
+  },
+  {
+    "id": "1-o-oral",
+    "bolilla": 1,
+    "topic": "Colon (ciego, ascendente, transverso, descendente, sigmoides)",
+    "kind": "oral",
+    "prompt": "Colon (ciego, ascendente, transverso, descendente, sigmoides). Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Seguí ciego, ascendente, transverso, descendente y sigmoide. Ubicá las flexuras hepática y esplénica. Recordá tenias, haustras y apéndices epiploicos. Mesentérica superior para el territorio proximal y mesentérica inferior para el distal.\n\nColon: Desde ciego hasta recto. Presenta tenias cólicas (músculo liso: libre/anterior, posteromedial y posterolateral), haustras y apéndices epiploicos. Ciego en FID con apéndice; colon ascendente y descendente fijos retroperitoneales secundarios; transverso y sigmoide móviles con mesos. Irrigación: Colon derecho por Arteria Mesentérica Superior (A. ileocólica, cólica derecha, cólica media); Colon izquierdo por Arteria Mesentérica Inferior (A. cólica izquierda, sigmoideas). Arco marginal de Riolano. Inervación: Vago (X) para el derecho y esplácnicos pélvicos (S2-S4) para el izquierdo."
+  },
+  {
+    "id": "1-t-1",
+    "bolilla": 1,
+    "topic": "Triángulos del cuello (anterior y posterior)",
+    "kind": "corta",
+    "prompt": "¿Qué bordes delimitan el triángulo carotídeo?",
+    "answer": "Vientre posterior del digástrico, vientre superior del omohioideo y borde anterior del esternocleidomastoideo."
+  },
+  {
+    "id": "1-t-2",
+    "bolilla": 1,
+    "topic": "Triángulos del cuello (anterior y posterior)",
+    "kind": "corta",
+    "prompt": "¿Qué músculo subdivide el triángulo cervical posterior y con qué vientre?",
+    "answer": "Omohioideo, con el vientre inferior."
+  },
+  {
+    "id": "1-t-oral",
+    "bolilla": 1,
+    "topic": "Triángulos del cuello (anterior y posterior)",
+    "kind": "oral",
+    "prompt": "Triángulos del cuello (anterior y posterior). De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "El esternocleidomastoideo separa los triángulos anterior y posterior. En el anterior, ubicá las subdivisiones submentoniana, submandibular, carotídea y muscular. En el posterior, el vientre inferior del omohioideo delimita las regiones occipital y omoclavicular.\n\nTriángulos del cuello: Divididos por el esternocleidomastoideo (ECM). Triángulo Anterior: carotídeo (borde anterior ECM, omohioideo sup., vientre post. digástrico; contiene PVN carotídeo: carótida, yugular interna, vago), submandibular (glándula y vasos faciales), submentoniano y muscular (omotraqueal; infrahioideos, tiroides, tráquea). Triángulo Posterior: occipital (nervio accesorio XI) y omoclavicular/supraclavicular (arteria subclavia y plexo braquial)."
+  },
+  {
+    "id": "1-n-1",
+    "bolilla": 1,
+    "topic": "Cerebro: Configuración Externa",
+    "kind": "corta",
+    "prompt": "¿Qué giros limitan el surco central y qué función principal tiene cada uno?",
+    "answer": "Precentral anterior, motor primario, y poscentral posterior, somatosensitivo primario."
+  },
+  {
+    "id": "1-n-2",
+    "bolilla": 1,
+    "topic": "Cerebro: Configuración Externa",
+    "kind": "corta",
+    "prompt": "¿Qué lóbulo queda oculto en profundidad del surco lateral?",
+    "answer": "La ínsula."
+  },
+  {
+    "id": "1-n-oral",
+    "bolilla": 1,
+    "topic": "Cerebro: Configuración Externa",
+    "kind": "oral",
+    "prompt": "Cerebro: Configuración Externa. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Marcá hemisferios, lóbulos y surcos central y lateral. El giro precentral se vincula con la motricidad y el poscentral con la sensibilidad. La cara medial permite ubicar el cuerpo calloso y el surco calcarino.\n\nCerebro - Configuración Externa: ~1200 g varón, ~1000 g mujer. Tres caras (superolateral, medial, inferior) y tres bordes. Seis lóbulos: frontal, parietal, temporal, occipital, ínsula y límbico. Surco lateral (Silvio), surco central (Rolando; divide giro precentral motor 4 de giro poscentral somatosensitivo 3,1,2), surco parietooccipital y calcarino. Base con quiasma óptico y espacio optopeduncular."
+  },
+  {
+    "id": "2-h-1",
+    "bolilla": 2,
+    "topic": "Fémur",
+    "kind": "corta",
+    "prompt": "¿Cómo orientás un fémur aislado?",
+    "answer": "Cabeza medial, línea áspera posterior y superficie patelar anterior."
+  },
+  {
+    "id": "2-h-2",
+    "bolilla": 2,
+    "topic": "Fémur",
+    "kind": "corta",
+    "prompt": "¿Qué accidente separa los cóndilos femorales por detrás?",
+    "answer": "La fosa intercondílea."
+  },
+  {
+    "id": "2-h-oral",
+    "bolilla": 2,
+    "topic": "Fémur",
+    "kind": "oral",
+    "prompt": "Fémur. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Orientá la cabeza hacia medial, la línea áspera hacia posterior y la cara patelar hacia anterior. Proximalmente distinguí cabeza, cuello y trocánteres. Distalmente, cóndilos y fosa intercondílea.\n\nFémur: Hueso largo del muslo. Proximal: cabeza (2/3 de esfera con fosita), cuello anatómico, trocánter mayor y menor, fosa trocantérea (digital), cresta intertrocantérea posterior y línea intertrocantérea anterior. Diáfisis: borde posterior con Línea áspera (trifurcación proximal en ramas lateral, pectínea y medial; bifurcación distal delimitando la superficie poplítea). Distal: cóndilos medial y lateral, fosa intercondílea y tróclea femoral."
+  },
+  {
+    "id": "2-a-1",
+    "bolilla": 2,
+    "topic": "Radiocarpiana",
+    "kind": "corta",
+    "prompt": "¿Qué separa la ulna distal del carpo?",
+    "answer": "El disco articular, parte del complejo fibrocartilaginoso triangular."
+  },
+  {
+    "id": "2-a-2",
+    "bolilla": 2,
+    "topic": "Radiocarpiana",
+    "kind": "corta",
+    "prompt": "¿Qué huesos de la fila proximal participan en la radiocarpiana?",
+    "answer": "Escafoides, semilunar y piramidal."
+  },
+  {
+    "id": "2-a-oral",
+    "bolilla": 2,
+    "topic": "Radiocarpiana",
+    "kind": "oral",
+    "prompt": "Radiocarpiana. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Radio distal y disco articular reciben escafoides, semilunar y piramidal. El cúbito queda separado del carpo por el disco. Permite flexoextensión y desviaciones radial y cubital.\n\nRadiocarpiana: Diartrosis, condílea (elipsoidea) biaxial. Superficie glenoidea distal del radio y disco articular (ligamento triangular) articulando con el cóndilo carpiano (Escafoides, Semilunar y Piramidal). Cápsula articular y ligamentos radiocarpianos palmar y dorsal, colateral radial y colateral cubital. Flexión, extensión, aducción y abducción."
+  },
+  {
+    "id": "2-m-1",
+    "bolilla": 2,
+    "topic": "Diafragma",
+    "kind": "corta",
+    "prompt": "Asociá T8, T10 y T12 con las estructuras principales que atraviesan el diafragma.",
+    "answer": "Cava inferior a T8, esófago y troncos vagales a T10, aorta y conducto torácico a T12."
+  },
+  {
+    "id": "2-m-2",
+    "bolilla": 2,
+    "topic": "Diafragma",
+    "kind": "corta",
+    "prompt": "¿Qué nervio aporta la inervación motora y de qué segmentos proviene?",
+    "answer": "Frénico, principalmente C4 con contribuciones C3 y C5."
+  },
+  {
+    "id": "2-m-oral",
+    "bolilla": 2,
+    "topic": "Diafragma",
+    "kind": "oral",
+    "prompt": "Diafragma. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Las porciones esternal, costal y lumbar convergen en el centro tendinoso. El frénico viene de C3–C5. Al contraerse desciende y aumenta el volumen torácico. Recordá cava T8, esófago T10 y aorta T12.\n\nDiafragma: Tabique musculotendinoso toracoabdominal. Inserción lumbar por pilares (derecho en L1-L3/L4, izquierdo en L1-L2), costal (últimas 6 costillas) y esternal (apéndice xifoides), convergiendo en el centro tendinoso. Hiatos: Hiato Aórtico (T12) con aorta y conducto torácico; Hiato Esofágico (T10) con esófago y nervios vagos (izquierdo adelante, derecho atrás); Foramen Vena Cava Inferior (T8) con VCI y frénico derecho. Inervación: Nervio Frénico (C3-C5)."
+  },
+  {
+    "id": "2-o-1",
+    "bolilla": 2,
+    "topic": "Riñón (configuración externa e interna)",
+    "kind": "corta",
+    "prompt": "¿Cuál es el orden típico de las estructuras del hilio renal de anterior a posterior?",
+    "answer": "Vena renal, arteria renal y pelvis renal."
+  },
+  {
+    "id": "2-o-2",
+    "bolilla": 2,
+    "topic": "Riñón (configuración externa e interna)",
+    "kind": "corta",
+    "prompt": "Seguí la orina desde el vértice de la pirámide hasta el uréter.",
+    "answer": "Papila, cáliz menor, cáliz mayor, pelvis renal y uréter."
+  },
+  {
+    "id": "2-o-oral",
+    "bolilla": 2,
+    "topic": "Riñón (configuración externa e interna)",
+    "kind": "oral",
+    "prompt": "Riñón (configuración externa e interna). Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Retroperitoneal, con hilio medial. De anterior a posterior suelen verse vena, arteria y pelvis. En el corte distinguí corteza, médula y pirámides. Seguí papila, cáliz menor, cáliz mayor, pelvis y uréter.\n\nRiñón (Externa e Interna): Retroperitoneal en T12-L3. hilio medial con orden VAP (Vena renal adelante, Arteria renal en medio, Pelvis renal atrás). Envoltura: cápsula adiposa y fascia renal (hoja anterior de Gerota, posterior de Zuckerkandl). Interno: corteza con columnas de Bertin y médula con pirámides de Malpighi, papilas, cálices menores, mayores y pelvis renal. Vena renal izquierda cruza en la pinza aortomesentérica de Wilkie (entre Aorta y AMS)."
+  },
+  {
+    "id": "2-t-1",
+    "bolilla": 2,
+    "topic": "Arteria Carótida",
+    "kind": "corta",
+    "prompt": "¿De dónde nace cada carótida común?",
+    "answer": "La derecha del tronco braquiocefálico y la izquierda del arco aórtico."
+  },
+  {
+    "id": "2-t-2",
+    "bolilla": 2,
+    "topic": "Arteria Carótida",
+    "kind": "corta",
+    "prompt": "¿En qué se distinguen funcionalmente el seno y el cuerpo carotídeos?",
+    "answer": "El seno detecta distensión relacionada con presión y el cuerpo detecta cambios químicos en sangre."
+  },
+  {
+    "id": "2-t-oral",
+    "bolilla": 2,
+    "topic": "Arteria Carótida",
+    "kind": "oral",
+    "prompt": "Arteria Carótida. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "La común derecha nace del tronco braquiocefálico y la izquierda del arco aórtico. La interna se dirige al cráneo sin ramas cervicales típicas. La externa irriga gran parte de cara y cuello. Diferenciá seno barorreceptor y cuerpo quimiorreceptor.\n\nArteria Carótida: Bifurcación a nivel de C4 (borde superior del cartílago tiroides). Seno carotídeo (barorreceptor) y Glomus carotídeo (quimiorreceptor, inervado por N. de Hering del IX par). Carótida interna: no da ramas en el cuello; entra al conducto carotídeo hacia el polígono cerebral. Carótida externa: mnemónico de ramas \"Ti-Li-Fa / Fa / Oc-Au / Ma-Te\" (Tiroidea superior, Lingual, Facial, Faríngea ascendente, Occipital, Auricular posterior; terminales: Maxilar y Temporal superficial)."
+  },
+  {
+    "id": "2-n-1",
+    "bolilla": 2,
+    "topic": "Médula Espinal",
+    "kind": "corta",
+    "prompt": "¿En cuál raíz espinal se encuentra el ganglio y por qué tipo de información se distingue esa raíz?",
+    "answer": "En la dorsal; conduce aferencias sensitivas."
+  },
+  {
+    "id": "2-n-2",
+    "bolilla": 2,
+    "topic": "Médula Espinal",
+    "kind": "corta",
+    "prompt": "¿Qué distingue el cono medular de la cola de caballo?",
+    "answer": "El cono es el extremo afinado de la médula. La cola de caballo es el conjunto de raíces que descienden por debajo."
+  },
+  {
+    "id": "2-n-oral",
+    "bolilla": 2,
+    "topic": "Médula Espinal",
+    "kind": "oral",
+    "prompt": "Médula Espinal. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Sustancia gris central y blanca periférica. Raíz dorsal sensitiva con ganglio y ventral motora. En el adulto el cono termina habitualmente cerca de L1–L2 y las raíces inferiores forman la cola de caballo.\n\nMédula Espinal: Desde foramen magno hasta L1-L2 (cono medular y cauda equina). Sustancia gris central en H (astas anteriores motoras, posteriores sensitivas). Vía espinotalámica lateral (dolor y temperatura: cruza de inmediato en la médula). Cordones posteriores de Goll y Burdach (tacto fino discriminativo y propiocepción consciente: ascienden ipsilaterales y cruzan en el bulbo). Vía piramidal corticoespinal (decusación del 85-90% en el bulbo)."
+  },
+  {
+    "id": "3-h-1",
+    "bolilla": 3,
+    "topic": "Radio y Cúbito",
+    "kind": "corta",
+    "prompt": "¿Qué hueso forma el olécranon y con qué parte distal del húmero se articula su incisura troclear?",
+    "answer": "La ulna o cúbito; su incisura troclear recibe la tróclea humeral."
+  },
+  {
+    "id": "3-h-2",
+    "bolilla": 3,
+    "topic": "Radio y Cúbito",
+    "kind": "corta",
+    "prompt": "¿Qué cambio de posición ocurre entre el radio y la ulna al pronar?",
+    "answer": "El radio cruza por delante de la ulna."
+  },
+  {
+    "id": "3-h-oral",
+    "bolilla": 3,
+    "topic": "Radio y Cúbito",
+    "kind": "oral",
+    "prompt": "Radio y Cúbito. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "El radio está lateral en posición anatómica, con cabeza proximal y extremo distal ancho. El cúbito está medial y presenta olécranon e incisura troclear proximal. Durante la pronación el radio cruza sobre el cúbito.\n\nRadio y Cúbito: Antebrazo. Cúbito (medial): olécranon posterior, apófisis coronoides anterior, escotadura troclear (sigmoidea mayor), escotadura radial (sigmoidea menor), diáfisis con borde interóseo y cabeza distal con estiloides. Radio (lateral): cabeza con cúpula articular, cuello, tuberosidad bicipital, diáfisis y extremo distal con carilla carpiana y estiloides radial."
+  },
+  {
+    "id": "3-a-1",
+    "bolilla": 3,
+    "topic": "Rodilla",
+    "kind": "corta",
+    "prompt": "¿Qué desplazamientos limitan los cruzados anterior y posterior?",
+    "answer": "El anterior limita la traslación anterior de la tibia con respecto al fémur y el posterior la posterior."
+  },
+  {
+    "id": "3-a-2",
+    "bolilla": 3,
+    "topic": "Rodilla",
+    "kind": "corta",
+    "prompt": "¿Cuál menisco está más firmemente unido a la cápsula y al colateral tibial?",
+    "answer": "El medial."
+  },
+  {
+    "id": "3-a-oral",
+    "bolilla": 3,
+    "topic": "Rodilla",
+    "kind": "oral",
+    "prompt": "Rodilla. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Incluye femorotibial y femoropatelar. Los meniscos mejoran congruencia. Los colaterales limitan desviaciones laterales y los cruzados restringen la traslación anteroposterior. El cruzado anterior limita el desplazamiento anterior de la tibia.\n\nRodilla: Diartrosis bicondílea (femorotibial) y troclear (femoropatelar); funciona como gínglimo. Menisco medial en forma de 'C' y menisco lateral en forma de 'O'. Ligamentos extracapsulares: rotuliano, colateral medial (tibial) y lateral (peroneo). Intracapsulares: Cruzado Anterior (LCA) y Cruzado Posterior (LCP)."
+  },
+  {
+    "id": "3-m-1",
+    "bolilla": 3,
+    "topic": "Psoas y Cuadrado lumbar",
+    "kind": "corta",
+    "prompt": "¿Dónde termina el iliopsoas y qué movimiento produce sobre el muslo?",
+    "answer": "En el trocánter menor. Flexiona la cadera."
+  },
+  {
+    "id": "3-m-2",
+    "bolilla": 3,
+    "topic": "Psoas y Cuadrado lumbar",
+    "kind": "corta",
+    "prompt": "¿Qué costilla se relaciona con la inserción del cuadrado lumbar y qué hace el músculo sobre ella?",
+    "answer": "La 12.ª; puede estabilizarla durante la respiración."
+  },
+  {
+    "id": "3-m-oral",
+    "bolilla": 3,
+    "topic": "Psoas y Cuadrado lumbar",
+    "kind": "oral",
+    "prompt": "Psoas y Cuadrado lumbar. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "El psoas mayor se une al ilíaco hacia el trocánter menor y flexiona la cadera. El cuadrado lumbar une cresta ilíaca, 12.ª costilla y transversas lumbares. Inclina el tronco y fija la 12.ª costilla.\n\nPsoas y Cuadrado lumbar: Psoas mayor: cuerpos T12-L5 y apófisis costiformes, pasa bajo el ligamento inguinal y se inserta en el trocánter menor del fémur; flexor de cadera (Nervio Femoral y plexo lumbar). Cuadrado lumbar: cresta ilíaca a 12ª costilla y transversas L1-L4; inclina la columna (N. subcostal T12 y L1-L4)."
+  },
+  {
+    "id": "3-o-1",
+    "bolilla": 3,
+    "topic": "Faringe",
+    "kind": "corta",
+    "prompt": "¿Cuáles son las tres porciones de la faringe?",
+    "answer": "Nasofaringe, orofaringe y laringofaringe."
+  },
+  {
+    "id": "3-o-2",
+    "bolilla": 3,
+    "topic": "Faringe",
+    "kind": "corta",
+    "prompt": "¿Qué músculo faríngeo recibe el IX?",
+    "answer": "El estilofaríngeo."
+  },
+  {
+    "id": "3-o-oral",
+    "bolilla": 3,
+    "topic": "Faringe",
+    "kind": "oral",
+    "prompt": "Faringe. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "De base del cráneo a C6, donde continúa con el esófago. Separá naso-, oro- y laringofaringe. Los constrictores propulsan el bolo. El estilofaríngeo lo inerva el IX y la mayor parte de la musculatura restante depende del X.\n\nFaringe: Encrucijada aerodigestiva de ~14 cm desde base del cráneo hasta C6. Tres pisos: Nasofaringe (coanas, trompa auditiva de Eustaquio, amígdala faríngea), Orofaringe (istmo de las fauces, amígdalas palatinas) y Laringofaringe (aditus laríngeo, recesos piriformes). Músculos constrictores: superior, medio e inferior. Elevadores: estilofaríngeo, palatofaríngeo y salpingofaríngeo. Espacio retrofaríngeo de Henke."
+  },
+  {
+    "id": "3-t-1",
+    "bolilla": 3,
+    "topic": "Mediastino: Límites y Contenido",
+    "kind": "corta",
+    "prompt": "¿Qué plano separa el mediastino superior del inferior?",
+    "answer": "El plano transverso desde el ángulo esternal hasta el disco T4–T5."
+  },
+  {
+    "id": "3-t-2",
+    "bolilla": 3,
+    "topic": "Mediastino: Límites y Contenido",
+    "kind": "corta",
+    "prompt": "¿En qué compartimento se ubica el pericardio y en cuál desciende la aorta torácica?",
+    "answer": "Pericardio en el medio; aorta torácica descendente en el posterior."
+  },
+  {
+    "id": "3-t-oral",
+    "bolilla": 3,
+    "topic": "Mediastino: Límites y Contenido",
+    "kind": "oral",
+    "prompt": "Mediastino: Límites y Contenido. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Entre sacos pleurales, esternón y columna torácica. El plano del ángulo esternal hacia T4–T5 separa superior e inferior. En el inferior distinguí anterior, medio con pericardio y corazón, y posterior con aorta descendente y esófago.\n\nMediastino (Límites y Contenido): Entre ambos sacos pleurales. Plano de Louis (T4-T5) divide en: Mediastino Superior: timo, venas braquiocefálicas, VCS, cayado aórtico (tronco braquiocefálico, carótida común izq, subclavia izq), tráquea, esófago, frénicos, vagos y conducto torácico. Mediastino Inferior: Anterior (ligamentos esternopericárdicos), Medio (pericardio, corazón, raíces de grandes vasos, frénicos) y Posterior (esófago, vagos, aorta torácica descendente, sistema ácigos y conducto torácico)."
+  },
+  {
+    "id": "3-n-1",
+    "bolilla": 3,
+    "topic": "Cerebro: Configuración Interna",
+    "kind": "corta",
+    "prompt": "¿Qué une funcionalmente el cuerpo calloso?",
+    "answer": "Los hemisferios cerebrales mediante fibras comisurales."
+  },
+  {
+    "id": "3-n-2",
+    "bolilla": 3,
+    "topic": "Cerebro: Configuración Interna",
+    "kind": "corta",
+    "prompt": "¿Entre qué núcleos y estructuras se ubica la cápsula interna en sus dos brazos?",
+    "answer": "El anterior entre cabeza del caudado y lentiforme. El posterior entre tálamo y lentiforme."
+  },
+  {
+    "id": "3-n-oral",
+    "bolilla": 3,
+    "topic": "Cerebro: Configuración Interna",
+    "kind": "oral",
+    "prompt": "Cerebro: Configuración Interna. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Corteza superficial, sustancia blanca profunda y núcleos subcorticales. Ubicá cápsula interna, tálamo y ventrículos laterales. El cuerpo calloso comunica ambos hemisferios.\n\nCerebro - Configuración Interna: Núcleos basales de sustancia gris: núcleo caudado y núcleo lenticular (putamen y globo pálido); claustro. Sustancia blanca: Cápsula interna (brazo anterior, rodilla con fibras corticonucleares, brazo posterior con vía corticoespinal motora y radiaciones ópticas/auditivas). Comisuras: cuerpo calloso (pico, rodilla, cuerpo, esplenio), fórnix (trígono cerebral) y septum pellucidum."
+  },
+  {
+    "id": "4-h-1",
+    "bolilla": 4,
+    "topic": "Vértebras cervicales",
+    "kind": "corta",
+    "prompt": "¿Qué rasgos permiten distinguir atlas y axis?",
+    "answer": "Atlas con arcos y masas laterales, sin cuerpo típico. Axis con proceso odontoides."
+  },
+  {
+    "id": "4-h-2",
+    "bolilla": 4,
+    "topic": "Vértebras cervicales",
+    "kind": "corta",
+    "prompt": "¿Qué accidente de la cervical típica aloja vasos vertebrales?",
+    "answer": "Foramen transverso. La arteria suele ingresar en el de C6."
+  },
+  {
+    "id": "4-h-oral",
+    "bolilla": 4,
+    "topic": "Vértebras cervicales",
+    "kind": "oral",
+    "prompt": "Vértebras cervicales. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Las típicas tienen forámenes transversos y apófisis espinosas con frecuencia bífidas. C1 es un anillo sin cuerpo típico, C2 tiene la odontoides y C7 tiene una espinosa prominente.\n\nVértebras cervicales: 7 vértebras. Típicas (C3-C6): cuerpo con apófisis unciformes, foramen transverso (vasos vertebrales. La arteria suele ingresar a nivel de C6), foramen vertebral triangular, espinosa bífida. Atípicas: C1 Atlas (arcos anterior/posterior, masas laterales, sin cuerpo ni espinosa), C2 Axis (diente o apófisis odontoides), C6 (tubérculo carotídeo de Chassaignac) y C7 (apófisis espinosa prominente unituberculosa)."
+  },
+  {
+    "id": "4-a-1",
+    "bolilla": 4,
+    "topic": "Codo",
+    "kind": "corta",
+    "prompt": "¿Qué articula con capítulo, tróclea y cabeza radial respectivamente?",
+    "answer": "Capítulo con cabeza radial, tróclea con incisura troclear de la ulna y cabeza radial con incisura radial de la ulna en la radiocubital proximal."
+  },
+  {
+    "id": "4-a-2",
+    "bolilla": 4,
+    "topic": "Codo",
+    "kind": "corta",
+    "prompt": "¿Qué ligamento contiene la cabeza radial durante la pronosupinación?",
+    "answer": "Ligamento anular."
+  },
+  {
+    "id": "4-a-oral",
+    "bolilla": 4,
+    "topic": "Codo",
+    "kind": "oral",
+    "prompt": "Codo. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Humerocubital y humerorradial intervienen en flexoextensión. La radiocubital proximal participa en pronosupinación. El ligamento anular abraza la cabeza radial.\n\nCodo: Diartrosis compuesta con cápsula única: Humerocubital (troclear; flexión/extensión), Humerorradial (esferoidea) y Radiocubital proximal (trocoide; pronosupinación). Ligamentos colaterales radial y cubital, y ligamento anular del radio."
+  },
+  {
+    "id": "4-m-1",
+    "bolilla": 4,
+    "topic": "Músculos glúteos",
+    "kind": "corta",
+    "prompt": "¿Qué glúteos estabilizan la pelvis al caminar y qué nervio los inerva?",
+    "answer": "Medio y menor; nervio glúteo superior."
+  },
+  {
+    "id": "4-m-2",
+    "bolilla": 4,
+    "topic": "Músculos glúteos",
+    "kind": "corta",
+    "prompt": "¿Cuál es la función principal del glúteo mayor en la cadera y su nervio?",
+    "answer": "Extensión potente; glúteo inferior."
+  },
+  {
+    "id": "4-m-oral",
+    "bolilla": 4,
+    "topic": "Músculos glúteos",
+    "kind": "oral",
+    "prompt": "Músculos glúteos. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "El mayor extiende la cadera y recibe el glúteo inferior. Medio y menor abducen y estabilizan la pelvis durante el apoyo monopodal. Reciben el glúteo superior.\n\nMúsculos glúteos: Glúteo mayor: cresta ilíaca y cara posterior de sacro/cóccix a tuberosidad glútea y tracto iliotibial; extensor potente y rotador lateral de cadera (Nervio Glúteo Inferior L5-S2). Glúteo medio y menor: fosa ilíaca externa a trocánter mayor; abductores y estabilizadores pélvicos en la marcha (Nervio Glúteo Superior L4-S1). Tensor de la fascia lata."
+  },
+  {
+    "id": "4-o-1",
+    "bolilla": 4,
+    "topic": "Hígado",
+    "kind": "corta",
+    "prompt": "Diferenciá la entrada de sangre al hígado de su salida venosa.",
+    "answer": "Entra por vena porta y arteria hepática. Sale por venas hepáticas a la cava inferior."
+  },
+  {
+    "id": "4-o-2",
+    "bolilla": 4,
+    "topic": "Hígado",
+    "kind": "corta",
+    "prompt": "¿Qué tres relaciones o accidentes podés señalar en la cara visceral hepática?",
+    "answer": "Porta hepatis, fosa de la vesícula y surco de la cava inferior."
+  },
+  {
+    "id": "4-o-oral",
+    "bolilla": 4,
+    "topic": "Hígado",
+    "kind": "oral",
+    "prompt": "Hígado. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Ubicalo bajo el diafragma, predominantemente a la derecha. En la cara visceral reconocé porta hepatis, lecho vesicular y surco de la cava. La vena porta y la arteria hepática llevan sangre. Las venas hepáticas drenan a la cava.\n\nHígado: Mayor glándula del cuerpo (~1500 g) en hipocondrio derecho y epigastrio. Cubierto por la cápsula de Glisson. Cara diafragmática (ligamento falciforme) y visceral (surco en H con hilio: vena porta posterior, colédoco anterior derecho, arteria hepática propia anterior izquierda). 8 segmentos de Couinaud (I lóbulo caudado). Irrigación funcional por Vena Porta (80%) y nutricia por Arteria Hepática Propia (20%)."
+  },
+  {
+    "id": "4-t-1",
+    "bolilla": 4,
+    "topic": "Axila: Límites y contenido",
+    "kind": "corta",
+    "prompt": "¿Qué constituye la pared media y qué forma la pared lateral de la axila?",
+    "answer": "Pared torácica con serrato anterior en medial; región del surco intertubercular humeral en lateral."
+  },
+  {
+    "id": "4-t-2",
+    "bolilla": 4,
+    "topic": "Axila: Límites y contenido",
+    "kind": "corta",
+    "prompt": "¿Qué elementos atraviesan la axila hacia el miembro superior?",
+    "answer": "Vasos axilares y fascículos o ramas del plexo braquial, junto con linfáticos en la región."
+  },
+  {
+    "id": "4-t-oral",
+    "bolilla": 4,
+    "topic": "Axila: Límites y contenido",
+    "kind": "oral",
+    "prompt": "Axila: Límites y contenido. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Ápice cervicoaxilar, base cutaneofascial y cuatro paredes. Anterior pectoral, medial pared torácica con serrato anterior, posterior subescapular y músculos del pliegue posterior, lateral surco intertubercular del húmero. Contiene vasos axilares, plexo y linfáticos.\n\nAxila (Límites y Contenido): Pirámide de 4 paredes: Anterior (pectorales mayor y menor, subclavio), Posterior (subescapular, redondo mayor, dorsal ancho), Medial (primeras costillas y serrato anterior), Lateral (húmero y coracobraquial). Vértice cervicoaxilar (clavícula, 1ª costilla, escápula) y base fascial. Contenido: Arteria Axilar, Vena Axilar, fascículos del Plexo Braquial y ganglios linfáticos axilares."
+  },
+  {
+    "id": "4-n-1",
+    "bolilla": 4,
+    "topic": "Meninges",
+    "kind": "corta",
+    "prompt": "Ordená las meninges desde el hueso hacia el encéfalo.",
+    "answer": "Duramadre, aracnoides y piamadre."
+  },
+  {
+    "id": "4-n-2",
+    "bolilla": 4,
+    "topic": "Meninges",
+    "kind": "corta",
+    "prompt": "¿Entre qué capas circula el LCR alrededor del encéfalo?",
+    "answer": "Entre aracnoides y piamadre, en el espacio subaracnoideo."
+  },
+  {
+    "id": "4-n-oral",
+    "bolilla": 4,
+    "topic": "Meninges",
+    "kind": "oral",
+    "prompt": "Meninges. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Duramadre, aracnoides y piamadre. El LCR circula en el espacio subaracnoideo. En el cráneo la duramadre forma tabiques y senos venosos.\n\nMeninges: Tres cubiertas: Duramadre (paquimeninge externa, fibrosa, irrigada por arteria meníngea media a través del foramen espinoso; tabiques: hoz del cerebro, tienda del cerebelo), Aracnoides (intermedia, trabeculada, granulaciones de Pacchioni) y Piamadre (leptomeninge interna vascularizada íntima al tejido). Espacio subaracnoideo contiene LCR."
+  },
+  {
+    "id": "5-h-1",
+    "bolilla": 5,
+    "topic": "Esfenoides",
+    "kind": "corta",
+    "prompt": "¿Qué pasa por el conducto óptico del esfenoides?",
+    "answer": "Nervio óptico y arteria oftálmica."
+  },
+  {
+    "id": "5-h-2",
+    "bolilla": 5,
+    "topic": "Esfenoides",
+    "kind": "corta",
+    "prompt": "Asociá orificios redondo, oval y espinoso con un contenido principal.",
+    "answer": "Redondo V2, oval V3 y espinoso arteria meníngea media."
+  },
+  {
+    "id": "5-h-oral",
+    "bolilla": 5,
+    "topic": "Esfenoides",
+    "kind": "oral",
+    "prompt": "Esfenoides. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Cuerpo con silla turca, alas mayores y menores y procesos pterigoideos. Repasá conducto óptico (II), fisura orbitaria superior (III, IV, V1, VI) y orificios redondo (V2), oval (V3) y espinoso (arteria meníngea media).\n\nEsfenoides: Hueso impar central en la base del cráneo. Cuerpo: senos esfenoidales y silla turca (aloja la hipófisis). Alas menores con conducto óptico (N. Óptico II y Art. Oftálmica). Alas mayores con fisura orbitaria superior (III, IV, V1, VI), foramen redondo (V2), foramen oval (V3) y foramen espinoso (Art. Meníngea media). Apófisis pterigoides."
+  },
+  {
+    "id": "5-a-1",
+    "bolilla": 5,
+    "topic": "Coxofemoral",
+    "kind": "corta",
+    "prompt": "¿Qué bordea el acetábulo y qué efecto tiene?",
+    "answer": "El labrum acetabular, que profundiza la cavidad."
+  },
+  {
+    "id": "5-a-2",
+    "bolilla": 5,
+    "topic": "Coxofemoral",
+    "kind": "corta",
+    "prompt": "¿Cuál es el aporte vascular principal a la cabeza femoral en el adulto?",
+    "answer": "Ramas retinaculares, principalmente de la circunfleja femoral medial."
+  },
+  {
+    "id": "5-a-oral",
+    "bolilla": 5,
+    "topic": "Coxofemoral",
+    "kind": "oral",
+    "prompt": "Coxofemoral. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Cabeza femoral en acetábulo con labrum. Los ligamentos iliofemoral, pubofemoral e isquiofemoral refuerzan la cápsula. Importa la irrigación retinacular de la cabeza, principalmente desde la circunfleja femoral medial.\n\nCoxofemoral: Diartrosis, esferoidea (enartrosis cotílica), multiaxial. Cabeza del fémur (2/3 de esfera) con el acetábulo ampliado por el labrum. Ligamentos: Iliofemoral de Bertin (Y anterior, frena hiperextensión), Pubofemoral, Isquiofemoral y ligamento redondo de la cabeza femoral (arteria del ligamento redondo de la obturatriz)."
+  },
+  {
+    "id": "5-m-1",
+    "bolilla": 5,
+    "topic": "Arteria Radial",
+    "kind": "corta",
+    "prompt": "¿Qué arteria da origen a la radial y con qué otra rama terminal se divide?",
+    "answer": "La braquial, que se divide en radial y cubital."
+  },
+  {
+    "id": "5-m-2",
+    "bolilla": 5,
+    "topic": "Arteria Radial",
+    "kind": "corta",
+    "prompt": "¿Por qué región dorsal de la muñeca pasa la radial y a qué arco contribuye principalmente?",
+    "answer": "Tabaquera anatómica; arco palmar profundo."
+  },
+  {
+    "id": "5-m-oral",
+    "bolilla": 5,
+    "topic": "Arteria Radial",
+    "kind": "oral",
+    "prompt": "Arteria Radial. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Rama terminal de la braquial. Recorre el antebrazo lateral, pasa por la tabaquera anatómica y contribuye sobre todo al arco palmar profundo.\n\nArteria Radial: Rama terminal lateral de la braquial. Desciende por el canal muscular y canal del pulso (entre tendón del braquiorradial y flexor radial del carpo). Cruza la tabaquera anatómica, perfora el 1er espacio interóseo y forma el Arco Palmar Profundo junto a la arteria cubitopalmar."
+  },
+  {
+    "id": "5-o-1",
+    "bolilla": 5,
+    "topic": "Páncreas",
+    "kind": "corta",
+    "prompt": "¿Qué parte del páncreas queda en el marco duodenal y cuál se acerca al hilio esplénico?",
+    "answer": "La cabeza en el marco duodenal y la cola cerca del hilio esplénico."
+  },
+  {
+    "id": "5-o-2",
+    "bolilla": 5,
+    "topic": "Páncreas",
+    "kind": "corta",
+    "prompt": "¿Con qué conducto suele unirse el pancreático principal antes de abrirse en el duodeno?",
+    "answer": "Con el colédoco."
+  },
+  {
+    "id": "5-o-oral",
+    "bolilla": 5,
+    "topic": "Páncreas",
+    "kind": "oral",
+    "prompt": "Páncreas. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Cabeza en el marco duodenal, cuello anterior a la confluencia portal, cuerpo hacia la izquierda y cola hacia el hilio esplénico. La mayor parte es retroperitoneal secundaria. El conducto principal suele unirse al colédoco antes de la papila mayor.\n\nPáncreas: Glándula mixta retroperitoneal en L1-L2. Cabeza con proceso unciforme (en pinza de Wilkie), cuello (delante de la vena porta), cuerpo y cola (hilio esplénico). Conducto principal de Wirsung (desemboca con el colédoco en la ampolla de Vater con el esfínter de Oddi en la 2ª porción duodenal) y accesorio de Santorini."
+  },
+  {
+    "id": "5-t-1",
+    "bolilla": 5,
+    "topic": "Conducto Inguinal",
+    "kind": "corta",
+    "prompt": "¿En qué estrato se abre cada anillo inguinal?",
+    "answer": "Profundo en la fascia transversalis; superficial en la aponeurosis del oblicuo externo."
+  },
+  {
+    "id": "5-t-2",
+    "bolilla": 5,
+    "topic": "Conducto Inguinal",
+    "kind": "corta",
+    "prompt": "¿Qué nervio recorre parte del conducto pero no entra por el anillo profundo?",
+    "answer": "Ilioinguinal."
+  },
+  {
+    "id": "5-t-oral",
+    "bolilla": 5,
+    "topic": "Conducto Inguinal",
+    "kind": "oral",
+    "prompt": "Conducto Inguinal. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Anillo profundo en fascia transversalis y superficial en aponeurosis del oblicuo externo. Contiene el cordón espermático o ligamento redondo. El ilioinguinal recorre parte del conducto y sale por el anillo superficial.\n\nConducto Inguinal: Trayecto de 4 cm sobre el ligamento inguinal. Pared anterior (aponeurosis del oblicuo externo), posterior (fascia transversalis), techo (tendón conjunto del oblicuo interno y transverso) y piso (ligamento inguinal). Anillo superficial (oblicuo externo) y profundo (fascia transversalis). Contenido: Cordón espermático (varón) o Ligamento redondo (mujer) y nervio ilioinguinal."
+  },
+  {
+    "id": "5-n-1",
+    "bolilla": 5,
+    "topic": "Tronco Cerebral",
+    "kind": "corta",
+    "prompt": "¿Cuáles son las tres porciones del tronco encefálico?",
+    "answer": "Mesencéfalo, puente y bulbo raquídeo."
+  },
+  {
+    "id": "5-n-2",
+    "bolilla": 5,
+    "topic": "Tronco Cerebral",
+    "kind": "corta",
+    "prompt": "¿En qué porción identificás las pirámides y las olivas en la cara anterior?",
+    "answer": "En el bulbo."
+  },
+  {
+    "id": "5-n-oral",
+    "bolilla": 5,
+    "topic": "Tronco Cerebral",
+    "kind": "oral",
+    "prompt": "Tronco Cerebral. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Mesencéfalo, puente y bulbo. Localizá pedúnculos cerebrales, surco basilar, pirámides y olivas. Relacioná su cara posterior con el IV ventrículo y ubicá las emergencias de pares craneales por niveles.\n\nTronco Cerebral: Mesencéfalo (pedúnculos cerebrales, origen del III par en la fosa interpeduncular; colículos y origen del IV par posterior). Protuberancia/Puente (surco basilar, origen del V par anterolateral; surco bulbopontino origen de VI, VII y VIII). Bulbo raquídeo (pirámides con decusación motora, olivas; surco preolivar origen del XII par, surco retroolivar origen de IX, X y XI)."
+  },
+  {
+    "id": "6-h-1",
+    "bolilla": 6,
+    "topic": "Frontal",
+    "kind": "corta",
+    "prompt": "¿Qué parte del frontal forma el techo orbitario?",
+    "answer": "Las porciones o láminas orbitarias."
+  },
+  {
+    "id": "6-h-2",
+    "bolilla": 6,
+    "topic": "Frontal",
+    "kind": "corta",
+    "prompt": "¿Qué accidentes sirven para orientar la cara anterior del frontal?",
+    "answer": "Glabela, arcos superciliares y bordes supraorbitarios."
+  },
+  {
+    "id": "6-h-oral",
+    "bolilla": 6,
+    "topic": "Frontal",
+    "kind": "oral",
+    "prompt": "Frontal. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Escama, porciones orbitarias y nasal. Reconocé glabela, borde supraorbitario, techo de las órbitas y senos frontales.\n\nFrontal: Hueso plano impar. Porción escamosa (glabela, arcos superciliares, eminencias frontales), porción orbitaria (techo de la órbita, fosa lagrimal anterolateral y fosita troclear anteromedial) y porción nasal (espina nasal). Foramen supraorbitario (nervio y vasos supraorbitarios)."
+  },
+  {
+    "id": "6-a-1",
+    "bolilla": 6,
+    "topic": "Talocrural",
+    "kind": "corta",
+    "prompt": "¿Qué superficies constituyen la articulación talocrural?",
+    "answer": "Mortaja distal de tibia y peroné con la tróclea del astrágalo."
+  },
+  {
+    "id": "6-a-2",
+    "bolilla": 6,
+    "topic": "Talocrural",
+    "kind": "corta",
+    "prompt": "¿Cuál es el ligamento medial del tobillo?",
+    "answer": "El deltoideo."
+  },
+  {
+    "id": "6-a-oral",
+    "bolilla": 6,
+    "topic": "Talocrural",
+    "kind": "oral",
+    "prompt": "Talocrural. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "La mortaja de tibia y peroné recibe la tróclea del astrágalo. Predominan dorsiflexión y flexión plantar. Recordá deltoideo medial y talofibulares y calcaneofibular lateralmente.\n\nTalocrural: Diartrosis gínglimo (troclear) monoaxial. Mortaja tibioperonea (superficie inferior tibia y ambos maléolos) encajando la tróclea astragalina. Ligamento deltoideo (medial) y complejo ligamentoso colateral lateral (talofibulares anterior y posterior, calcaneofibular). Flexión dorsal y plantar."
+  },
+  {
+    "id": "6-m-1",
+    "bolilla": 6,
+    "topic": "Músculos de la Mano (Tenar, Hipotenar, Interóseos)",
+    "kind": "corta",
+    "prompt": "¿Qué hacen los interóseos dorsales y los palmares con respecto al tercer dedo?",
+    "answer": "Los dorsales abducen y los palmares aducen."
+  },
+  {
+    "id": "6-m-2",
+    "bolilla": 6,
+    "topic": "Músculos de la Mano (Tenar, Hipotenar, Interóseos)",
+    "kind": "corta",
+    "prompt": "¿Qué lumbricales reciben típicamente el nervio mediano?",
+    "answer": "Primero y segundo, los dos laterales."
+  },
+  {
+    "id": "6-m-oral",
+    "bolilla": 6,
+    "topic": "Músculos de la Mano (Tenar, Hipotenar, Interóseos)",
+    "kind": "oral",
+    "prompt": "Músculos de la Mano (Tenar, Hipotenar, Interóseos). Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Ordená tenar, hipotenar, lumbricales e interóseos. Interóseos dorsales abducen y palmares aducen respecto al tercer dedo. El mediano inerva gran parte de la eminencia tenar y los dos lumbricales laterales. El cubital cubre la mayoría de los intrínsecos restantes.\n\nMúsculos de la Mano: Eminencia tenar (pulgar): Abductor corto, Oponente, Flexor corto (inervados por N. Mediano) y Aductor del pulgar (N. Cubital). Eminencia hipotenar (meñique): Palmar corto, Abductor, Flexor corto y Oponente del meñique (inervados por N. Cubital). Región media: 4 lumbricales (1 y 2 por N. Mediano; 3 y 4 por N. Cubital) y músculos interóseos palmares y dorsales (todos por N. Cubital)."
+  },
+  {
+    "id": "6-o-1",
+    "bolilla": 6,
+    "topic": "Pulmón y Pleura",
+    "kind": "corta",
+    "prompt": "¿Cómo difieren los lóbulos pulmonares de ambos lados?",
+    "answer": "Derecho con tres lóbulos e izquierdo con dos y língula."
+  },
+  {
+    "id": "6-o-2",
+    "bolilla": 6,
+    "topic": "Pulmón y Pleura",
+    "kind": "corta",
+    "prompt": "¿Dónde se encuentra el receso costodiafragmático?",
+    "answer": "Entre las porciones costal y diafragmática de la pleura parietal."
+  },
+  {
+    "id": "6-o-oral",
+    "bolilla": 6,
+    "topic": "Pulmón y Pleura",
+    "kind": "oral",
+    "prompt": "Pulmón y Pleura. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Rama de la braquial que cruza hacia el antebrazo medial, da la interósea común y entra a la mano por la región de Guyon. Es el aporte principal al arco palmar superficial.\n\nPulmón y Pleura: Pulmón derecho (3 lóbulos por fisuras oblicua y horizontal; 10 segmentos) y Pulmón izquierdo (2 lóbulos por fisura oblicua con língula; 8-9 segmentos). Hilio pulmonar: orden derecho VABV / BAVV; izquierdo AVBV. Pleura con hojas parietal y visceral que delimitan los recesos costodiafragmáticos."
+  },
+  {
+    "id": "6-t-1",
+    "bolilla": 6,
+    "topic": "Arteria Cubital",
+    "kind": "corta",
+    "prompt": "¿Qué rama de la cubital origina las interóseas anterior y posterior?",
+    "answer": "La arteria interósea común."
+  },
+  {
+    "id": "6-t-2",
+    "bolilla": 6,
+    "topic": "Arteria Cubital",
+    "kind": "corta",
+    "prompt": "¿A qué arco arterial de la mano contribuye predominantemente la cubital?",
+    "answer": "Al arco palmar superficial."
+  },
+  {
+    "id": "6-t-oral",
+    "bolilla": 6,
+    "topic": "Arteria Cubital",
+    "kind": "oral",
+    "prompt": "Arteria Cubital. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Derecho con tres lóbulos e izquierdo con dos y língula. Diferenciá hilio y raíz. Pleura visceral sobre pulmón y parietal en la pared. El receso costodiafragmático queda entre pleuras costal y diafragmática.\n\nArteria Cubital: Rama terminal medial de la braquial. Desciende medialmente con el nervio cubital detrás de los músculos epitrocleares. Pasa por el Canal de Guyon sobre el pisiforme y forma el Arco Palmar Superficial al unirse con la arteria radiopalmar."
+  },
+  {
+    "id": "6-n-1",
+    "bolilla": 6,
+    "topic": "Cerebelo",
+    "kind": "corta",
+    "prompt": "Enumerá las capas de la corteza cerebelosa de superficial a profunda.",
+    "answer": "Molecular, de células de Purkinje y granulosa."
+  },
+  {
+    "id": "6-n-2",
+    "bolilla": 6,
+    "topic": "Cerebelo",
+    "kind": "corta",
+    "prompt": "¿Qué estructuras conectan el cerebelo con el tronco?",
+    "answer": "Los pedúnculos cerebelosos superiores, medios e inferiores."
+  },
+  {
+    "id": "6-n-oral",
+    "bolilla": 6,
+    "topic": "Cerebelo",
+    "kind": "oral",
+    "prompt": "Cerebelo. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Vermis y hemisferios, tres lóbulos y tres pares de pedúnculos. La corteza tiene capas molecular, de Purkinje y granulosa. Coordina movimientos, equilibrio y aprendizaje motor.\n\nCerebelo: En fosa posterior bajo la tienda del cerebelo, dorsal al tronco y 4º ventrículo. Dos hemisferios unidos por el vermis. 4 pares de núcleos de sustancia gris profunda: Fastigio (vermis), Globoso, Emboliforme y Dentado (hemisferios). División funcional: Arquicerebelo (equilibrio), Paleocerebelo (postura y tono) y Neocerebelo (coordinación motora fina)."
+  },
+  {
+    "id": "7-h-1",
+    "bolilla": 7,
+    "topic": "Húmero",
+    "kind": "corta",
+    "prompt": "¿Qué nervio recorre el surco posterior de la diáfisis humeral?",
+    "answer": "Radial."
+  },
+  {
+    "id": "7-h-2",
+    "bolilla": 7,
+    "topic": "Húmero",
+    "kind": "corta",
+    "prompt": "¿Qué prominencia del húmero distal se articula con el radio?",
+    "answer": "El capítulo humeral."
+  },
+  {
+    "id": "7-h-oral",
+    "bolilla": 7,
+    "topic": "Húmero",
+    "kind": "oral",
+    "prompt": "Húmero. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Cabeza medial, tubérculos y surco intertubercular proximales. Surco del radial en la cara posterior. Distalmente, capítulo lateral para el radio y tróclea medial para el cúbito.\n\nHúmero: Hueso largo del brazo. Epífisis proximal: cabeza humeral, tubérculo mayor (troquíter) y tubérculo menor (troquín) separados por la corredera bicipital (surco intertubercular). Diáfisis: tuberosidad deltoidea (V deltoidea) y canal de torsión / surco del nervio radial. Epífisis distal: paleta humeral con tróclea, cóndilo (capítulo), epicóndilos medial (epitróclea) y lateral."
+  },
+  {
+    "id": "7-a-1",
+    "bolilla": 7,
+    "topic": "Temporomandibular (ATM)",
+    "kind": "corta",
+    "prompt": "¿En qué compartimento de la ATM predomina la rotación y en cuál la traslación?",
+    "answer": "Inferior en rotación y superior en traslación."
+  },
+  {
+    "id": "7-a-2",
+    "bolilla": 7,
+    "topic": "Temporomandibular (ATM)",
+    "kind": "corta",
+    "prompt": "¿Qué dos componentes óseos principales separa el disco de la ATM?",
+    "answer": "Cóndilo mandibular y superficie temporal de fosa mandibular y eminencia."
+  },
+  {
+    "id": "7-a-oral",
+    "bolilla": 7,
+    "topic": "Temporomandibular (ATM)",
+    "kind": "oral",
+    "prompt": "Temporomandibular (ATM). Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Cóndilo mandibular, fosa mandibular y eminencia del temporal, con disco interpuesto. Durante la apertura se combinan rotación en el compartimento inferior y traslación en el superior.\n\nTemporomandibular (ATM): Diartrosis bicondílea (doble elipsoidea). Cóndilo de la mandíbula con la fosa mandibular y tubérculo articular del temporal. Disco articular intermedio bicóncavo. Ligamentos intrínsecos medial/lateral y extrínsecos: esfenomandibular y estilomandibular. Movimientos: elevación, descenso, protrusión, retrusión y diducción. Inervación por N. Mandibular (V3)."
+  },
+  {
+    "id": "7-m-1",
+    "bolilla": 7,
+    "topic": "Región posterior del muslo",
+    "kind": "corta",
+    "prompt": "¿Cuál porción del bíceps femoral no nace en la tuberosidad isquiática?",
+    "answer": "La cabeza corta, que nace en el fémur."
+  },
+  {
+    "id": "7-m-2",
+    "bolilla": 7,
+    "topic": "Región posterior del muslo",
+    "kind": "corta",
+    "prompt": "¿Qué división del ciático inerva la cabeza corta del bíceps femoral?",
+    "answer": "La división fibular común."
+  },
+  {
+    "id": "7-m-oral",
+    "bolilla": 7,
+    "topic": "Región posterior del muslo",
+    "kind": "oral",
+    "prompt": "Región posterior del muslo. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Semitendinoso, semimembranoso y bíceps femoral. La mayoría nace en la tuberosidad isquiática y la división tibial del ciático los inerva. La cabeza corta del bíceps nace en el fémur y recibe la división fibular común.\n\nRegión posterior del muslo: Bíceps femoral (cabeza larga y corta), Semitendinoso y Semimembranoso. Origen común en la tuberosidad isquiática (la cabeza corta del bíceps en la línea áspera). Inserción en cabeza del peroné y cóndilo medial tibial. Flexión de pierna y extensión de cadera. Inervados por el Nervio Ciático."
+  },
+  {
+    "id": "7-o-1",
+    "bolilla": 7,
+    "topic": "Útero",
+    "kind": "corta",
+    "prompt": "¿Cómo se relacionan la arteria uterina y el uréter junto al cuello uterino?",
+    "answer": "La uterina cruza por encima del uréter."
+  },
+  {
+    "id": "7-o-2",
+    "bolilla": 7,
+    "topic": "Útero",
+    "kind": "corta",
+    "prompt": "Diferenciá anteversión y anteflexión.",
+    "answer": "La anteversión describe el ángulo del cuello respecto a la vagina; la anteflexión, el cuerpo respecto al cuello."
+  },
+  {
+    "id": "7-o-oral",
+    "bolilla": 7,
+    "topic": "Útero",
+    "kind": "oral",
+    "prompt": "Útero. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Fondo, cuerpo, istmo y cuello. Suele estar en anteversión y anteflexión. La arteria uterina cruza por encima del uréter cerca del cuello. Nombrá miometrio, endometrio y perimetrio.\n\nÚtero: Órgano muscular intrapélvico hueco en anteversoflexión. Fondo, cuerpo, istmo y cuello (cérvix). Relaciones: vejiga adelante (fondo de saco vesicouterino) y recto atrás (fondo de saco de Douglas). Medios de fijación: suelo pélvico (periné), ligamentos anchos (repliegues peritoneales), ligamentos redondos, uterosacros y cardinales (Mackenrodt). Irrigado por la arteria uterina (rama de ilíaca interna)."
+  },
+  {
+    "id": "7-t-1",
+    "bolilla": 7,
+    "topic": "Plexo Braquial",
+    "kind": "corta",
+    "prompt": "Ordená la organización del plexo braquial desde ramos ventrales a ramas terminales.",
+    "answer": "Raíces, troncos, divisiones, fascículos y ramas terminales."
+  },
+  {
+    "id": "7-t-2",
+    "bolilla": 7,
+    "topic": "Plexo Braquial",
+    "kind": "corta",
+    "prompt": "¿Con respecto a qué vaso se nombran sus fascículos?",
+    "answer": "A la segunda porción de la arteria axilar."
+  },
+  {
+    "id": "7-t-oral",
+    "bolilla": 7,
+    "topic": "Plexo Braquial",
+    "kind": "oral",
+    "prompt": "Plexo Braquial. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "C5–T1, raíces, troncos, divisiones y fascículos alrededor de la arteria axilar. Ramas terminales principales: musculocutáneo, axilar, radial, mediano y cubital.\n\nPlexo Braquial: Formado por ramos anteriores de C5 a T1. Troncos primarios: Superior (C5-C6), Medio (C7) e Inferior (C8-T1). Cada uno da ramas ant. y post. formando los fascículos: Lateral (ramas ant. de sup. y medio), Medial (rama ant. de inferior) y Posterior (las 3 ramas post.). Ramas terminales: Musculocutáneo, Mediano, Cubital, Radial y Axilar."
+  },
+  {
+    "id": "7-n-1",
+    "bolilla": 7,
+    "topic": "Sistema Nervioso Central (Generalidades)",
+    "kind": "corta",
+    "prompt": "¿Qué dos grandes estructuras componen el SNC?",
+    "answer": "Encéfalo y médula espinal."
+  },
+  {
+    "id": "7-n-2",
+    "bolilla": 7,
+    "topic": "Sistema Nervioso Central (Generalidades)",
+    "kind": "corta",
+    "prompt": "¿Cómo se denomina en el SNC un grupo de somas y un haz de axones?",
+    "answer": "Núcleo y tracto, respectivamente; la sustancia gris superficial puede organizarse como corteza."
+  },
+  {
+    "id": "7-n-oral",
+    "bolilla": 7,
+    "topic": "Sistema Nervioso Central (Generalidades)",
+    "kind": "oral",
+    "prompt": "Sistema Nervioso Central (Generalidades). Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Encéfalo y médula. Diferenciá sustancia gris, blanca, núcleos y tractos. Explicá la protección por hueso, meninges y LCR.\n\nSNC (Generalidades): Tubo neural embrionario. 3 vesículas encefálicas primarias (Prosencéfalo, Mesencéfalo, Rombencéfalo) que dan 5 secundarias: Telencéfalo (hemisferios), Diencéfalo (tálamo/hipotálamo), Mesencéfalo, Metencéfalo (puente y cerebelo) y Mielencéfalo (bulbo). Placas basales (motoras) y alares (sensitivas). Mielinización central por oligodendrocitos y periférica por células de Schwann."
+  },
+  {
+    "id": "8-h-1",
+    "bolilla": 8,
+    "topic": "Esternón",
+    "kind": "corta",
+    "prompt": "¿Qué tres porciones principales tiene el esternón?",
+    "answer": "Manubrio, cuerpo y apófisis xifoides."
+  },
+  {
+    "id": "8-h-2",
+    "bolilla": 8,
+    "topic": "Esternón",
+    "kind": "corta",
+    "prompt": "¿Qué cartílago costal se encuentra al nivel del ángulo esternal?",
+    "answer": "El segundo."
+  },
+  {
+    "id": "8-h-oral",
+    "bolilla": 8,
+    "topic": "Esternón",
+    "kind": "oral",
+    "prompt": "Esternón. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Manubrio, cuerpo y xifoides. El ángulo esternal señala el segundo cartílago costal y orienta el plano T4–T5.\n\nEsternón: Hueso plano anterior medio del tórax. Manubrio, cuerpo y apófisis xifoides. Escotadura yugular (horquilla esternal) y claviculares. Ángulo de Louis (manubrio-esternal a nivel de T4, articula la 2ª costilla). 7 escotaduras costales."
+  },
+  {
+    "id": "8-a-1",
+    "bolilla": 8,
+    "topic": "Radiocarpiana",
+    "kind": "corta",
+    "prompt": "¿Qué tipo de articulación sinovial es la radiocarpiana?",
+    "answer": "Elipsoidea o condílea biaxial."
+  },
+  {
+    "id": "8-a-2",
+    "bolilla": 8,
+    "topic": "Radiocarpiana",
+    "kind": "corta",
+    "prompt": "¿Qué movimientos se describen en sus dos ejes?",
+    "answer": "Flexión y extensión; desviación radial y cubital."
+  },
+  {
+    "id": "8-a-oral",
+    "bolilla": 8,
+    "topic": "Radiocarpiana",
+    "kind": "oral",
+    "prompt": "Radiocarpiana. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Mostrá radio distal y disco frente a escafoides, semilunar y piramidal. Diferenciá los movimientos de la muñeca de la pronosupinación, que ocurre en las radiocubitales.\n\nRadiocarpiana: Diartrosis elipsoidea condílea biaxial. Cavidad glenoidea radial + ligamento triangular articulando con el cóndilo carpiano (escafoides, semilunar, piramidal). Ligamentos radiocarpiano palmar, dorsal y colaterales."
+  },
+  {
+    "id": "8-m-1",
+    "bolilla": 8,
+    "topic": "Infrahioideos",
+    "kind": "corta",
+    "prompt": "Enumerá los cuatro infrahioideos.",
+    "answer": "Esternohioideo, esternotiroideo, omohioideo y tirohioideo."
+  },
+  {
+    "id": "8-m-2",
+    "bolilla": 8,
+    "topic": "Infrahioideos",
+    "kind": "corta",
+    "prompt": "¿Qué infrahioideo recibe C1 a través del hipogloso?",
+    "answer": "El tirohioideo."
+  },
+  {
+    "id": "8-m-oral",
+    "bolilla": 8,
+    "topic": "Infrahioideos",
+    "kind": "oral",
+    "prompt": "Infrahioideos. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Esternohioideo, omohioideo, esternotiroideo y tirohioideo. En conjunto estabilizan o descienden estructuras hioideas y laríngeas. Los primeros tres reciben el asa cervical y el tirohioideo fibras de C1 que viajan con XII.\n\nInfrahioideos: Plano superficial: Esternohioideo (esternocleidohioideo) y Omohioideo (digástrico con vientre sup. e inf.). Plano profundo: Esternotiroideo y Tirohioideo. Descienden el hioides y la laringe. Inervados por el Asa del Hipogloso (asa cervical C1-C3), excepto el tirohioideo que recibe rama de C1 transportada por el XII par."
+  },
+  {
+    "id": "8-o-1",
+    "bolilla": 8,
+    "topic": "Árbol Bronquial",
+    "kind": "corta",
+    "prompt": "Ordená las vías desde tráquea hasta bronquiolos.",
+    "answer": "Tráquea, bronquios principales, lobares, segmentarios y bronquiolos."
+  },
+  {
+    "id": "8-o-2",
+    "bolilla": 8,
+    "topic": "Árbol Bronquial",
+    "kind": "corta",
+    "prompt": "¿Cómo se compara el bronquio principal derecho con el izquierdo?",
+    "answer": "Suele ser más ancho, corto y vertical."
+  },
+  {
+    "id": "8-o-oral",
+    "bolilla": 8,
+    "topic": "Árbol Bronquial",
+    "kind": "oral",
+    "prompt": "Árbol Bronquial. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Tráquea, bronquios principales, lobares, segmentarios y bronquiolos. El principal derecho suele ser más vertical, corto y ancho.\n\nÁrbol Bronquial: Carina traqueal a nivel de T5 bifurca en Bronquio principal derecho (más ancho, corto y vertical) e izquierdo (más horizontal y largo). Segmentación bronquial derecha: Bronquio lobar superior (apical, posterior, anterior), medio (lateral, medial) e inferior (apical de Nelson, basal medial/cardíaco, basal anterior, basal lateral, basal posterior). Mnemónico del texto: \"APA - LAME - Nelson y sus 4 bases\". Izquierda sin basal medial."
+  },
+  {
+    "id": "8-t-1",
+    "bolilla": 8,
+    "topic": "Anillo Femoral (Crural)",
+    "kind": "corta",
+    "prompt": "¿Qué estructura limita lateralmente el anillo femoral?",
+    "answer": "La vena femoral."
+  },
+  {
+    "id": "8-t-2",
+    "bolilla": 8,
+    "topic": "Anillo Femoral (Crural)",
+    "kind": "corta",
+    "prompt": "¿Qué ligamentos delimitan el anillo hacia anterior, medial y posterior?",
+    "answer": "Inguinal anterior, lacunar medial y pectíneo posterior."
+  },
+  {
+    "id": "8-t-oral",
+    "bolilla": 8,
+    "topic": "Anillo Femoral (Crural)",
+    "kind": "oral",
+    "prompt": "Anillo Femoral (Crural). De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Entrada proximal del canal femoral. Ligamento inguinal anterior, lacunar medial, vena femoral lateral y ligamento pectíneo posterior. El canal ocupa el compartimento medial de la vaina femoral.\n\nAnillo Femoral (Crural): Base del conducto femoral bajo el ligamento inguinal. Límites: Anterior (ligamento inguinal), Posterior (ligamento pectíneo de Cooper), Medial (ligamento lacunar de Gimbernat), Lateral (vena femoral separada por tabique). Contiene vasos linfáticos y el ganglio de Cloquet/Rosenmüller."
+  },
+  {
+    "id": "8-n-1",
+    "bolilla": 8,
+    "topic": "Sistema Nervioso Periférico",
+    "kind": "corta",
+    "prompt": "¿Qué diferencia hay entre aferente y eferente?",
+    "answer": "Aferente lleva información hacia el SNC; eferente lleva señales desde el SNC hacia efectores."
+  },
+  {
+    "id": "8-n-2",
+    "bolilla": 8,
+    "topic": "Sistema Nervioso Periférico",
+    "kind": "corta",
+    "prompt": "¿Qué diferencia el componente motor somático del autónomo?",
+    "answer": "El somático va principalmente a músculo esquelético. El autónomo regula músculo liso, cardíaco y glándulas."
+  },
+  {
+    "id": "8-n-oral",
+    "bolilla": 8,
+    "topic": "Sistema Nervioso Periférico",
+    "kind": "oral",
+    "prompt": "Sistema Nervioso Periférico. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Pares craneales y nervios espinales, ganglios y terminaciones periféricas. Ordená aferencias sensitivas, eferencias somáticas y eferencias autónomas.\n\nSNP: Formado por nervios craneales (12 pares), nervios espinales (31 pares: 8C, 12T, 5L, 5S, 1Co), ganglios y plexos nerviosos. Fibras aferentes sensitivas (entran por la raíz dorsal con ganglio espinal) y eferentes motoras (salen por la raíz ventral)."
+  },
+  {
+    "id": "9-h-1",
+    "bolilla": 9,
+    "topic": "Coxal",
+    "kind": "corta",
+    "prompt": "¿Qué tres huesos se fusionan en el acetábulo?",
+    "answer": "Ilion, isquion y pubis."
+  },
+  {
+    "id": "9-h-2",
+    "bolilla": 9,
+    "topic": "Coxal",
+    "kind": "corta",
+    "prompt": "¿Hacia dónde orientás el acetábulo y la tuberosidad isquiática?",
+    "answer": "Acetábulo lateral y tuberosidad posteroinferior."
+  },
+  {
+    "id": "9-h-oral",
+    "bolilla": 9,
+    "topic": "Coxal",
+    "kind": "oral",
+    "prompt": "Coxal. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Ilion, isquion y pubis confluyen en el acetábulo. Orientá acetábulo lateral, pubis anterior y tuberosidad isquiática posteroinferior.\n\nCoxal: Hueso plano ilíaco formado por unión de Ilion, Isquion y Pubis en el acetábulo. Cara lateral: fosa ilíaca externa con líneas glúteas, acetábulo (carilla semilunar y fosa acetabular) y foramen obturador. Cara medial: fosa ilíaca interna y carilla auricular. Borde anterior con espinas ilíacas anterosuperior y anteroinferior."
+  },
+  {
+    "id": "9-a-1",
+    "bolilla": 9,
+    "topic": "Radiocarpiana",
+    "kind": "corta",
+    "prompt": "¿Por qué la ulna no contacta directamente con la fila proximal del carpo?",
+    "answer": "Porque se interpone el disco articular distal."
+  },
+  {
+    "id": "9-a-2",
+    "bolilla": 9,
+    "topic": "Radiocarpiana",
+    "kind": "corta",
+    "prompt": "¿La pronación es un movimiento de la radiocarpiana?",
+    "answer": "No. Ocurre principalmente en las articulaciones radiocubitales proximal y distal."
+  },
+  {
+    "id": "9-a-oral",
+    "bolilla": 9,
+    "topic": "Radiocarpiana",
+    "kind": "oral",
+    "prompt": "Radiocarpiana. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Clasificala como sinovial elipsoidea. Ubicá el disco articular y nombrá los movimientos en dos ejes.\n\nRadiocarpiana: Diartrosis condílea biaxial del miembro superior entre el antebrazo y los huesos escafoides, semilunar y piramidal."
+  },
+  {
+    "id": "9-m-1",
+    "bolilla": 9,
+    "topic": "Masticadores",
+    "kind": "corta",
+    "prompt": "¿Cuál es la rama que inerva los cuatro músculos masticadores?",
+    "answer": "V3, nervio mandibular."
+  },
+  {
+    "id": "9-m-2",
+    "bolilla": 9,
+    "topic": "Masticadores",
+    "kind": "corta",
+    "prompt": "¿Qué músculo ayuda a protruir la mandíbula y desplaza anteriormente el complejo condilar?",
+    "answer": "Pterigoideo lateral."
+  },
+  {
+    "id": "9-m-oral",
+    "bolilla": 9,
+    "topic": "Masticadores",
+    "kind": "oral",
+    "prompt": "Masticadores. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Temporal, masetero y pterigoideos medial y lateral, inervados por V3. Temporal, masetero y pterigoideo medial elevan la mandíbula. El lateral ayuda a protruir y abrir.\n\nMasticadores: Masetero (potente elevador en la rama mandibular), Temporal (en la fosa temporal inserto en apófisis coronoides; eleva y retrae), Pterigoideo medial (elevador interno) y Pterigoideo lateral (en cuello del cóndilo y disco de ATM; protruye y diducción). Todos inervados por ramos motores del Nervio Mandibular (V3)."
+  },
+  {
+    "id": "9-o-1",
+    "bolilla": 9,
+    "topic": "Corazón: Configuración Interna",
+    "kind": "corta",
+    "prompt": "¿Qué válvulas tienen cuerdas tendinosas y músculos papilares?",
+    "answer": "La tricúspide y la mitral."
+  },
+  {
+    "id": "9-o-2",
+    "bolilla": 9,
+    "topic": "Corazón: Configuración Interna",
+    "kind": "corta",
+    "prompt": "Ordená las cuatro válvulas empezando por la salida de aurícula derecha.",
+    "answer": "Tricúspide, pulmonar, mitral y aórtica, con pulmón entre pulmonar y mitral."
+  },
+  {
+    "id": "9-o-oral",
+    "bolilla": 9,
+    "topic": "Corazón: Configuración Interna",
+    "kind": "oral",
+    "prompt": "Corazón: Configuración Interna. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Seguí la sangre por cavidades derechas, pulmones y cavidades izquierdas. Tricúspide y mitral tienen cuerdas y papilares. Las válvulas pulmonar y aórtica son semilunares.\n\nCorazón - Configuración Interna: Aurícula derecha: orificios de VCS, VCI (válvula de Eustaquio), seno coronario (válvula de Tebesio), fosa oval delimitada por el anillo de Vieussens y músculos pectíneos. Válvula tricúspide comunica con ventrículo derecho (músculos papilares ant, post y septal de Luschka) hacia el tronco pulmonar. Aurícula izquierda: lisa, recibe las 4 venas pulmonares. Válvula mitral/bicúspide comunica con ventrículo izquierdo (pared gruesa de 9-10 mm, trabéculas carnosas) que expulsa sangre a la aorta."
+  },
+  {
+    "id": "9-t-1",
+    "bolilla": 9,
+    "topic": "Plexo Sacro",
+    "kind": "corta",
+    "prompt": "¿En la cara de qué músculo se apoya el plexo sacro?",
+    "answer": "En la cara anterior del piriforme."
+  },
+  {
+    "id": "9-t-2",
+    "bolilla": 9,
+    "topic": "Plexo Sacro",
+    "kind": "corta",
+    "prompt": "¿Qué nervio glúteo atraviesa la escotadura ciática mayor por encima del piriforme?",
+    "answer": "Glúteo superior."
+  },
+  {
+    "id": "9-t-oral",
+    "bolilla": 9,
+    "topic": "Plexo Sacro",
+    "kind": "oral",
+    "prompt": "Plexo Sacro. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Tronco lumbosacro L4–L5 y ramos S1–S4, sobre el piriforme. Identificá ciático, glúteos superior e inferior y pudendo. El glúteo superior sale por encima del piriforme.\n\nPlexo Sacro: Formado por el tronco lumbosacro (L4-L5) y ramos anteriores de S1 a S4 sobre la cara anterior del músculo piriforme en la pelvis. Rama terminal principal: Nervio Ciático (sale por el foramen ciático mayor bajo el piriforme). Ramas colaterales: nervios glúteo superior, glúteo inferior, pudendo y cutáneo femoral posterior."
+  },
+  {
+    "id": "9-n-1",
+    "bolilla": 9,
+    "topic": "Pares Craneales III y V",
+    "kind": "corta",
+    "prompt": "¿Qué músculos extraoculares no dependen del III?",
+    "answer": "Recto lateral, del VI, y oblicuo superior, del IV."
+  },
+  {
+    "id": "9-n-2",
+    "bolilla": 9,
+    "topic": "Pares Craneales III y V",
+    "kind": "corta",
+    "prompt": "¿Cuáles son las tres divisiones del V y por dónde salen?",
+    "answer": "Oftálmica V1 por fisura orbitaria superior, maxilar V2 por redondo y mandibular V3 por oval."
+  },
+  {
+    "id": "9-n-oral",
+    "bolilla": 9,
+    "topic": "Pares Craneales III y V",
+    "kind": "oral",
+    "prompt": "Pares Craneales III y V. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "III mueve la mayoría de músculos extraoculares, eleva el párpado y lleva parasimpático pupilar. V lleva sensibilidad facial y su rama mandibular participa en masticación. V1 sale por fisura superior, V2 por redondo y V3 por oval.\n\nPares Craneales III y V: III Oculomotor: motor somático (mueve recto sup, inf, medial, oblicuo menor y elevador del párpado) y parasimpático visceral de Edinger-Westphal (esfínter pupilar: miosis y acomodación). Sale por la fisura orbitaria superior. V Trigémino: mixto. Sensitivo de la cara con ganglio de Gasser/semilunar. 3 ramas: V1 oftálmico (fisura orbitaria superior), V2 maxilar (foramen redondo) y V3 mandibular (foramen oval; motor masticatorio)."
+  },
+  {
+    "id": "10-h-1",
+    "bolilla": 10,
+    "topic": "Temporal",
+    "kind": "corta",
+    "prompt": "¿Qué nervios entran al meato acústico interno?",
+    "answer": "Facial VII y vestibulococlear VIII."
+  },
+  {
+    "id": "10-h-2",
+    "bolilla": 10,
+    "topic": "Temporal",
+    "kind": "corta",
+    "prompt": "¿Qué nervio sale por el foramen estilomastoideo?",
+    "answer": "Facial VII."
+  },
+  {
+    "id": "10-h-oral",
+    "bolilla": 10,
+    "topic": "Temporal",
+    "kind": "oral",
+    "prompt": "Temporal. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Partes escamosa, petrosa, mastoidea y timpánica, más proceso estiloides. Relacioná el conducto carotídeo, el meato acústico interno y el foramen estilomastoideo con sus contenidos.\n\nTemporal: Hueso par en la base y pared lateral del cráneo. Porción escamosa (apófisis cigomática, fosa mandibular de la ATM), porción timpánica (conducto auditivo externo) y porción petrosa (peñasco: contiene oído medio e interno, conducto auditivo interno, acueducto facial, conducto carotídeo, apófisis estiloides y apófisis mastoides)."
+  },
+  {
+    "id": "10-a-1",
+    "bolilla": 10,
+    "topic": "Codo",
+    "kind": "corta",
+    "prompt": "¿En qué dirección ocurre la flexoextensión del codo y qué articulaciones participan?",
+    "answer": "En el plano sagital, mediante humerocubital y humerorradial."
+  },
+  {
+    "id": "10-a-2",
+    "bolilla": 10,
+    "topic": "Codo",
+    "kind": "corta",
+    "prompt": "¿Qué articulación proximal del antebrazo funciona como trocoide?",
+    "answer": "La radiocubital proximal."
+  },
+  {
+    "id": "10-a-oral",
+    "bolilla": 10,
+    "topic": "Codo",
+    "kind": "oral",
+    "prompt": "Codo. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Tróclea y cúbito medialmente. Capítulo y cabeza radial lateralmente. Recordá colaterales y ligamento anular antes de describir movimientos.\n\nCodo: Diartrosis compuesta. Troclear en articulación humerocubital, esferoidea en humerorradial y trocoide en radiocubital proximal. Permite flexión, extensión y movimientos de pronosupinación."
+  },
+  {
+    "id": "10-m-1",
+    "bolilla": 10,
+    "topic": "Región posterior de la pierna",
+    "kind": "corta",
+    "prompt": "¿Cuál es el nervio principal del compartimento posterior de la pierna?",
+    "answer": "El tibial."
+  },
+  {
+    "id": "10-m-2",
+    "bolilla": 10,
+    "topic": "Región posterior de la pierna",
+    "kind": "corta",
+    "prompt": "Nombrá dos músculos superficiales y dos profundos de la pierna posterior.",
+    "answer": "Gastrocnemio y sóleo; tibial posterior y flexor largo de los dedos, por ejemplo."
+  },
+  {
+    "id": "10-m-oral",
+    "bolilla": 10,
+    "topic": "Región posterior de la pierna",
+    "kind": "oral",
+    "prompt": "Región posterior de la pierna. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Tríceps sural y plantar en el plano superficial. Poplíteo, tibial posterior y flexores largos en el profundo. El nervio tibial inerva el compartimento.\n\nRegión posterior de la pierna: Plano superficial: Tríceps sural (Gastrocnemio medial y lateral + Sóleo) insertados mediante el potente tendón calcáneo de Aquiles en la tuberosidad del calcáneo; músculo plantar. Plano profundo: Poplíteo, Flexor largo de los dedos, Tibial posterior y Flexor largo del dedo gordo. Todos inervados por el Nervio Tibial."
+  },
+  {
+    "id": "10-o-1",
+    "bolilla": 10,
+    "topic": "Uretra Masculina y Femenina",
+    "kind": "corta",
+    "prompt": "Ordená las porciones de la uretra masculina desde vejiga.",
+    "answer": "Intramural o preprostática, prostática, membranosa y esponjosa."
+  },
+  {
+    "id": "10-o-2",
+    "bolilla": 10,
+    "topic": "Uretra Masculina y Femenina",
+    "kind": "corta",
+    "prompt": "¿Dónde se abre la uretra femenina?",
+    "answer": "En el vestíbulo, anterior al orificio vaginal."
+  },
+  {
+    "id": "10-o-oral",
+    "bolilla": 10,
+    "topic": "Uretra Masculina y Femenina",
+    "kind": "oral",
+    "prompt": "Uretra Masculina y Femenina. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "La femenina es corta y abre en el vestíbulo. En la masculina distinguí porciones intramural o preprostática, prostática, membranosa y esponjosa. Ubicá esfínter externo y desembocaduras prostáticas.\n\nUretra Masculina y Femenina: Uretra masculina (~16 cm): porción intramural/preprostática, prostática (colículo seminal con utrículo y conductos eyaculadores), membranosa (atraviesa diafragma urogenital con esfínter externo) y esponjosa (dentro del cuerpo esponjoso del pene). Uretra femenina (~4 cm): trayecto recto desde cuello vesical hasta el vestíbulo vulvar anterior a la vagina."
+  },
+  {
+    "id": "10-t-1",
+    "bolilla": 10,
+    "topic": "Arteria Femoral",
+    "kind": "corta",
+    "prompt": "¿Qué arteria pasa a llamarse femoral después del ligamento inguinal?",
+    "answer": "La ilíaca externa."
+  },
+  {
+    "id": "10-t-2",
+    "bolilla": 10,
+    "topic": "Arteria Femoral",
+    "kind": "corta",
+    "prompt": "¿En qué punto pasa a llamarse poplítea?",
+    "answer": "Al atravesar el hiato del aductor mayor."
+  },
+  {
+    "id": "10-t-oral",
+    "bolilla": 10,
+    "topic": "Arteria Femoral",
+    "kind": "oral",
+    "prompt": "Arteria Femoral. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Continúa a la ilíaca externa bajo el ligamento inguinal. Pasa por triángulo y conducto aductor. Tras el hiato aductor se denomina poplítea. La profunda es una rama importante del muslo.\n\nArteria Femoral: Continuación de la ilíaca externa tras cruzar la laguna vascular. Atraviesa el Triángulo de Scarpa (bordeada por el sartorio, aductor largo y ligamento inguinal; contenida junto a la vena femoral y nervio femoral). Sigue por el conducto aductor de Hunter y termina en el hiato del aductor mayor convirtiéndose en arteria poplítea."
+  },
+  {
+    "id": "10-n-1",
+    "bolilla": 10,
+    "topic": "Pares Craneales I y X",
+    "kind": "corta",
+    "prompt": "¿Qué lámina atraviesan los filetes del I?",
+    "answer": "La lámina cribosa del etmoides."
+  },
+  {
+    "id": "10-n-2",
+    "bolilla": 10,
+    "topic": "Pares Craneales I y X",
+    "kind": "corta",
+    "prompt": "¿Cómo difieren los recorridos de los recurrentes laríngeos derecho e izquierdo?",
+    "answer": "El derecho rodea la subclavia derecha y el izquierdo el arco aórtico."
+  },
+  {
+    "id": "10-n-oral",
+    "bolilla": 10,
+    "topic": "Pares Craneales I y X",
+    "kind": "oral",
+    "prompt": "Pares Craneales I y X. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "I lleva olfato a través de la lámina cribosa. X sale por foramen yugular y distribuye ramas faríngeas, laríngeas, cardíacas y viscerales. Recordá el trayecto desigual de ambos recurrentes laríngeos.\n\nPares Craneales I y X: I Olfatorio: sensorial. Neuronas bipolares en la mucosa olfatoria pituitaria amarilla atraviesan los orificios de la lámina cribosa del etmoides al bulbo olfatorio. X Vago (Neumogástrico): mixto y parasimpático. Origen real bulbar (núcleo ambiguo, dorsal del vago, tracto solitario). Emerge del surco retroolivar y sale del cráneo por el foramen yugular. Inerva músculos de la laringe (fonación por laríngeos recurrentes) y vísceras toracoabdominales."
+  },
+  {
+    "id": "11-h-1",
+    "bolilla": 11,
+    "topic": "Maxilar",
+    "kind": "corta",
+    "prompt": "Nombrá los cuatro procesos del maxilar.",
+    "answer": "Frontal, cigomático, alveolar y palatino."
+  },
+  {
+    "id": "11-h-2",
+    "bolilla": 11,
+    "topic": "Maxilar",
+    "kind": "corta",
+    "prompt": "¿Qué nervio emerge por el foramen infraorbitario?",
+    "answer": "Infraorbitario, continuación de V2."
+  },
+  {
+    "id": "11-h-oral",
+    "bolilla": 11,
+    "topic": "Maxilar",
+    "kind": "oral",
+    "prompt": "Maxilar. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Cuerpo con seno maxilar y procesos frontal, cigomático, alveolar y palatino. Contribuye a órbita, cavidad nasal y paladar duro. Ubicá conducto y foramen infraorbitarios.\n\nMaxilar: Hueso par central del viscerocráneo. Cuerpo piramidal con el seno maxilar. 4 apófisis: frontal (hacia el hueso frontal), cigomática (hacia el malar), alveolar (para las piezas dentarias superiores) y palatina (horizontal, forma la mayor parte del paladar duro). Foramen infraorbitario."
+  },
+  {
+    "id": "11-a-1",
+    "bolilla": 11,
+    "topic": "Glenohumeral",
+    "kind": "corta",
+    "prompt": "¿Qué nervio se relaciona con el cuello quirúrgico del húmero?",
+    "answer": "Axilar."
+  },
+  {
+    "id": "11-a-2",
+    "bolilla": 11,
+    "topic": "Glenohumeral",
+    "kind": "corta",
+    "prompt": "¿Cuáles son los tres ligamentos glenohumerales capsulares?",
+    "answer": "Superior, medio e inferior."
+  },
+  {
+    "id": "11-a-oral",
+    "bolilla": 11,
+    "topic": "Glenohumeral",
+    "kind": "oral",
+    "prompt": "Glenohumeral. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Nombrá glenoides, labrum y cabeza humeral. Describí el refuerzo anterior capsuloligamentario y la función estabilizadora del manguito. El nervio axilar pasa cerca del cuello quirúrgico.\n\nGlenohumeral: Enartrosis multiaxial del hombro entre la cabeza humeral y la cavidad glenoidea escapular."
+  },
+  {
+    "id": "11-m-1",
+    "bolilla": 11,
+    "topic": "Pelvitrocantéreos",
+    "kind": "corta",
+    "prompt": "Nombrá los rotadores laterales cortos pelvitrocantéreos.",
+    "answer": "Piriforme, obturadores interno y externo, gemelos superior e inferior y cuadrado femoral."
+  },
+  {
+    "id": "11-m-2",
+    "bolilla": 11,
+    "topic": "Pelvitrocantéreos",
+    "kind": "corta",
+    "prompt": "¿Entre qué referencias transcurre el cuadrado femoral?",
+    "answer": "Desde el borde lateral de la tuberosidad isquiática hasta la cresta intertrocantérea, cerca del tubérculo cuadrado."
+  },
+  {
+    "id": "11-m-oral",
+    "bolilla": 11,
+    "topic": "Pelvitrocantéreos",
+    "kind": "oral",
+    "prompt": "Pelvitrocantéreos. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Piriforme, obturadores, gemelos y cuadrado femoral. Son rotadores laterales cortos de la cadera y estabilizadores. Usá el piriforme como referencia para las salidas de la pelvis.\n\nPelvitrocantéreos: Piriforme (piramidal de la pelvis), Obturador interno, Gemelo superior, Gemelo inferior, Cuadrado femoral y Obturador externo. Desde la pelvis al trocánter mayor del fémur. Acción principal: rotación lateral (externa) del muslo en la cadera."
+  },
+  {
+    "id": "11-o-1",
+    "bolilla": 11,
+    "topic": "Vías Biliares y Bazo",
+    "kind": "corta",
+    "prompt": "¿Qué conductos se unen para formar el colédoco?",
+    "answer": "Hepático común y cístico."
+  },
+  {
+    "id": "11-o-2",
+    "bolilla": 11,
+    "topic": "Vías Biliares y Bazo",
+    "kind": "corta",
+    "prompt": "¿Qué segmento pancreático se acerca al hilio del bazo?",
+    "answer": "La cola."
+  },
+  {
+    "id": "11-o-oral",
+    "bolilla": 11,
+    "topic": "Vías Biliares y Bazo",
+    "kind": "oral",
+    "prompt": "Vías Biliares y Bazo. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Hepáticos derecho e izquierdo forman el común. El cístico se une a él para formar el colédoco. El bazo es intraperitoneal, en hipocondrio izquierdo, relacionado con estómago, riñón y cola pancreática.\n\nVías Biliares y Bazo: Vías biliares: conductillos intrahepáticos forman los conductos hepáticos derecho e izquierdo, que se unen en el conducto hepático común. Este recibe al conducto cístico de la vesícula biliar y forma el Conducto Colédoco. Colédoco desemboca junto al conducto de Wirsung en la ampolla de Vater (esfínter de Oddi) en la 2ª porción del duodeno. Bazo: órgano linfoide en hipocondrio izquierdo, celda esplénica tras el estómago. Pedículo esplénico en la cara visceral."
+  },
+  {
+    "id": "11-n-1",
+    "bolilla": 11,
+    "topic": "Pares craneales VI y X",
+    "kind": "corta",
+    "prompt": "¿Qué músculo inerva el VI y qué movimiento produce?",
+    "answer": "Recto lateral; abducción ocular."
+  },
+  {
+    "id": "11-n-2",
+    "bolilla": 11,
+    "topic": "Pares craneales VI y X",
+    "kind": "corta",
+    "prompt": "¿Qué foramen craneal atraviesa el vago?",
+    "answer": "El foramen yugular."
+  },
+  {
+    "id": "11-n-oral",
+    "bolilla": 11,
+    "topic": "Pares craneales VI y X",
+    "kind": "oral",
+    "prompt": "Pares craneales VI y X. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "VI sale por fisura orbitaria superior e inerva recto lateral. X sale por yugular y da ramas cervicales y viscerales. Separá la función motora ocular de la distribución visceral.\n\nPares Craneales VI y X: VI Abducens (Motor Ocular Externo): motor. Núcleo pontino, emerge por el surco bulbopontino y sale por la fisura orbitaria superior para inervar el músculo recto lateral del ojo (abducción ocular). X Vago: nervio de la deglución, fonación y control parasimpático de órganos torácicos y digestivos hasta el ángulo esplénico del colon."
+  },
+  {
+    "id": "12-h-1",
+    "bolilla": 12,
+    "topic": "Base del cráneo: Exocráneo",
+    "kind": "corta",
+    "prompt": "¿Qué estructuras articulan con el atlas a ambos lados del foramen magno?",
+    "answer": "Cóndilos occipitales."
+  },
+  {
+    "id": "12-h-2",
+    "bolilla": 12,
+    "topic": "Base del cráneo: Exocráneo",
+    "kind": "corta",
+    "prompt": "¿Qué orificio se encuentra en la porción petrosa y transmite la carótida interna?",
+    "answer": "Conducto carotídeo."
+  },
+  {
+    "id": "12-h-oral",
+    "bolilla": 12,
+    "topic": "Base del cráneo: Exocráneo",
+    "kind": "oral",
+    "prompt": "Base del cráneo: Exocráneo. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Ordená por zonas. Anterior con paladar y arco alveolar, media desde coanas y pterigoides a la región temporal, posterior alrededor del foramen magno con cóndilos occipitales. Ubicá también los orificios oval, espinoso, carotídeo y yugular.\n\nBase del cráneo: Exocráneo: Superficie externa de la base. Zona facial anterior (paladar duro óseo, foramen incisivo, coanas nasales); Zona media/yugular (alas mayores del esfenoides, foramen oval, espinoso, conducto carotídeo, fosa yugular, apófisis estiloides); Zona occipital posterior (foramen magno, cóndilos del occipital, apófisis mastoides, líneas nucales y cresta occipital externa)."
+  },
+  {
+    "id": "12-m-1",
+    "bolilla": 12,
+    "topic": "Anchos del abdomen",
+    "kind": "corta",
+    "prompt": "Ordená los músculos anchos abdominales de superficial a profundo.",
+    "answer": "Oblicuo externo, oblicuo interno y transverso."
+  },
+  {
+    "id": "12-m-2",
+    "bolilla": 12,
+    "topic": "Anchos del abdomen",
+    "kind": "corta",
+    "prompt": "¿En qué dirección general van las fibras del oblicuo externo en la pared anterolateral?",
+    "answer": "Inferomedialmente."
+  },
+  {
+    "id": "12-m-oral",
+    "bolilla": 12,
+    "topic": "Anchos del abdomen",
+    "kind": "oral",
+    "prompt": "Anchos del abdomen. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Oblicuo externo, oblicuo interno y transverso, desde superficial a profundo. Compará dirección de fibras y seguí las aponeurosis hacia la vaina del recto y la línea alba.\n\nAnchos del abdomen: Oblicuo externo (fibras hacia abajo y adelante), Oblicuo interno (fibras hacia arriba y adelante) y Transverso del abdomen (fibras horizontales compresoras de las vísceras). Sus aponeurosis forman la vaina de los rectos y el tendón conjunto. Inervados por los nervios intercostales inferiores T7-T11, subcostal T12, iliohipogástrico e ilioinguinal."
+  },
+  {
+    "id": "12-o-1",
+    "bolilla": 12,
+    "topic": "Glándula Mamaria",
+    "kind": "corta",
+    "prompt": "¿Qué estructuras fibrosas fijan el tejido mamario a la dermis?",
+    "answer": "Ligamentos suspensorios de Cooper."
+  },
+  {
+    "id": "12-o-2",
+    "bolilla": 12,
+    "topic": "Glándula Mamaria",
+    "kind": "corta",
+    "prompt": "¿Hacia qué grupo regional se dirige gran parte de su linfa?",
+    "answer": "Hacia ganglios axilares, en particular los pectorales."
+  },
+  {
+    "id": "12-o-oral",
+    "bolilla": 12,
+    "topic": "Glándula Mamaria",
+    "kind": "oral",
+    "prompt": "Glándula Mamaria. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Glándula subcutánea sobre fascia pectoral con prolongación axilar. Conductos hacia pezón y ligamentos suspensorios hacia piel. La mayor parte del drenaje linfático va a ganglios axilares. También hay drenaje paraesternal.\n\nGlándula Mamaria: Característica sexual secundaria entre 3ª y 7ª costilla sobre el músculo pectoral mayor. Vértice con areola y pezón. 15 a 20 lóbulos glandulares separados por tabiques fibrosos de Cooper, con conductos galactóforos que abren en el pezón. Drenaje linfático principal a los ganglios linfáticos axilares."
+  },
+  {
+    "id": "12-t-1",
+    "bolilla": 12,
+    "topic": "Fosa Poplítea",
+    "kind": "corta",
+    "prompt": "¿Qué músculo marca el límite superolateral de la fosa poplítea?",
+    "answer": "Bíceps femoral."
+  },
+  {
+    "id": "12-t-2",
+    "bolilla": 12,
+    "topic": "Fosa Poplítea",
+    "kind": "corta",
+    "prompt": "Ordená nervio tibial, vena y arteria por profundidad.",
+    "answer": "Nervio tibial, vena poplítea y arteria poplítea."
+  },
+  {
+    "id": "12-t-oral",
+    "bolilla": 12,
+    "topic": "Fosa Poplítea",
+    "kind": "oral",
+    "prompt": "Fosa Poplítea. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Límites superiores por bíceps femoral lateral y semimembranoso y semitendinoso mediales, inferiores por cabezas del gastrocnemio. De superficial a profundo, nervio tibial, vena y arteria poplíteas.\n\nFosa Poplítea: Espacio en forma de rombo detrás de la rodilla. Límites: superolateral (bíceps femoral), superomedial (semimembranoso y semitendinoso), inferolateral (gemelo lateral y plantar) e inferomedial (gemelo medial). Contenido ordenado de superficial a profundo: Nervio Tibial, Vena Poplítea y Arteria Poplítea."
+  },
+  {
+    "id": "12-n-1",
+    "bolilla": 12,
+    "topic": "Meninges",
+    "kind": "corta",
+    "prompt": "¿Qué contiene normalmente el espacio epidural vertebral?",
+    "answer": "Grasa y plexos venosos, entre otros elementos conectivos."
+  },
+  {
+    "id": "12-n-2",
+    "bolilla": 12,
+    "topic": "Meninges",
+    "kind": "corta",
+    "prompt": "¿Hasta qué nivel aproximado llega el saco dural adulto?",
+    "answer": "Hasta S2."
+  },
+  {
+    "id": "12-n-oral",
+    "bolilla": 12,
+    "topic": "Meninges",
+    "kind": "oral",
+    "prompt": "Meninges. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "En columna, el epidural contiene grasa y plexos venosos. El saco dural termina habitualmente hacia S2. El subaracnoideo lumbar contiene LCR y raíces de cola de caballo.\n\nMeninges: Duramadre (gruesa, vascularizada por la arteria meníngea media; forma la hoz del cerebro y la tienda del cerebelo), Aracnoides (delicada, emite trabéculas y vellosidades de Pacchioni para la reabsorción de LCR) y Piamadre (muy fina y vascularizada íntimamente aplicada al encéfalo y médula)."
+  },
+  {
+    "id": "13-h-1",
+    "bolilla": 13,
+    "topic": "Calcáneo y Astrágalo",
+    "kind": "corta",
+    "prompt": "¿Qué estructura del calcáneo sostiene el astrágalo medialmente?",
+    "answer": "Sustentáculo del astrágalo."
+  },
+  {
+    "id": "13-h-2",
+    "bolilla": 13,
+    "topic": "Calcáneo y Astrágalo",
+    "kind": "corta",
+    "prompt": "¿Qué hueso recibe el tendón calcáneo en su cara posterior?",
+    "answer": "Calcáneo."
+  },
+  {
+    "id": "13-h-oral",
+    "bolilla": 13,
+    "topic": "Calcáneo y Astrágalo",
+    "kind": "oral",
+    "prompt": "Calcáneo y Astrágalo. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "El calcáneo apoya el talón y recibe el tendón calcáneo. Su sustentáculo sostiene parte del astrágalo. El astrágalo transmite peso de la pierna al pie y tiene cuerpo, cuello y cabeza.\n\nCalcáneo y Astrágalo: Huesos de la fila posterior del tarso. Calcáneo: mayor hueso del pie, forma el talón; cara superior con carillas para el astrágalo separadas por el surco del calcáneo (seno del tarso); cara medial con el sustentáculo del astrágalo (sustentaculum tali); tuberosidad posterior para el tendón de Aquiles. Astrágalo (talus): cuerpo con tróclea superior que encaja en la mortaja del tobillo, cuello y cabeza convexa anterior que articula con el navicular."
+  },
+  {
+    "id": "13-a-1",
+    "bolilla": 13,
+    "topic": "Temporomandibular (ATM)",
+    "kind": "corta",
+    "prompt": "¿Qué músculo se asocia con la traslación anterior de la mandíbula en la ATM?",
+    "answer": "Pterigoideo lateral."
+  },
+  {
+    "id": "13-a-2",
+    "bolilla": 13,
+    "topic": "Temporomandibular (ATM)",
+    "kind": "corta",
+    "prompt": "¿Qué movimientos permiten moler el alimento de un lado al otro?",
+    "answer": "Desplazamientos laterales alternos, con rotación y traslación asimétricas."
+  },
+  {
+    "id": "13-a-oral",
+    "bolilla": 13,
+    "topic": "Temporomandibular (ATM)",
+    "kind": "oral",
+    "prompt": "Temporomandibular (ATM). Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Reconstruí superficies, disco y cápsula. Describí apertura, cierre, protrusión, retrusión y lateralidad, y diferenciá rotación inicial de traslación.\n\nTemporomandibular (ATM): Diartrosis bicondílea que conecta la mandíbula con la base de cráneo; disco articular interarticular."
+  },
+  {
+    "id": "13-m-1",
+    "bolilla": 13,
+    "topic": "Cutáneos de la Cara",
+    "kind": "corta",
+    "prompt": "¿Qué par craneal inerva los músculos cutáneos de la cara?",
+    "answer": "VII, facial."
+  },
+  {
+    "id": "13-m-2",
+    "bolilla": 13,
+    "topic": "Cutáneos de la Cara",
+    "kind": "corta",
+    "prompt": "¿Qué hace el buccinador durante la masticación?",
+    "answer": "Comprime la mejilla y ayuda a mantener el bolo entre las superficies dentarias."
+  },
+  {
+    "id": "13-m-oral",
+    "bolilla": 13,
+    "topic": "Cutáneos de la Cara",
+    "kind": "oral",
+    "prompt": "Cutáneos de la Cara. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Los músculos de expresión se insertan en piel y reciben el VII. Ubicá orbiculares, buccinador y cigomáticos. El buccinador retiene el bolo entre los dientes durante la masticación.\n\nCutáneos de la Cara: Músculos de la mímica facial (~20 músculos). Inserción móvil profunda en la piel. Músculos de los párpados (orbicular del ojo), de la nariz (prócer, nasal, depresor del tabique) y de la boca (orbicular de la boca, buccinador, elevadores, cigomáticos mayor/menor, risorio, depresores del ángulo y labio, mentoniano). Todos inervados por el Nervio Facial (VII)."
+  },
+  {
+    "id": "13-o-1",
+    "bolilla": 13,
+    "topic": "Intestino Grueso",
+    "kind": "corta",
+    "prompt": "¿Cómo podés localizar la base del apéndice siguiendo la pared del ciego?",
+    "answer": "Buscando la convergencia de las tres tenias cólicas."
+  },
+  {
+    "id": "13-o-2",
+    "bolilla": 13,
+    "topic": "Intestino Grueso",
+    "kind": "corta",
+    "prompt": "¿Qué ocurre con las tenias al llegar al recto?",
+    "answer": "Se expanden en una capa longitudinal continua."
+  },
+  {
+    "id": "13-o-oral",
+    "bolilla": 13,
+    "topic": "Intestino Grueso",
+    "kind": "oral",
+    "prompt": "Intestino Grueso. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "De ciego a conducto anal. Apéndice con base en la convergencia de las tenias. En el recto las tenias se ensanchan para formar una capa longitudinal continua.\n\nIntestino Grueso: Ciego, apéndice, colon ascendente, transverso, descendente, sigmoides y recto. Posee tenias longitudinales, haustras y apéndices epiploicos. Irrigado por las ramas cólicas de la arteria mesentérica superior (colon derecho) y mesentérica inferior (colon izquierdo) unidas por la arteria marginal de Riolano."
+  },
+  {
+    "id": "13-t-1",
+    "bolilla": 13,
+    "topic": "Cavidad Peritoneal",
+    "kind": "corta",
+    "prompt": "¿Qué orificio comunica la bolsa omental con el saco mayor?",
+    "answer": "Foramen omental o epiploico."
+  },
+  {
+    "id": "13-t-2",
+    "bolilla": 13,
+    "topic": "Cavidad Peritoneal",
+    "kind": "corta",
+    "prompt": "¿Qué estructura del borde libre del omento menor es anterior al foramen omental?",
+    "answer": "El ligamento hepatoduodenal, que contiene la tríada portal."
+  },
+  {
+    "id": "13-t-oral",
+    "bolilla": 13,
+    "topic": "Cavidad Peritoneal",
+    "kind": "oral",
+    "prompt": "Cavidad Peritoneal. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Parietal en pared, visceral en órganos. Mesos conducen vasos hacia vísceras. Omentos y ligamentos son repliegues. El foramen omental comunica la bolsa omental con el saco mayor.\n\nCavidad Peritoneal (Dependencias): El peritoneo parietal y visceral generan: Mesos: repliegues que unen órganos a la pared posterior y conducen vasos (mesenterio, mesocolon transverso). Epiplones/Omentos: unen dos órganos entre sí y conducen vasos (epiplón menor gastrohepático con la tríada portal y epiplón mayor gastrocólico). Ligamentos: pliegues sin vasos principales de relevancia. Fascias de coalescencia: adosamiento embriológico (fascia de Treitz retroduodenopancreática y fascias de Toldt retrocólicas)."
+  },
+  {
+    "id": "13-n-1",
+    "bolilla": 13,
+    "topic": "Pares Craneales VII y II",
+    "kind": "corta",
+    "prompt": "¿Qué rama del VII lleva gusto de los dos tercios anteriores de la lengua?",
+    "answer": "Cuerda del tímpano, que viaja con el nervio lingual."
+  },
+  {
+    "id": "13-n-2",
+    "bolilla": 13,
+    "topic": "Pares Craneales VII y II",
+    "kind": "corta",
+    "prompt": "¿Qué fibras cruzan en el quiasma óptico?",
+    "answer": "Las de las hemirretinas nasales."
+  },
+  {
+    "id": "13-n-oral",
+    "bolilla": 13,
+    "topic": "Pares Craneales VII y II",
+    "kind": "oral",
+    "prompt": "Pares Craneales VII y II. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "VII controla expresión facial y aporta gusto de los dos tercios anteriores de la lengua y parasimpático glandular. II lleva visión por el conducto óptico. En quiasma cruzan fibras retinianas nasales.\n\nPares Craneales VII y II: VII Facial: mixto y parasimpático. Motor para los músculos de la mímica; sensorial para el gusto de los 2/3 anteriores de la lengua (cuerda del tímpano); parasimpático para glándulas lagrimal, submandibular y sublingual. Sale por el foramen estilomastoideo. II Óptico: sensorial puro de la visión. Nace en las células ganglionares de la retina, entra al cráneo por el conducto óptico, forma el quiasma óptico y los tractos ópticos hacia el cuerpo geniculado lateral y corteza occipital."
+  },
+  {
+    "id": "14-h-1",
+    "bolilla": 14,
+    "topic": "Mandíbula",
+    "kind": "corta",
+    "prompt": "¿Qué conducto comunica los forámenes mandibular y mentoniano?",
+    "answer": "El conducto mandibular, con su rama hacia el orificio mentoniano."
+  },
+  {
+    "id": "14-h-2",
+    "bolilla": 14,
+    "topic": "Mandíbula",
+    "kind": "corta",
+    "prompt": "¿Qué músculo se inserta en la coronoides mandibular?",
+    "answer": "Temporal."
+  },
+  {
+    "id": "14-h-oral",
+    "bolilla": 14,
+    "topic": "Mandíbula",
+    "kind": "oral",
+    "prompt": "Mandíbula. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Cuerpo, ramas y ángulo. La rama termina en procesos coronoides y condilar. El nervio alveolar inferior entra por el foramen mandibular y su rama mentoniana sale por el foramen mentoniano.\n\nMandíbula: Hueso impar móvil del cráneo. Cuerpo parabólico horizontal: sínfisis mentoniana anterior, forámenes mentonianos a la altura de los premolares, línea oblicua externa; cara posterior con espinas mentonianas (apófisis geni) y línea milohioidea. Ramas ascendentes: apófisis coronoides anterior (inserción del músculo temporal), escotadura mandibular y cóndilo mandibular posterior. Cara interna con el foramen mandibular y la espina de Spix (língula mandibular)."
+  },
+  {
+    "id": "14-a-1",
+    "bolilla": 14,
+    "topic": "Rodilla",
+    "kind": "corta",
+    "prompt": "¿Cuál ligamento limita desplazamiento posterior de la tibia y cuál estabiliza en valgo?",
+    "answer": "Cruzado posterior y colateral tibial, respectivamente."
+  },
+  {
+    "id": "14-a-2",
+    "bolilla": 14,
+    "topic": "Rodilla",
+    "kind": "corta",
+    "prompt": "¿Qué estructura transmite fuerza de la rótula hasta la tuberosidad tibial?",
+    "answer": "Ligamento patelar."
+  },
+  {
+    "id": "14-a-oral",
+    "bolilla": 14,
+    "topic": "Rodilla",
+    "kind": "oral",
+    "prompt": "Rodilla. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Recordá superficies femorotibiales y patelofemorales, meniscos y ligamentos. El cruzado posterior limita el desplazamiento posterior de la tibia. El menisco medial se relaciona con el ligamento colateral tibial.\n\nRodilla: Complejo femorotibial y femoropatelar con meniscos medial y lateral, ligamentos cruzados anterior/posterior y ligamentos colaterales."
+  },
+  {
+    "id": "14-m-1",
+    "bolilla": 14,
+    "topic": "Región anterior del brazo",
+    "kind": "corta",
+    "prompt": "¿Qué nervio predomina en los músculos anteriores del brazo?",
+    "answer": "Musculocutáneo."
+  },
+  {
+    "id": "14-m-2",
+    "bolilla": 14,
+    "topic": "Región anterior del brazo",
+    "kind": "corta",
+    "prompt": "¿Qué movimiento hace el bíceps además de flexionar el codo?",
+    "answer": "Supinación del antebrazo."
+  },
+  {
+    "id": "14-m-oral",
+    "bolilla": 14,
+    "topic": "Región anterior del brazo",
+    "kind": "oral",
+    "prompt": "Región anterior del brazo. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Bíceps, braquial y coracobraquial, principalmente musculocutáneo. El braquial flexiona el codo. El bíceps también supina. El coracobraquial flexiona y aduce el brazo.\n\nRegión anterior del brazo: Bíceps braquial (cabeza larga en tubérculo supraglenoideo y cabeza corta en apófisis coracoides; flexor del codo y potente supinador), Braquial anterior (nace en diáfisis humeral y termina en apófisis coronoides del cúbito; flexor puro) y Coracobraquial (coracoides a diáfisis humeral). Todos inervados por el Nervio Musculocutáneo."
+  },
+  {
+    "id": "14-o-1",
+    "bolilla": 14,
+    "topic": "Vejiga y Uréter",
+    "kind": "corta",
+    "prompt": "¿Qué orificios delimitan el trígono vesical?",
+    "answer": "Dos orificios ureterales y el orificio uretral interno."
+  },
+  {
+    "id": "14-o-2",
+    "bolilla": 14,
+    "topic": "Vejiga y Uréter",
+    "kind": "corta",
+    "prompt": "¿Qué tres estrechamientos ureterales se describen habitualmente?",
+    "answer": "Unión pieloureteral, cruce del borde pélvico o vasos ilíacos y unión ureterovesical."
+  },
+  {
+    "id": "14-o-oral",
+    "bolilla": 14,
+    "topic": "Vejiga y Uréter",
+    "kind": "oral",
+    "prompt": "Vejiga y Uréter. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Trígono entre orificios ureterales e interno de uretra. El uréter desciende retroperitoneal, cruza vasos ilíacos y entra oblicuamente en vejiga. Repasá estrechamientos en unión pieloureteral, cruce ilíaco y unión vesicoureteral.\n\nVejiga y Uréter: Vejiga: reservorio en pelvis menor tras la sínfisis púbica. Capacidad ~300-500 ml. Fondo con el trígono vesical de Lietaud (delimitado por los dos orificios ureterales y el orificio uretral interno). Uréter: tubos musculares retroperitoneales de 25-30 cm desde pelvis renal a vejiga. Porción lumbar, ilíaca, pélvica e intramural. Ley de Luschka: el uréter derecho cruza por delante del origen de la arteria ilíaca externa; el uréter izquierdo cruza por delante de la terminación de la arteria ilíaca común."
+  },
+  {
+    "id": "14-t-1",
+    "bolilla": 14,
+    "topic": "Nervio Mediano",
+    "kind": "corta",
+    "prompt": "¿De qué fascículos recibe sus raíces el nervio mediano?",
+    "answer": "Lateral y medial del plexo braquial."
+  },
+  {
+    "id": "14-t-2",
+    "bolilla": 14,
+    "topic": "Nervio Mediano",
+    "kind": "corta",
+    "prompt": "¿Por qué túnel entra el mediano en la mano?",
+    "answer": "Por el túnel carpiano."
+  },
+  {
+    "id": "14-t-oral",
+    "bolilla": 14,
+    "topic": "Nervio Mediano",
+    "kind": "oral",
+    "prompt": "Nervio Mediano. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Se forma con aportes de fascículos lateral y medial del plexo. Pasa por fosa cubital y túnel carpiano. Inerva la mayor parte de flexores-pronadores, músculos tenares seleccionados y los dos lumbricales laterales.\n\nNervio Mediano: Se forma por dos raíces de los fascículos lateral y medial del plexo braquial (horquilla del mediano). Desciende por el brazo junto a los vasos braquiales en el canal braquial. En el codo pasa medial al tendón del bíceps. En el antebrazo corre profundo al flexor superficial de los dedos. Cruza el Túnel Carpiano hacia la palma de la mano inervando los músculos tenares y piel de los 3 primeros dedos y mitad lateral del cuarto."
+  },
+  {
+    "id": "14-n-1",
+    "bolilla": 14,
+    "topic": "Pares Craneales IV y VIII",
+    "kind": "corta",
+    "prompt": "¿Dónde emerge el IV y qué músculo inerva?",
+    "answer": "Emerge en la cara dorsal del mesencéfalo e inerva el oblicuo superior."
+  },
+  {
+    "id": "14-n-2",
+    "bolilla": 14,
+    "topic": "Pares Craneales IV y VIII",
+    "kind": "corta",
+    "prompt": "¿Qué dos componentes funcionales tiene el VIII?",
+    "answer": "Coclear para audición y vestibular para equilibrio."
+  },
+  {
+    "id": "14-n-oral",
+    "bolilla": 14,
+    "topic": "Pares Craneales IV y VIII",
+    "kind": "oral",
+    "prompt": "Pares Craneales IV y VIII. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "IV emerge dorsalmente del tronco, entra por la fisura orbitaria superior e inerva el oblicuo superior. VIII entra por el meato acústico interno y lleva audición y equilibrio.\n\nPares Craneales IV y VIII: IV Troclear (Patético): motor somático para el músculo oblicuo superior del ojo (hace descender y rotar internamente el ojo). Origen en mesencéfalo posterior; sale por la fisura orbitaria superior. VIII Vestibulococlear: sensorial para el oído interno (audición por la cóclea y equilibrio por el vestíbulo y canales semicirculares). Emerge del surco bulbopontino e ingresa al conducto auditivo interno."
+  },
+  {
+    "id": "15-h-1",
+    "bolilla": 15,
+    "topic": "Clavícula",
+    "kind": "corta",
+    "prompt": "¿Con qué se articulan los dos extremos de la clavícula?",
+    "answer": "Esternal con manubrio y acromial con acromion."
+  },
+  {
+    "id": "15-h-2",
+    "bolilla": 15,
+    "topic": "Clavícula",
+    "kind": "corta",
+    "prompt": "¿Dónde se ubica el tubérculo conoideo?",
+    "answer": "En la cara inferior, cerca del extremo acromial."
+  },
+  {
+    "id": "15-h-oral",
+    "bolilla": 15,
+    "topic": "Clavícula",
+    "kind": "oral",
+    "prompt": "Clavícula. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Extremo esternal medial y acromial lateral. La cara inferior muestra surco del subclavio y tubérculo conoideo cerca del extremo lateral. Transmite fuerzas del miembro superior al esqueleto axial.\n\nClavícula: Hueso plano alargado en forma de 'S' itálica entre el esternón y la escápula. Carece de cavidad medular. Cara superior subcutánea; cara inferior con el surco para el músculo subclavio, tuberosidad coracoclavicular (tubérculo conoideo y línea trapezoidea) y la impresión del ligamento costoclavicular. Extremo esternal redondeado y acromial aplanado."
+  },
+  {
+    "id": "15-a-1",
+    "bolilla": 15,
+    "topic": "Coxofemoral",
+    "kind": "corta",
+    "prompt": "¿Qué ligamento limita especialmente la hiperextensión coxofemoral?",
+    "answer": "El iliofemoral."
+  },
+  {
+    "id": "15-a-2",
+    "bolilla": 15,
+    "topic": "Coxofemoral",
+    "kind": "corta",
+    "prompt": "¿Qué estructura convierte la escotadura acetabular en un orificio?",
+    "answer": "Ligamento transverso del acetábulo."
+  },
+  {
+    "id": "15-a-oral",
+    "bolilla": 15,
+    "topic": "Coxofemoral",
+    "kind": "oral",
+    "prompt": "Coxofemoral. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Describí acetábulo y cabeza, labrum, ligamentos y movimientos. El ligamento iliofemoral limita especialmente la hiperextensión.\n\nCoxofemoral: Enartrosis esferoidea de cadera. Cabeza del fémur articulada en el acetábulo con labrum. Ligamento iliofemoral de Bertin, pubofemoral, isquiofemoral y de la cabeza del fémur."
+  },
+  {
+    "id": "15-m-1",
+    "bolilla": 15,
+    "topic": "Región posterior del antebrazo",
+    "kind": "corta",
+    "prompt": "¿Qué rama motora continúa tras atravesar el supinador?",
+    "answer": "El nervio interóseo posterior, continuación de la rama profunda radial."
+  },
+  {
+    "id": "15-m-2",
+    "bolilla": 15,
+    "topic": "Región posterior del antebrazo",
+    "kind": "corta",
+    "prompt": "¿Qué tendón constituye el borde medial de la tabaquera anatómica?",
+    "answer": "Extensor largo del pulgar."
+  },
+  {
+    "id": "15-m-oral",
+    "bolilla": 15,
+    "topic": "Región posterior del antebrazo",
+    "kind": "oral",
+    "prompt": "Región posterior del antebrazo. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Extensores distribuidos en planos superficial y profundo. El radial y su rama profunda/interósea posterior se reparten su inervación. Relacioná extensores del pulgar con los bordes de la tabaquera anatómica.\n\nRegión posterior del antebrazo: Plano superficial: Extensor de los dedos, Extensor del meñique, Extensor cubital del carpo (cubital posterior) y Ancóneo. Plano profundo: Abductor largo del pulgar, Extensor corto del pulgar, Extensor largo del pulgar y Extensor del índice. Todos inervados por la rama profunda motora del Nervio Radial (nervio interóseo posterior). Extienden los dedos y la muñeca."
+  },
+  {
+    "id": "15-o-1",
+    "bolilla": 15,
+    "topic": "Glándulas Salivares Mayores",
+    "kind": "corta",
+    "prompt": "¿Dónde desemboca el conducto parotídeo?",
+    "answer": "En el vestíbulo frente al segundo molar superior, tras perforar el buccinador."
+  },
+  {
+    "id": "15-o-2",
+    "bolilla": 15,
+    "topic": "Glándulas Salivares Mayores",
+    "kind": "corta",
+    "prompt": "¿Qué glándula mayor es predominantemente mucosa?",
+    "answer": "La sublingual."
+  },
+  {
+    "id": "15-o-oral",
+    "bolilla": 15,
+    "topic": "Glándulas Salivares Mayores",
+    "kind": "oral",
+    "prompt": "Glándulas Salivares Mayores. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Parótida serosa, submandibular mixta de predominio seroso y sublingual mixta de predominio mucoso. Parotídeo frente al segundo molar superior, submandibular en carúncula y conductos sublinguales en el pliegue.\n\nGlándulas Salivares Mayores: Parótida: la más voluminosa (~25 g), serosa pura, en la celda parotídea. Su conducto excretor es el Conducto de Stensen (Stenon), que cruza el masetero, perfora el buccinador y desemboca frente al 2º molar superior. Atravesada por el nervio facial, vena retromandibular y carótida externa. Submandibular (submaxilar): mixta seromucosa, en el triángulo submandibular; conducto de Wharton que abre junto al frenillo lingual. Sublingual: menor tamaño, mucosa pura, en el piso de la boca; conducto mayor de Bartolino y menores de Walther."
+  },
+  {
+    "id": "15-t-1",
+    "bolilla": 15,
+    "topic": "Corazón: Externa y Vascularización",
+    "kind": "corta",
+    "prompt": "¿Qué cavidad forma principalmente el ápice y cuál la base del corazón?",
+    "answer": "Ventrículo izquierdo y aurícula izquierda, respectivamente."
+  },
+  {
+    "id": "15-t-2",
+    "bolilla": 15,
+    "topic": "Corazón: Externa y Vascularización",
+    "kind": "corta",
+    "prompt": "¿Dónde se abre el seno coronario?",
+    "answer": "En la aurícula derecha."
+  },
+  {
+    "id": "15-t-oral",
+    "bolilla": 15,
+    "topic": "Corazón: Externa y Vascularización",
+    "kind": "oral",
+    "prompt": "Corazón: Externa y Vascularización. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Ápice principalmente ventricular izquierdo, base principalmente atrial izquierda. Ubicá surco coronario e interventriculares. Las coronarias nacen de senos aórticos y el seno coronario drena a la aurícula derecha.\n\nCorazón - Configuración Externa y Vascularización: Cuatro caras (anterior esternocostal, inferior diafragmática, pulmonares derecha e izquierda), base posterior (aurículas) y vértice/ápex anterior e izquierdo (4º-5º espacio intercostal izquierdo línea medioclavicular). Vascularización: Arterias coronarias que nacen de los senos aórticos de Valsalva durante la diástole ventricular. Coronaria izquierda: tronco corto que se bifurca en Arteria Interventricular Anterior (descendente anterior) y Arteria Circunfleja. Coronaria derecha: recorre el surco coronario derecho y da la Arteria Interventricular Posterior. Drenaje venoso por vena cardíaca magna, media y menor al Seno Coronario en la aurícula derecha."
+  },
+  {
+    "id": "15-n-1",
+    "bolilla": 15,
+    "topic": "Pares Craneales V y IX",
+    "kind": "corta",
+    "prompt": "¿Qué nervio aporta la vía parasimpática secretora de la parótida?",
+    "answer": "IX, vía nervio timpánico, petroso menor y ganglio ótico; luego fibras con el auriculotemporal."
+  },
+  {
+    "id": "15-n-2",
+    "bolilla": 15,
+    "topic": "Pares Craneales V y IX",
+    "kind": "corta",
+    "prompt": "¿De qué división del V es rama el auriculotemporal?",
+    "answer": "De V3, mandibular."
+  },
+  {
+    "id": "15-n-oral",
+    "bolilla": 15,
+    "topic": "Pares Craneales V y IX",
+    "kind": "oral",
+    "prompt": "Pares Craneales V y IX. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "V aporta sensibilidad facial y motricidad masticatoria. IX lleva gusto y sensibilidad del tercio posterior lingual, inerva estilofaríngeo y conduce parasimpático hacia la parótida por el ganglio ótico.\n\nPares Craneales V y IX: V Trigémino: V1 oftálmico (fisura orbitaria superior), V2 maxilar (foramen redondo), V3 mandibular (foramen oval; motor masticatorio). Sensibilidad trigeminal de cara y boca. IX Glosofaríngeo: mixto y parasimpático. Emerge del bulbo y sale por el foramen yugular. Motor para el estilofaríngeo; secreción de la parótida; sensibilidad y gusto del 1/3 posterior de la lengua."
+  },
+  {
+    "id": "16-h-1",
+    "bolilla": 16,
+    "topic": "Occipital",
+    "kind": "corta",
+    "prompt": "¿Qué porciones del occipital rodean el foramen magno?",
+    "answer": "Basilar por delante, laterales a ambos lados y escamosa por detrás."
+  },
+  {
+    "id": "16-h-2",
+    "bolilla": 16,
+    "topic": "Occipital",
+    "kind": "corta",
+    "prompt": "¿Qué par craneal atraviesa el conducto vecino al cóndilo occipital?",
+    "answer": "XII, hipogloso."
+  },
+  {
+    "id": "16-h-oral",
+    "bolilla": 16,
+    "topic": "Occipital",
+    "kind": "oral",
+    "prompt": "Occipital. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Porciones basilar, laterales y escamosa alrededor del foramen magno. Cóndilos para el atlas y conducto hipogloso cerca de cada cóndilo.\n\nOccipital: Hueso plano impar de la base y región posterior del cráneo. Foramen magno (pasa médula espinal, arterias vertebrales, raíces espinales de XI). Porción basilar anterior, masas laterales con los cóndilos occipitales (para articular con el atlas C1) y conductos hipoglosos. Escama occipital con protuberancia occipital externa y líneas nucales. Cara interna con eminencia cruciforme y fosas cerebrales/cerebelosas."
+  },
+  {
+    "id": "16-a-1",
+    "bolilla": 16,
+    "topic": "Temporomandibular (ATM)",
+    "kind": "corta",
+    "prompt": "¿Qué mecanismo permite abrir más la boca después de la rotación inicial?",
+    "answer": "Traslación anterior del complejo cóndilo-disco hacia la eminencia articular."
+  },
+  {
+    "id": "16-a-2",
+    "bolilla": 16,
+    "topic": "Temporomandibular (ATM)",
+    "kind": "corta",
+    "prompt": "¿Qué ligamento lateral refuerza directamente la cápsula de la ATM?",
+    "answer": "El temporomandibular lateral."
+  },
+  {
+    "id": "16-a-oral",
+    "bolilla": 16,
+    "topic": "Temporomandibular (ATM)",
+    "kind": "oral",
+    "prompt": "Temporomandibular (ATM). Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Usá la apertura para contar qué rota y qué se traslada. El disco acompaña al cóndilo en el deslizamiento anterior.\n\nTemporomandibular (ATM): Diartrosis bicondílea con disco interarticular entre cóndilo mandibular y fosa mandibular del temporal."
+  },
+  {
+    "id": "16-m-1",
+    "bolilla": 16,
+    "topic": "Región anterior del antebrazo",
+    "kind": "corta",
+    "prompt": "¿Qué flexores anteriores reciben cubital en vez de mediano?",
+    "answer": "Flexor cubital del carpo y mitad medial del flexor profundo de los dedos."
+  },
+  {
+    "id": "16-m-2",
+    "bolilla": 16,
+    "topic": "Región anterior del antebrazo",
+    "kind": "corta",
+    "prompt": "¿Qué dos músculos pronadores hay en el antebrazo?",
+    "answer": "Pronador redondo y cuadrado."
+  },
+  {
+    "id": "16-m-oral",
+    "bolilla": 16,
+    "topic": "Región anterior del antebrazo",
+    "kind": "oral",
+    "prompt": "Región anterior del antebrazo. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Flexores y pronadores, organizados por profundidad. Predomina el mediano, con excepción del flexor cubital del carpo y la mitad medial del flexor profundo de los dedos, inervados por el cubital.\n\nRegión anterior del antebrazo: Disposición en 4 planos: 1º plano (epitrocleares): Pronador redondo, Flexor radial del carpo, Palmar largo y Flexor cubital del carpo. 2º plano: Flexor superficial de los dedos. 3º plano: Flexor profundo de los dedos y Flexor largo del pulgar. 4º plano: Pronador cuadrado. Inervados por el Nervio Mediano, excepto el flexor cubital del carpo y los dos fascículos mediales del flexor profundo que están inervados por el Nervio Cubital."
+  },
+  {
+    "id": "16-o-1",
+    "bolilla": 16,
+    "topic": "Próstata y Pene",
+    "kind": "corta",
+    "prompt": "¿Qué segmento uretral atraviesa la próstata?",
+    "answer": "La uretra prostática."
+  },
+  {
+    "id": "16-o-2",
+    "bolilla": 16,
+    "topic": "Próstata y Pene",
+    "kind": "corta",
+    "prompt": "¿Qué cuerpo eréctil rodea la uretra y qué forma distalmente?",
+    "answer": "El cuerpo esponjoso; se expande en el glande."
+  },
+  {
+    "id": "16-o-oral",
+    "bolilla": 16,
+    "topic": "Próstata y Pene",
+    "kind": "oral",
+    "prompt": "Próstata y Pene. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Próstata inferior a vejiga y alrededor de la uretra prostática. En el pene hay dos cuerpos cavernosos dorsales y un cuerpo esponjoso alrededor de la uretra, expandido en el glande.\n\nPróstata y Pene: Próstata: glándula accesoria masculina en pelvis menor bajo la vejiga, anterior al recto y sobre el diafragma urogenital. Rodea la uretra prostática y es atravesada por los conductos eyaculadores. Pene: órgano copulador. Formado por dos cuerpos cavernosos dorsolaterales insertos en las ramas isquiopubianas y un cuerpo esponjoso ventral que contiene la uretra esponjosa y se dilata distalmente formando el glande. Irrigados por la arteria dorsal y profundas del pene (cavernosas de la pudenda interna)."
+  },
+  {
+    "id": "16-t-1",
+    "bolilla": 16,
+    "topic": "Cavidad Orbitaria",
+    "kind": "corta",
+    "prompt": "¿Qué vaso acompaña al II por el conducto óptico?",
+    "answer": "Arteria oftálmica."
+  },
+  {
+    "id": "16-t-2",
+    "bolilla": 16,
+    "topic": "Cavidad Orbitaria",
+    "kind": "corta",
+    "prompt": "Nombrá los cuatro nervios motores o sensitivos principales que pasan por la fisura superior.",
+    "answer": "III, IV, V1 y VI."
+  },
+  {
+    "id": "16-t-oral",
+    "bolilla": 16,
+    "topic": "Cavidad Orbitaria",
+    "kind": "oral",
+    "prompt": "Cavidad Orbitaria. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Cavidad piramidal con base anterior y ápice posterior. Conducto óptico para II y arteria oftálmica. Ubicá fisuras, músculos extraoculares, nervios y relaciones con senos paranasales.\n\nCavidad Orbitaria: Pirámide cuadrangular. Techo (hueso frontal y ala menor del esfenoides), Piso (maxilar, cigomático y palatino), Pared medial (lámina orbitaria del etmoides, lagrimal, frontal y maxilar) y Pared lateral (cigomático y ala mayor del esfenoides). Vértice con el conducto óptico (N. Óptico y Arteria Oftálmica) y fisura orbitaria superior."
+  },
+  {
+    "id": "16-n-1",
+    "bolilla": 16,
+    "topic": "Cerebelo",
+    "kind": "corta",
+    "prompt": "¿Cómo se llama la región media que une ambos hemisferios cerebelosos?",
+    "answer": "Vermis."
+  },
+  {
+    "id": "16-n-2",
+    "bolilla": 16,
+    "topic": "Cerebelo",
+    "kind": "corta",
+    "prompt": "¿Qué capa contiene los somas que dan la salida inhibitoria de la corteza cerebelosa?",
+    "answer": "Capa de células de Purkinje."
+  },
+  {
+    "id": "16-n-oral",
+    "bolilla": 16,
+    "topic": "Cerebelo",
+    "kind": "oral",
+    "prompt": "Cerebelo. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Ubicalo en fosa posterior, detrás del tronco. Reconstruí vermis, hemisferios, lóbulos y pedúnculos. Diferenciá corteza, sustancia blanca y núcleos profundos.\n\nCerebelo: Estructura suprasegmentaria en la fosa posterior. Dos hemisferios unidos por el vermis. Lóbulos anterior, posterior y floculonodular. Conexión al tronco por pedúnculos cerebelosos superior (mesencéfalo), medio (puente) e inferior (bulbo). Síndrome cerebeloso: cursa con ataxia de la marcha, dismetría, temblor de acción y adiadococinesia."
+  },
+  {
+    "id": "17-h-1",
+    "bolilla": 17,
+    "topic": "Sacro y Cóccix",
+    "kind": "corta",
+    "prompt": "¿Qué es el promontorio sacro?",
+    "answer": "El borde anterior saliente de la base de S1."
+  },
+  {
+    "id": "17-h-2",
+    "bolilla": 17,
+    "topic": "Sacro y Cóccix",
+    "kind": "corta",
+    "prompt": "¿Qué interrupción distal del arco posterior abre el canal sacro?",
+    "answer": "El hiato sacro."
+  },
+  {
+    "id": "17-h-oral",
+    "bolilla": 17,
+    "topic": "Sacro y Cóccix",
+    "kind": "oral",
+    "prompt": "Sacro y Cóccix. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Sacro formado por cinco vértebras fusionadas, base superior con promontorio y ápice inferior. Ubicá canal, hiato y forámenes. El cóccix queda distal y da anclaje ligamentario y muscular.\n\nSacro y Cóccix: Sacro: fusión de 5 vértebras sacras (S1-S5) en forma de pirámide invertida. Base superior con el promontorio, alas del sacro y conducto sacro. Cara anterior cóncava con líneas transversales y forámenes sacros anteriores. Cara posterior convexa con cresta sacra media (espinosas), intermedia y lateral. Carillas auriculares laterales para el hueso coxal. Cóccix: fusión de 4-5 vértebras rudimentarias triangulares."
+  },
+  {
+    "id": "17-a-1",
+    "bolilla": 17,
+    "topic": "Atlantoaxoidea",
+    "kind": "corta",
+    "prompt": "¿Qué ligamento mantiene el diente del axis contra el arco anterior del atlas?",
+    "answer": "El ligamento transverso del atlas."
+  },
+  {
+    "id": "17-a-2",
+    "bolilla": 17,
+    "topic": "Atlantoaxoidea",
+    "kind": "corta",
+    "prompt": "¿Qué movimiento se asocia especialmente con C1–C2?",
+    "answer": "Rotación de la cabeza."
+  },
+  {
+    "id": "17-a-oral",
+    "bolilla": 17,
+    "topic": "Atlantoaxoidea",
+    "kind": "oral",
+    "prompt": "Atlantoaxoidea. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "La mediana gira alrededor de la odontoides, contenida por el ligamento transverso. Las articulaciones laterales acompañan la rotación.\n\nAtlantoaxoidea: Articulación compleja que une C1 con C2. Atlantoaxoidea mediana: diartrosis trocoide (pivote) entre el arco anterior del atlas y el diente del axis retenido por el ligamento transverso del atlas (permite el movimiento de rotación cefálica del \"NO\"). Atlantoaxoideas laterales (dos): diartrosis planas (artrodias) entre masas laterales del atlas y carillas superiores del axis."
+  },
+  {
+    "id": "17-m-1",
+    "bolilla": 17,
+    "topic": "Deltoides y Trapecio",
+    "kind": "corta",
+    "prompt": "¿Qué nervios se asocian a deltoides y trapecio respectivamente?",
+    "answer": "Axilar y accesorio XI, respectivamente."
+  },
+  {
+    "id": "17-m-2",
+    "bolilla": 17,
+    "topic": "Deltoides y Trapecio",
+    "kind": "corta",
+    "prompt": "¿Qué hacen las fibras superiores e inferiores del trapecio de manera coordinada para elevar el brazo?",
+    "answer": "Rotan superiormente la escápula."
+  },
+  {
+    "id": "17-m-oral",
+    "bolilla": 17,
+    "topic": "Deltoides y Trapecio",
+    "kind": "oral",
+    "prompt": "Deltoides y Trapecio. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Deltoides abduce el brazo y recibe el axilar. Trapecio eleva, retrae y rota la escápula según sus fibras. Su inervación motora principal es el accesorio.\n\nDeltoides y Trapecio: Deltoides: tercio lateral de clavícula, acromion y labio inferior de la espina escapular a la tuberosidad deltoidea (V deltoidea) del húmero; principal abductor del brazo (Nervio Axilar C5-C6). Trapecio: línea nucal superior, protuberancia occipital externa, ligamento nucal y espinosas C7-T12 al tercio lateral clavicular, acromion y espina de la escápula; eleva hombro y aproxima escápula (inervado por Nervio Accesorio XI y ramos cervicales C2-C4)."
+  },
+  {
+    "id": "17-o-1",
+    "bolilla": 17,
+    "topic": "Esófago",
+    "kind": "corta",
+    "prompt": "¿A qué niveles aproximados empieza el esófago y atraviesa el diafragma?",
+    "answer": "C6 y T10."
+  },
+  {
+    "id": "17-o-2",
+    "bolilla": 17,
+    "topic": "Esófago",
+    "kind": "corta",
+    "prompt": "¿Qué estructuras torácicas producen impresiones o estrechamientos habituales?",
+    "answer": "Arco aórtico y bronquio principal izquierdo."
+  },
+  {
+    "id": "17-o-oral",
+    "bolilla": 17,
+    "topic": "Esófago",
+    "kind": "oral",
+    "prompt": "Esófago. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Comienza hacia C6, atraviesa mediastino posterior, pasa el diafragma hacia T10 y llega al cardias. Recordá estrechamiento cervical, impresiones torácicas aórtica y bronquial, y hiato diafragmático.\n\nEsófago: Conducto muscular de ~25 cm que une faringe con estómago desde C6 a T11. Tres estrechamientos: Cricoideo (C6, esfínter esofágico superior), Broncoaórtico/torácico (T4) y Diafragmático (T10, en el hiato diafragmático). Porciones cervical, torácica (posterior a tráquea y pericardio) y abdominal (desemboca en el cardias). Anastomosis portocava en tercio distal entre venas esofágicas (ácigos) y gástrica izquierda (porta)."
+  },
+  {
+    "id": "17-t-1",
+    "bolilla": 17,
+    "topic": "Plexo Lumbar",
+    "kind": "corta",
+    "prompt": "¿Qué nervio emerge lateral al psoas y baja hacia el compartimento anterior del muslo?",
+    "answer": "Femoral."
+  },
+  {
+    "id": "17-t-2",
+    "bolilla": 17,
+    "topic": "Plexo Lumbar",
+    "kind": "corta",
+    "prompt": "¿Qué nervio emerge medial al psoas y entra al muslo por el conducto obturador?",
+    "answer": "Obturador."
+  },
+  {
+    "id": "17-t-oral",
+    "bolilla": 17,
+    "topic": "Plexo Lumbar",
+    "kind": "oral",
+    "prompt": "Plexo Lumbar. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "L1–L4, dentro del psoas mayor. Femoral y cutáneo femoral lateral emergen lateralmente, obturador medialmente, y genitofemoral en la cara anterior del psoas.\n\nPlexo Lumbar: Formado por ramos anteriores de L1 a L4 dentro del espesor del psoas mayor. Ramas colaterales y terminales: Nervio Iliohipogástrico (L1), Ilioinguinal (L1), Genitofemoral (L1-L2), Cutáneo femoral lateral (L2-L3), Nervio Obturador (L2-L4, desciende medial al psoas hacia el foramen obturador) y Nervio Femoral (L2-L4, corre lateral al psoas hacia la laguna muscular)."
+  },
+  {
+    "id": "17-n-1",
+    "bolilla": 17,
+    "topic": "Pares Craneales VII y VIII",
+    "kind": "corta",
+    "prompt": "¿Qué paso óseo comparten VII y VIII?",
+    "answer": "Meato acústico interno."
+  },
+  {
+    "id": "17-n-2",
+    "bolilla": 17,
+    "topic": "Pares Craneales VII y VIII",
+    "kind": "corta",
+    "prompt": "¿Qué ocurre con cada uno después de entrar en el meato?",
+    "answer": "El VII sigue el canal facial y sale por el estilomastoideo. El VIII conecta con los componentes coclear y vestibular del oído interno."
+  },
+  {
+    "id": "17-n-oral",
+    "bolilla": 17,
+    "topic": "Pares Craneales VII y VIII",
+    "kind": "oral",
+    "prompt": "Pares Craneales VII y VIII. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Comparten meato acústico interno. VII sigue por el canal facial y sale por el estilomastoideo. VIII tiene componentes vestibular y coclear.\n\nPares Craneales VII y VIII: Emergen juntos del surco bulbopontino en la fosita supraolivar y penetran en el conducto auditivo interno del peñasco temporal. VII Facial recorre el acueducto de Falopio y sale por el foramen estilomastoideo para inervar la mímica. VIII Vestibulococlear termina en los núcleos cocleares y vestibulares."
+  },
+  {
+    "id": "18-h-1",
+    "bolilla": 18,
+    "topic": "Peroné y Rótula",
+    "kind": "corta",
+    "prompt": "¿Qué nervio es vulnerable junto al cuello de la fíbula?",
+    "answer": "Fibular común."
+  },
+  {
+    "id": "18-h-2",
+    "bolilla": 18,
+    "topic": "Peroné y Rótula",
+    "kind": "corta",
+    "prompt": "¿Qué tipo de hueso es la rótula y hacia dónde apunta su vértice?",
+    "answer": "Sesamoideo; hacia inferior."
+  },
+  {
+    "id": "18-h-oral",
+    "bolilla": 18,
+    "topic": "Peroné y Rótula",
+    "kind": "oral",
+    "prompt": "Peroné y Rótula. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "El peroné es lateral y su extremo distal forma el maléolo lateral. El fibular común se relaciona con su cuello. La rótula es un sesamoideo del aparato extensor, con base superior y vértice inferior.\n\nPeroné y Rótula: Peroné (fíbula): hueso largo lateral de la pierna. Cabeza proximal con vértice (apófisis estiloides, inserción de bíceps femoral y ligamento colateral lateral). Cuello rodeado por el nervio peroneo común. Diáfisis prismática. Distal: maléolo lateral con carilla para el astrágalo. Rótula (patela): mayor hueso sesamoideo, triangular, base superior y vértice inferior en el tendón rotuliano. Cara posterior con carillas articulares para la tróclea femoral."
+  },
+  {
+    "id": "18-a-1",
+    "bolilla": 18,
+    "topic": "Radiocarpiana",
+    "kind": "corta",
+    "prompt": "¿Qué hueso proximal del carpo queda fuera del contacto radiocarpiano directo y se articula con piramidal?",
+    "answer": "Pisiforme."
+  },
+  {
+    "id": "18-a-2",
+    "bolilla": 18,
+    "topic": "Radiocarpiana",
+    "kind": "corta",
+    "prompt": "¿Por qué se clasifica como articulación biaxial?",
+    "answer": "Permite flexoextensión y desviación radiocubital."
+  },
+  {
+    "id": "18-a-oral",
+    "bolilla": 18,
+    "topic": "Radiocarpiana",
+    "kind": "oral",
+    "prompt": "Radiocarpiana. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Escafoides, semilunar y piramidal frente a radio y disco. El pisiforme se articula con el piramidal, fuera de la superficie radiocarpiana principal.\n\nRadiocarpiana: Diartrosis elipsoidea condílea biaxial de la muñeca entre radio, ligamento triangular y cóndilo carpiano."
+  },
+  {
+    "id": "18-m-1",
+    "bolilla": 18,
+    "topic": "Suprahioideos",
+    "kind": "corta",
+    "prompt": "¿Qué nervios inervan ambos vientres digástricos?",
+    "answer": "Vientre anterior V3 mediante el nervio milohioideo, y vientre posterior VII."
+  },
+  {
+    "id": "18-m-2",
+    "bolilla": 18,
+    "topic": "Suprahioideos",
+    "kind": "corta",
+    "prompt": "¿Qué fibras motoras recibe el genihioideo?",
+    "answer": "C1 a través del hipogloso."
+  },
+  {
+    "id": "18-m-oral",
+    "bolilla": 18,
+    "topic": "Suprahioideos",
+    "kind": "oral",
+    "prompt": "Suprahioideos. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Digástrico, estilohioideo, milohioideo y genihioideo. V3 para vientre anterior del digástrico y milohioideo, VII para vientre posterior y estilohioideo, C1 vía XII para genihioideo.\n\nSuprahioideos: Mnemónico: \"DIGA Estilo Mi General\". Digástrico (dos vientres unidos por tendón intermedio; anterior inervado por V3, posterior por VII), Estilohioideo (N. Facial VII), Milohioideo (forma el piso muscular de la boca; N. Milohioideo de V3) y Geniohioideo (profundo, inervado por C1 a través del hipogloso). Elevan el hioides y la laringe."
+  },
+  {
+    "id": "18-o-1",
+    "bolilla": 18,
+    "topic": "Pericardio",
+    "kind": "corta",
+    "prompt": "¿Dónde está el seno transverso del pericardio?",
+    "answer": "Detrás de aorta ascendente y tronco pulmonar, y por delante de estructuras venosas."
+  },
+  {
+    "id": "18-o-2",
+    "bolilla": 18,
+    "topic": "Pericardio",
+    "kind": "corta",
+    "prompt": "¿Dónde queda el seno oblicuo?",
+    "answer": "Detrás de la aurícula izquierda, como receso de fondo ciego."
+  },
+  {
+    "id": "18-o-oral",
+    "bolilla": 18,
+    "topic": "Pericardio",
+    "kind": "oral",
+    "prompt": "Pericardio. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Fibroso externo y seroso parietal y visceral. Entre las hojas serosas hay cavidad. Reconocé seno transverso detrás de aorta ascendente y tronco pulmonar, y oblicuo detrás de aurícula izquierda.\n\nPericardio: Saco fibroseroso que envuelve al corazón y raíces vasculares. Pericardio fibroso externo en forma de cono fijado al diafragma por ligamentos frenopericárdicos. Pericardio seroso interno de dos hojas (parietal y visceral/epicardio) que limitan la cavidad pericárdica con líquido seroso (~50 ml). Seno transverso de Theile (detrás de aorta y tronco pulmonar) y seno oblicuo de Haller (detrás de aurícula izquierda)."
+  },
+  {
+    "id": "18-t-1",
+    "bolilla": 18,
+    "topic": "Plexo Celíaco",
+    "kind": "corta",
+    "prompt": "¿Alrededor de qué arteria se organiza el plexo celíaco?",
+    "answer": "Alrededor del origen del tronco celíaco."
+  },
+  {
+    "id": "18-t-2",
+    "bolilla": 18,
+    "topic": "Plexo Celíaco",
+    "kind": "corta",
+    "prompt": "¿De dónde llegan fibras simpáticas y parasimpáticas al plexo?",
+    "answer": "Simpáticas de nervios esplácnicos torácicos y parasimpáticas de troncos vagales."
+  },
+  {
+    "id": "18-t-oral",
+    "bolilla": 18,
+    "topic": "Plexo Celíaco",
+    "kind": "oral",
+    "prompt": "Plexo Celíaco. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Alrededor del origen del tronco celíaco, con ganglios y fibras autónomas. Los esplácnicos torácicos aportan fibras simpáticas y el vago aporta parasimpáticas.\n\nPlexo Celíaco (Solar): Red nerviosa autonómica prevertebral sobre la aorta abdominal alrededor del tronco celíaco a nivel de T12-L1. 6 ganglios principales: 2 celíacos (semilunares), 2 mesentéricos superiores y 2 aorticorrenales. Recibe los nervios esplácnicos mayor, menor e inferior y el nervio vago derecho (formando el Asa memorable de Wrisberg con el ganglio semilunar derecho)."
+  },
+  {
+    "id": "18-n-1",
+    "bolilla": 18,
+    "topic": "Tronco Cerebral",
+    "kind": "corta",
+    "prompt": "¿En qué tramo del tronco encefálico se encuentra el acueducto cerebral?",
+    "answer": "Mesencéfalo."
+  },
+  {
+    "id": "18-n-2",
+    "bolilla": 18,
+    "topic": "Tronco Cerebral",
+    "kind": "corta",
+    "prompt": "¿Qué porciones contribuyen al piso del cuarto ventrículo?",
+    "answer": "Puente y parte abierta del bulbo."
+  },
+  {
+    "id": "18-n-oral",
+    "bolilla": 18,
+    "topic": "Tronco Cerebral",
+    "kind": "oral",
+    "prompt": "Tronco Cerebral. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Contalo de arriba abajo y ubicá el acueducto en mesencéfalo y el piso del cuarto ventrículo en puente y bulbo abierto.\n\nTronco Cerebral: Vías ascendentes sensitivas (lemnisco medial, espinotalámico) y descendentes motoras (vía piramidal corticoespinal). Formación reticular activadora ascendente (SARA) para el estado de vigilia y centros vegetativos cardiocirculatorio y respiratorio bulbares."
+  },
+  {
+    "id": "19-h-1",
+    "bolilla": 19,
+    "topic": "Escápula",
+    "kind": "corta",
+    "prompt": "¿Qué accidentes permiten orientar una escápula?",
+    "answer": "Espina posterior, glenoides lateral y coracoides anterior."
+  },
+  {
+    "id": "19-h-2",
+    "bolilla": 19,
+    "topic": "Escápula",
+    "kind": "corta",
+    "prompt": "¿Qué fosa ocupa gran parte de la cara anterior de la escápula?",
+    "answer": "Subescapular."
+  },
+  {
+    "id": "19-h-oral",
+    "bolilla": 19,
+    "topic": "Escápula",
+    "kind": "oral",
+    "prompt": "Escápula. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Orientá espina posterior, cavidad glenoidea lateral y coracoides anterior. Ubicá fosas supraespinosa, infraespinosa y subescapular, acromion y bordes.\n\nEscápula: Hueso plano par triangular en la cara posterolateral del tórax (costillas 2 a 7). Cara anterior: fosa subescapular. Cara posterior: espina escapular que termina en el acromion, dividiendo las fosas supraespinosa e infraespinosa. Borde superior con escotadura de la escápula (coracoidea). Ángulo lateral: cavidad glenoidea con tubérculos supraglenoideo e infraglenoideo, y apófisis coracoides."
+  },
+  {
+    "id": "19-a-1",
+    "bolilla": 19,
+    "topic": "Talocrural",
+    "kind": "corta",
+    "prompt": "¿Cuáles son los dos movimientos principales de la talocrural?",
+    "answer": "Dorsiflexión y flexión plantar."
+  },
+  {
+    "id": "19-a-2",
+    "bolilla": 19,
+    "topic": "Talocrural",
+    "kind": "corta",
+    "prompt": "¿Qué ligamento lateral une maléolo fibular con calcáneo?",
+    "answer": "Calcaneofibular."
+  },
+  {
+    "id": "19-a-oral",
+    "bolilla": 19,
+    "topic": "Talocrural",
+    "kind": "oral",
+    "prompt": "Talocrural. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Relacioná maléolos y tróclea del astrágalo. Explicá dorsiflexión y flexión plantar. Inversión y eversión dependen sobre todo de articulaciones del retropié.\n\nTalocrural: Diartrosis troclear (gínglimo) de la garganta del pie entre la mortaja tibioperonea y la tróclea del astrágalo."
+  },
+  {
+    "id": "19-m-1",
+    "bolilla": 19,
+    "topic": "Región medial del muslo",
+    "kind": "corta",
+    "prompt": "¿Qué nervio predomina en el compartimento medial del muslo?",
+    "answer": "Obturador."
+  },
+  {
+    "id": "19-m-2",
+    "bolilla": 19,
+    "topic": "Región medial del muslo",
+    "kind": "corta",
+    "prompt": "¿Qué porción del aductor mayor tiene inervación por la división tibial del ciático?",
+    "answer": "La porción isquiotibial."
+  },
+  {
+    "id": "19-m-oral",
+    "bolilla": 19,
+    "topic": "Región medial del muslo",
+    "kind": "oral",
+    "prompt": "Región medial del muslo. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Aductores, grácil y obturador externo. Predomina el nervio obturador. La porción isquiotibial del aductor mayor recibe la división tibial del ciático.\n\nRegión medial del muslo (Aductores): Pectíneo, Aductor largo (mediano), Aductor corto (menor), Aductor mayor y Grácil (recto interno). Se insertan en el pubis/rama isquiopubiana y a lo largo de la línea áspera femoral. Aducen el muslo y colaboran en la rotación lateral y flexión. Todos inervados principalmente por el Nervio Obturador (el pectíneo recibe rama del femoral y el aductor mayor rama del ciático)."
+  },
+  {
+    "id": "19-o-1",
+    "bolilla": 19,
+    "topic": "Estómago",
+    "kind": "corta",
+    "prompt": "¿Qué arterias discurren por la curvatura menor?",
+    "answer": "Gástricas izquierda y derecha."
+  },
+  {
+    "id": "19-o-2",
+    "bolilla": 19,
+    "topic": "Estómago",
+    "kind": "corta",
+    "prompt": "¿Con qué bolsa peritoneal se relaciona la cara posterior del estómago?",
+    "answer": "Bolsa omental o transcavidad de los epiplones."
+  },
+  {
+    "id": "19-o-oral",
+    "bolilla": 19,
+    "topic": "Estómago",
+    "kind": "oral",
+    "prompt": "Estómago. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Cardias, fondo, cuerpo y porción pilórica. Curvatura menor con gástricas y mayor con gastro-omentales. Relacioná fondo con bazo y cara posterior con bolsa omental y páncreas.\n\nEstómago: Reservorio en hipocondrio izquierdo y epigastrio con forma de 'J' y capacidad ~1,5 L. Porciones: Cardias, Fundus gástrico, Cuerpo, Antro pilórico y Píloro con su esfínter muscular. Curvatura menor (epiplón menor) y mayor (epiplón mayor). Irrigación del tronco celíaco: arteria gástrica izquierda, gástrica derecha (de la hepática), gastroepiploicas derecha e izquierda y gástricas cortas."
+  },
+  {
+    "id": "19-t-1",
+    "bolilla": 19,
+    "topic": "Círculo arterial del Codo",
+    "kind": "corta",
+    "prompt": "¿Qué anastomosis clásica se da en el lado anterolateral del codo?",
+    "answer": "Colateral radial con recurrente radial."
+  },
+  {
+    "id": "19-t-2",
+    "bolilla": 19,
+    "topic": "Círculo arterial del Codo",
+    "kind": "corta",
+    "prompt": "¿Qué rama recurrente se une clásicamente con la colateral cubital inferior por delante del epicóndilo medial?",
+    "answer": "Recurrente cubital anterior."
+  },
+  {
+    "id": "19-t-oral",
+    "bolilla": 19,
+    "topic": "Círculo arterial del Codo",
+    "kind": "oral",
+    "prompt": "Círculo arterial del Codo. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Colaterales descendentes se anastomosan con recurrentes ascendentes. Usá como ejemplos colateral radial con recurrente radial y colateral cubital inferior con recurrente cubital anterior.\n\nCírculo arterial del Codo: Redes anastomóticas periepicondílea (lateral: ramas colaterales radiales de la braquial profunda con recurrentes radiales de la radial e interósea) y periepitroclear (medial: colaterales cubitales superior e inferior de la arteria braquial con las ramas anterior y posterior del tronco de las recurrentes cubitales). Asegura la circulación colateral ante la flexión del codo."
+  },
+  {
+    "id": "19-n-1",
+    "bolilla": 19,
+    "topic": "Cerebro: Configuración Interna",
+    "kind": "corta",
+    "prompt": "¿Qué separa el brazo anterior de la cápsula interna?",
+    "answer": "Cabeza del caudado medialmente y núcleo lentiforme lateralmente."
+  },
+  {
+    "id": "19-n-2",
+    "bolilla": 19,
+    "topic": "Cerebro: Configuración Interna",
+    "kind": "corta",
+    "prompt": "¿Qué queda medial al brazo posterior de la cápsula interna?",
+    "answer": "El tálamo."
+  },
+  {
+    "id": "19-n-oral",
+    "bolilla": 19,
+    "topic": "Cerebro: Configuración Interna",
+    "kind": "oral",
+    "prompt": "Cerebro: Configuración Interna. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "En corte coronal, ubicá caudado, tálamo, núcleo lentiforme y cápsula interna. El brazo anterior separa cabeza del caudado de lentiforme y el posterior separa tálamo de lentiforme.\n\nCerebro - Configuración Interna: Cápsula interna: lámina en forma de V abierta hacia afuera entre el núcleo lenticular lateralmente y la cabeza del caudado y tálamo medialmente. Brazo anterior, rodilla (haz corticonuclear para núcleos de pares craneales) y brazo posterior (haz corticoespinal de la vía motora y radiaciones talámicas somatosensitivas, ópticas y auditivas)."
+  },
+  {
+    "id": "20-h-1",
+    "bolilla": 20,
+    "topic": "Clavícula",
+    "kind": "corta",
+    "prompt": "¿Qué dos bandas componen el ligamento coracoclavicular?",
+    "answer": "Conoide y trapezoide."
+  },
+  {
+    "id": "20-h-2",
+    "bolilla": 20,
+    "topic": "Clavícula",
+    "kind": "corta",
+    "prompt": "¿Qué músculo ocupa el surco de la cara inferior del tercio medio clavicular?",
+    "answer": "Subclavio."
+  },
+  {
+    "id": "20-h-oral",
+    "bolilla": 20,
+    "topic": "Clavícula",
+    "kind": "oral",
+    "prompt": "Clavícula. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Orientá la doble curvatura y reconocé extremos medial y lateral. Relacioná la inserción del ligamento coracoclavicular con conoide y trapezoide.\n\nClavícula: Hueso par alargado en doble curvatura. Articula medialmente con el manubrio esternal (esternoclavicular) y lateralmente con el acromion de la escápula (acromioclavicular)."
+  },
+  {
+    "id": "20-a-1",
+    "bolilla": 20,
+    "topic": "Temporomandibular (ATM)",
+    "kind": "corta",
+    "prompt": "¿Qué modalidad de movimiento mandibular consiste en llevar el mentón hacia delante?",
+    "answer": "Protrusión, mediante traslación anterior bilateral."
+  },
+  {
+    "id": "20-a-2",
+    "bolilla": 20,
+    "topic": "Temporomandibular (ATM)",
+    "kind": "corta",
+    "prompt": "¿Qué accidente temporal marca el recorrido anterior del cóndilo y su disco?",
+    "answer": "Eminencia o tubérculo articular."
+  },
+  {
+    "id": "20-a-oral",
+    "bolilla": 20,
+    "topic": "Temporomandibular (ATM)",
+    "kind": "oral",
+    "prompt": "Temporomandibular (ATM). Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Ubicá cóndilo, disco y eminencia articular. Contá la secuencia de apertura e identificá la contribución del pterigoideo lateral.\n\nTemporomandibular (ATM): Articulación bicondílea con fibrocartílago discal intermedio; permite apertura, cierre, protrusión y lateralidad mandibular."
+  },
+  {
+    "id": "20-m-1",
+    "bolilla": 20,
+    "topic": "Pectorales",
+    "kind": "corta",
+    "prompt": "¿En qué hueso y accidente termina el pectoral mayor?",
+    "answer": "Húmero, en el labio lateral del surco intertubercular."
+  },
+  {
+    "id": "20-m-2",
+    "bolilla": 20,
+    "topic": "Pectorales",
+    "kind": "corta",
+    "prompt": "¿Dónde termina el pectoral menor?",
+    "answer": "En la apófisis coracoides de la escápula."
+  },
+  {
+    "id": "20-m-oral",
+    "bolilla": 20,
+    "topic": "Pectorales",
+    "kind": "oral",
+    "prompt": "Pectorales. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Mayor desde clavícula y región esternocostal hacia húmero, con aducción y rotación medial. Menor desde costillas hacia coracoides, estabiliza la escápula. Reciben ramas pectorales del plexo braquial.\n\nPectorales: Pectoral mayor: inserción en clavícula medial, esternón y cartílagos costales hacia la cresta del tubérculo mayor del húmero; aductor potente, flexor y rotador interno del brazo (nervios pectorales lateral y medial C5-T1). Pectoral menor: cara anterior de costillas 3ª a 5ª hacia la apófisis coracoides; desciende y protruye la escápula (nervio pectoral medial)."
+  },
+  {
+    "id": "20-o-1",
+    "bolilla": 20,
+    "topic": "Recto",
+    "kind": "corta",
+    "prompt": "¿Hacia qué sistema venoso drena inicialmente la rectal superior?",
+    "answer": "Al sistema porta por la vena mesentérica inferior."
+  },
+  {
+    "id": "20-o-2",
+    "bolilla": 20,
+    "topic": "Recto",
+    "kind": "corta",
+    "prompt": "¿Qué dilatación del recto queda antes del conducto anal?",
+    "answer": "La ampolla rectal."
+  },
+  {
+    "id": "20-o-oral",
+    "bolilla": 20,
+    "topic": "Recto",
+    "kind": "oral",
+    "prompt": "Recto. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Continuación del sigmoide desde aproximadamente S3, con ampolla antes del conducto anal. Relacioná su drenaje venoso superior con el sistema porta y el inferior con el sistémico.\n\nRecto: Porción terminal pélvica del tubo digestivo (~12-15 cm) desde S3 hasta la línea pectínea anal. Curvaturas sacra y perineal. Carece de tenias cólicas (capa muscular longitudinal uniforme). Ampolla rectal. Irrigación por 3 sistemas arteriales: Arteria rectal superior (terminal de la mesentérica inferior), arterias rectales medias (de la ilíaca interna) y arterias rectales inferiores (de la pudenda interna). Anastomosis portocava rectal."
+  },
+  {
+    "id": "20-t-1",
+    "bolilla": 20,
+    "topic": "Túnel Carpiano y Canal de Guyon",
+    "kind": "corta",
+    "prompt": "¿Cuántos tendones y qué nervio pasan por el túnel carpiano?",
+    "answer": "Nueve tendones, cuatro flexores superficiales, cuatro profundos y el flexor largo del pulgar, más el mediano."
+  },
+  {
+    "id": "20-t-2",
+    "bolilla": 20,
+    "topic": "Túnel Carpiano y Canal de Guyon",
+    "kind": "corta",
+    "prompt": "¿Qué nervio y arteria pasan por Guyon?",
+    "answer": "Cubitales."
+  },
+  {
+    "id": "20-t-oral",
+    "bolilla": 20,
+    "topic": "Túnel Carpiano y Canal de Guyon",
+    "kind": "oral",
+    "prompt": "Túnel Carpiano y Canal de Guyon. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Carpiano bajo retináculo flexor con mediano y nueve tendones flexores. Guyon en región palmar cubital, superficial al retináculo flexor, con nervio y arteria cubitales.\n\nTúnel Carpiano y Canal de Guyon: Túnel carpiano: conducto osteofibroso delimitado por los huesos del carpo y el ligamento transverso del carpo (retináculo flexor). Contenido: Nervio Mediano y 9 tendones flexores (4 del flexor superficial, 4 del flexor profundo y 1 del flexor largo del pulgar) con sus vainas sinoviales. Canal de Guyon: medial en la muñeca, sobre el hueso pisiforme. Contenido: Nervio Cubital y Arteria Cubital."
+  },
+  {
+    "id": "20-n-1",
+    "bolilla": 20,
+    "topic": "Pares Craneales III y VI",
+    "kind": "corta",
+    "prompt": "¿Qué nervio motor permite la abducción del ojo?",
+    "answer": "VI, por el recto lateral."
+  },
+  {
+    "id": "20-n-2",
+    "bolilla": 20,
+    "topic": "Pares Craneales III y VI",
+    "kind": "corta",
+    "prompt": "¿Qué nervio conduce fibras parasimpáticas que producen constricción pupilar?",
+    "answer": "III o oculomotor, vía ganglio ciliar."
+  },
+  {
+    "id": "20-n-oral",
+    "bolilla": 20,
+    "topic": "Pares Craneales III y VI",
+    "kind": "oral",
+    "prompt": "Pares Craneales III y VI. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "III mueve rectos superior, medial e inferior y oblicuo inferior, eleva el párpado y lleva parasimpático pupilar. VI abduce el ojo mediante recto lateral.\n\nPares Craneales III y VI: Ambos entran en la órbita por la fisura orbitaria superior para mover el ojo. El III Oculomotor inerva rectos superior, inferior, medial y oblicuo inferior (además de miosis parasimpática). El VI Abducens inerva únicamente al recto lateral para la abducción ocular."
+  },
+  {
+    "id": "21-h-1",
+    "bolilla": 21,
+    "topic": "Maxilar",
+    "kind": "corta",
+    "prompt": "¿Qué proceso maxilar contribuye al paladar duro?",
+    "answer": "Proceso palatino."
+  },
+  {
+    "id": "21-h-2",
+    "bolilla": 21,
+    "topic": "Maxilar",
+    "kind": "corta",
+    "prompt": "¿Qué parte de la órbita contribuye a formar el maxilar?",
+    "answer": "Principalmente el piso orbitario."
+  },
+  {
+    "id": "21-h-oral",
+    "bolilla": 21,
+    "topic": "Maxilar",
+    "kind": "oral",
+    "prompt": "Maxilar. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Localizá sus cuatro procesos y el seno. Seguí nervio infraorbitario desde el surco y conducto hasta el foramen de la cara anterior.\n\nMaxilar: Hueso par que conforma el esqueleto facial medio con su apófisis frontal, cigomática, alveolar y palatina; aloja el seno maxilar."
+  },
+  {
+    "id": "21-a-1",
+    "bolilla": 21,
+    "topic": "Codo",
+    "kind": "corta",
+    "prompt": "¿Qué estructura de la ulna se aloja en su fosa humeral al extender el codo?",
+    "answer": "El olécranon."
+  },
+  {
+    "id": "21-a-2",
+    "bolilla": 21,
+    "topic": "Codo",
+    "kind": "corta",
+    "prompt": "¿Qué dos complejos ligamentarios laterales estabilizan el codo?",
+    "answer": "Colateral cubital o medial y complejo colateral lateral, que incluye el colateral radial."
+  },
+  {
+    "id": "21-a-oral",
+    "bolilla": 21,
+    "topic": "Codo",
+    "kind": "oral",
+    "prompt": "Codo. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Describí los tres contactos articulares. Ligamento anular para cabeza radial y complejos colaterales a los lados. Diferenciá flexoextensión de pronosupinación.\n\nCodo: Diartrosis compuesta con tres articulaciones dentro de la misma cápsula: humerocubital (tróclea), humerorradial (cóndilo) y radiocubital proximal (trocoide)."
+  },
+  {
+    "id": "21-m-1",
+    "bolilla": 21,
+    "topic": "Intercostales",
+    "kind": "corta",
+    "prompt": "¿Entre qué planos corren los vasos y nervios del espacio intercostal?",
+    "answer": "Entre intercostal interno e íntimo."
+  },
+  {
+    "id": "21-m-2",
+    "bolilla": 21,
+    "topic": "Intercostales",
+    "kind": "corta",
+    "prompt": "¿Cómo se ordena el paquete principal en el surco costal de arriba abajo?",
+    "answer": "Vena, arteria y nervio."
+  },
+  {
+    "id": "21-m-oral",
+    "bolilla": 21,
+    "topic": "Intercostales",
+    "kind": "oral",
+    "prompt": "Intercostales. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Externos, internos e íntimos. El paquete principal corre entre interno e íntimo, junto al borde inferior costal, en orden vena, arteria y nervio.\n\nIntercostales: Tres planos musculares en cada espacio intercostal: Intercostales externos: fibras oblicuas hacia abajo y adelante (inspiradores al elevar costillas). Intercostales internos e íntimos: fibras oblicuas hacia abajo y atrás (espiradores al descender costillas). Inervados por los nervios intercostales que corren por el surco costal junto a los vasos."
+  },
+  {
+    "id": "21-o-1",
+    "bolilla": 21,
+    "topic": "Laringe",
+    "kind": "corta",
+    "prompt": "¿Qué músculo abre la rima glótica?",
+    "answer": "Cricoaritenoideo posterior."
+  },
+  {
+    "id": "21-o-2",
+    "bolilla": 21,
+    "topic": "Laringe",
+    "kind": "corta",
+    "prompt": "¿Qué nervio motor inerva el cricotiroideo?",
+    "answer": "Rama externa del laríngeo superior."
+  },
+  {
+    "id": "21-o-oral",
+    "bolilla": 21,
+    "topic": "Laringe",
+    "kind": "oral",
+    "prompt": "Laringe. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Cartílagos tiroides, cricoides y epiglotis, más aritenoides y otros pares. Separá pliegues vestibulares y vocales. El cricoaritenoideo posterior abre la glotis. El cricotiroideo recibe rama externa del laríngeo superior y los demás intrínsecos principalmente el recurrente.\n\nLaringe: Órgano hueco de la fonación y vía aérea entre C3 y C6, suspendido del hioides. Cartílagos impares: Tiroides (manzana de Adán), Cricoides (anillo de sello) y Epiglotis (fibrocartílago de cierre de la deglución). Cartílagos pares: Aritenoides (movilizan las cuerdas vocales), Corniculados y Cuneiformes. Cuerdas vocales verdaderas delimitan la glotis. Inervación motora por el Nervio Laríngeo Recurrente, EXCEPTO el músculo cricotiroideo que está inervado por la rama externa del Nervio Laríngeo Superior."
+  },
+  {
+    "id": "21-t-1",
+    "bolilla": 21,
+    "topic": "Cavidad Nasal",
+    "kind": "corta",
+    "prompt": "¿A qué meato drena el conducto nasolagrimal?",
+    "answer": "Al inferior."
+  },
+  {
+    "id": "21-t-2",
+    "bolilla": 21,
+    "topic": "Cavidad Nasal",
+    "kind": "corta",
+    "prompt": "¿Dónde se abre el seno esfenoidal?",
+    "answer": "En el receso esfenoetmoidal."
+  },
+  {
+    "id": "21-t-oral",
+    "bolilla": 21,
+    "topic": "Cavidad Nasal",
+    "kind": "oral",
+    "prompt": "Cavidad Nasal. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Tabique con cartílago, etmoides y vómer. Cornetes y meatos en pared lateral. Conducto nasolagrimal hacia meato inferior. Seno esfenoidal hacia receso esfenoetmoidal.\n\nCavidad Nasal: Dividida por el tabique nasal (vómer, lámina perpendicular del etmoides y cartílago). Pared lateral con tres conchas o cornetes óseos: superior, medio e inferior, que delimitan meatos. Desembocaduras: meato superior recibe celdillas etmoidales posteriores; meato medio recibe seno frontal, maxilar y etmoidales anteriores; meato inferior recibe el conducto nasolagrimal."
+  },
+  {
+    "id": "21-n-1",
+    "bolilla": 21,
+    "topic": "Pares Craneales IX y XI",
+    "kind": "corta",
+    "prompt": "¿Qué foramen comparten el IX y el XI?",
+    "answer": "Foramen yugular."
+  },
+  {
+    "id": "21-n-2",
+    "bolilla": 21,
+    "topic": "Pares Craneales IX y XI",
+    "kind": "corta",
+    "prompt": "¿Qué dos músculos grandes reciben la inervación motora característica del XI?",
+    "answer": "Esternocleidomastoideo y trapecio."
+  },
+  {
+    "id": "21-n-oral",
+    "bolilla": 21,
+    "topic": "Pares Craneales IX y XI",
+    "kind": "oral",
+    "prompt": "Pares Craneales IX y XI. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Ambos salen por el yugular. IX se vincula con tercio posterior de lengua, faringe, seno carotídeo y parótida. XI inerva esternocleidomastoideo y trapecio.\n\nPares Craneales IX y XI: IX Glosofaríngeo: mixto, sale por el foramen yugular; deglución por el estilofaríngeo y sensibilidad/gusto del tercio posterior de la lengua. XI Accesorio (Espinal): motor somático; sus fibras espinales salen por el foramen yugular e inervan los músculos Esternocleidomastoideo y Trapecio."
+  },
+  {
+    "id": "22-h-1",
+    "bolilla": 22,
+    "topic": "Etmoides y Vómer",
+    "kind": "corta",
+    "prompt": "¿Cuál es la contribución de la lámina perpendicular del etmoides al tabique?",
+    "answer": "Forma parte de su sector óseo superior."
+  },
+  {
+    "id": "22-h-2",
+    "bolilla": 22,
+    "topic": "Etmoides y Vómer",
+    "kind": "corta",
+    "prompt": "¿Cuál es la contribución habitual del vómer?",
+    "answer": "Forma gran parte del sector óseo posteroinferior del tabique."
+  },
+  {
+    "id": "22-h-oral",
+    "bolilla": 22,
+    "topic": "Etmoides y Vómer",
+    "kind": "oral",
+    "prompt": "Etmoides y Vómer. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Etmoides con lámina cribosa, crista galli, lámina perpendicular y laberintos. El vómer forma buena parte del tabique óseo posteroinferior.\n\nEtmoides y Vómer: Etmoides: hueso neumático e impar en la fosa anterior. Lámina cribosa horizontal (perforada por el I par) con la crista galli; lámina perpendicular vertical (forma parte superior del tabique nasal); masas laterales con laberintos etmoidales y cornetes superior y medio. Vómer: lámina ósea impar vertical delgada que forma la porción posteroinferior del tabique nasal. Articula arriba con la cresta esfenoidal en esquindilesis."
+  },
+  {
+    "id": "22-a-1",
+    "bolilla": 22,
+    "topic": "Coxofemoral",
+    "kind": "corta",
+    "prompt": "¿Cómo se llama la unión fibrosa que cruza la incisura acetabular?",
+    "answer": "Ligamento transverso del acetábulo."
+  },
+  {
+    "id": "22-a-2",
+    "bolilla": 22,
+    "topic": "Coxofemoral",
+    "kind": "corta",
+    "prompt": "¿Qué estructura vascular puede recorrer el ligamento de la cabeza femoral?",
+    "answer": "Una rama acetabular, comúnmente de la arteria obturatriz, cuyo aporte es variable."
+  },
+  {
+    "id": "22-a-oral",
+    "bolilla": 22,
+    "topic": "Coxofemoral",
+    "kind": "oral",
+    "prompt": "Coxofemoral. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Ubicá escotadura acetabular, ligamento transverso y ligamento de la cabeza. Nombrá los ligamentos capsulares y recordá el aporte retinacular principal a la cabeza.\n\nCoxofemoral: Enartrosis multiaxial entre la cabeza del fémur y el acetábulo pélvico; reforzada por el ligamento de Bertin."
+  },
+  {
+    "id": "22-m-1",
+    "bolilla": 22,
+    "topic": "Escalenos y Esternocleidomastoideo",
+    "kind": "corta",
+    "prompt": "¿Qué pasa entre los escalenos anterior y medio y qué vaso queda por delante?",
+    "answer": "Arteria subclavia y plexo braquial entre ambos; vena subclavia anterior al escaleno anterior."
+  },
+  {
+    "id": "22-m-2",
+    "bolilla": 22,
+    "topic": "Escalenos y Esternocleidomastoideo",
+    "kind": "corta",
+    "prompt": "Al contraerse de un solo lado, ¿hacia dónde rota la cara el esternocleidomastoideo?",
+    "answer": "Hacia el lado contralateral."
+  },
+  {
+    "id": "22-m-oral",
+    "bolilla": 22,
+    "topic": "Escalenos y Esternocleidomastoideo",
+    "kind": "oral",
+    "prompt": "Escalenos y Esternocleidomastoideo. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Plexo braquial y subclavia arterial entre escaleno anterior y medio. Vena subclavia por delante del anterior. El esternocleidomastoideo gira la cara hacia el lado opuesto y recibe XI.\n\nEscalenos y Esternocleidomastoideo: Escalenos (anterior, medio y posterior): desde tubérculos de transversas cervicales a la 1ª costilla (ant. y medio) y 2ª costilla (post.). Entre escaleno anterior y medio está el desfiladero interescalénico, por donde pasan la Arteria Subclavia y los troncos del Plexo Braquial (la vena subclavia pasa anterior al escaleno anterior). ECM: apófisis mastoides a manubrio esternal y clavícula; flexiona, inclina y rota la cabeza (inervado por N. Accesorio XI)."
+  },
+  {
+    "id": "22-o-1",
+    "bolilla": 22,
+    "topic": "Ovarios",
+    "kind": "corta",
+    "prompt": "¿Qué ligamento lleva los vasos ováricos hacia la pared pélvica?",
+    "answer": "Ligamento suspensorio del ovario o infundibulopélvico."
+  },
+  {
+    "id": "22-o-2",
+    "bolilla": 22,
+    "topic": "Ovarios",
+    "kind": "corta",
+    "prompt": "¿De dónde nacen las arterias ováricas?",
+    "answer": "De la aorta abdominal."
+  },
+  {
+    "id": "22-o-oral",
+    "bolilla": 22,
+    "topic": "Ovarios",
+    "kind": "oral",
+    "prompt": "Ovarios. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Ubicá polos tubárico y uterino, hilio y mesovario. Ligamento propio hacia útero y suspensorio hacia pared lateral con vasos ováricos, procedentes de la aorta.\n\nOvarios: Gónada femenina en la pared lateral de la pelvis menor en la fosa ovárica de Krause (delimitada por vasos ilíacos externos arriba, ilíacos internos y uréter atrás, y ligamento ancho adelante). Fijado por el ligamento suspensorio del ovario (infundibulopélvico, conduce los vasos ováricos) y ligamento propio del ovario (útero-ovárico). Irrigado por la arteria ovárica de la aorta."
+  },
+  {
+    "id": "22-t-1",
+    "bolilla": 22,
+    "topic": "Canal del Pulso y Canal de Guyon",
+    "kind": "corta",
+    "prompt": "¿A qué lado del tendón del flexor radial del carpo se palpa la radial distal?",
+    "answer": "Lateral o radial al tendón."
+  },
+  {
+    "id": "22-t-2",
+    "bolilla": 22,
+    "topic": "Canal del Pulso y Canal de Guyon",
+    "kind": "corta",
+    "prompt": "¿Qué dos referencias óseas permiten ubicar Guyon?",
+    "answer": "Pisiforme medial y gancho del ganchoso lateral."
+  },
+  {
+    "id": "22-t-oral",
+    "bolilla": 22,
+    "topic": "Canal del Pulso y Canal de Guyon",
+    "kind": "oral",
+    "prompt": "Canal del Pulso y Canal de Guyon. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Palpá la radial distal lateral al tendón flexor radial del carpo. En el lado cubital, Guyon deja pasar nervio y arteria cubitales cerca de pisiforme y gancho del ganchoso.\n\nCanal del Pulso y Canal de Guyon: Canal del pulso radial lateral (entre braquiorradial y flexor radial del carpo) y Canal de Guyon cubital medial (sobre el hueso pisiforme con vasos y nervio cubital)."
+  },
+  {
+    "id": "22-n-1",
+    "bolilla": 22,
+    "topic": "Pares Craneales XII y IV",
+    "kind": "corta",
+    "prompt": "¿Qué músculo de la lengua es la excepción clásica a la inervación por XII?",
+    "answer": "Palatogloso, inervado por el vago a través del plexo faríngeo."
+  },
+  {
+    "id": "22-n-2",
+    "bolilla": 22,
+    "topic": "Pares Craneales XII y IV",
+    "kind": "corta",
+    "prompt": "¿Qué músculo inerva el IV y por qué abertura entra a la órbita?",
+    "answer": "Oblicuo superior; fisura orbitaria superior."
+  },
+  {
+    "id": "22-n-oral",
+    "bolilla": 22,
+    "topic": "Pares Craneales XII y IV",
+    "kind": "oral",
+    "prompt": "Pares Craneales XII y IV. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "XII sale por el conducto hipogloso e inerva la musculatura lingual salvo el palatogloso. IV pasa por la fisura superior e inerva oblicuo superior.\n\nPares Craneales XII y IV: XII Hipogloso: motor somático puro, núcleo en bulbo, sale por el conducto del hipogloso (agujero condíleo anterior) e inerva todos los músculos intrínsecos y extrínsecos de la lengua (excepto el palatogloso). IV Troclear: motor puro del músculo oblicuo superior ocular, origen en colículo inferior del mesencéfalo."
+  },
+  {
+    "id": "23-h-1",
+    "bolilla": 23,
+    "topic": "Tibia",
+    "kind": "corta",
+    "prompt": "¿Qué accidente de la tibia recibe el ligamento patelar?",
+    "answer": "Tuberosidad tibial."
+  },
+  {
+    "id": "23-h-2",
+    "bolilla": 23,
+    "topic": "Tibia",
+    "kind": "corta",
+    "prompt": "¿Qué extremo forma el maléolo medial?",
+    "answer": "El distal de la tibia."
+  },
+  {
+    "id": "23-h-oral",
+    "bolilla": 23,
+    "topic": "Tibia",
+    "kind": "oral",
+    "prompt": "Tibia. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Cóndilos y eminencia intercondílea proximales, tuberosidad tibial anterior, borde anterior palpable y maléolo medial distal.\n\nTibia: Hueso largo medial de la pierna. Proximal: platillos tibiales medial y lateral (separados por la eminencia intercondílea / espinas tibiales) y tuberosidad anterior de la tibia (fijación del ligamento rotuliano). Diáfisis prismática triangular con borde anterior cortante (espinilla) y cara posterior con la línea del sóleo. Distal: maléolo medial."
+  },
+  {
+    "id": "23-a-1",
+    "bolilla": 23,
+    "topic": "Glenohumeral",
+    "kind": "corta",
+    "prompt": "¿Qué músculos participan típicamente en la abducción glenohumeral y qué se suma al elevar más el brazo?",
+    "answer": "Supraespinoso y deltoides, con rotación superior escapular por serrato anterior y trapecio para continuar la elevación."
+  },
+  {
+    "id": "23-a-2",
+    "bolilla": 23,
+    "topic": "Glenohumeral",
+    "kind": "corta",
+    "prompt": "¿Qué ligamento une el proceso coracoides con la región superior del húmero proximal y refuerza la cápsula?",
+    "answer": "Coracohumeral."
+  },
+  {
+    "id": "23-a-oral",
+    "bolilla": 23,
+    "topic": "Glenohumeral",
+    "kind": "oral",
+    "prompt": "Glenohumeral. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Repasá superficies, labrum y cápsula. Usá el ejemplo de la abducción para distinguir inicio por supraespinoso, continuación por deltoides y rotación escapular para elevar más el brazo.\n\nGlenohumeral: Enartrosis esferoidea de hombro con labrum y cápsula reforzada por el manguito rotador."
+  },
+  {
+    "id": "23-m-1",
+    "bolilla": 23,
+    "topic": "Recto del abdomen y vaina de los rectos",
+    "kind": "corta",
+    "prompt": "¿Cómo se distribuyen las aponeurosis alrededor del recto debajo de la línea arqueada?",
+    "answer": "Las de los tres músculos anchos pasan por delante; detrás se encuentra la fascia transversalis."
+  },
+  {
+    "id": "23-m-2",
+    "bolilla": 23,
+    "topic": "Recto del abdomen y vaina de los rectos",
+    "kind": "corta",
+    "prompt": "¿Qué forma la línea alba entre ambos rectos?",
+    "answer": "El entrecruzamiento y la unión medial de las aponeurosis de la pared anterolateral."
+  },
+  {
+    "id": "23-m-oral",
+    "bolilla": 23,
+    "topic": "Recto del abdomen y vaina de los rectos",
+    "kind": "oral",
+    "prompt": "Recto del abdomen y vaina de los rectos. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Recto desde pubis hacia xifoides y cartílagos costales. Sobre la línea arqueada, el oblicuo interno se divide alrededor del recto. Debajo, las tres aponeurosis pasan por delante y queda fascia transversalis por detrás.\n\nRecto del abdomen y vaina de los rectos: Recto del abdomen: músculo poligástrico desde crestas del pubis hasta cartílagos costales 5-7 y apófisis xifoides; flexiona el tronco (intercostales T7-T12). Vaina de los rectos: Por encima de la línea arqueada de Douglas: lámina anterior (oblicuo externo + hoja ant. de oblicuo interno) y posterior (hoja post. de oblicuo interno + aponeurosis de transverso). Por debajo de la línea arqueada: todas las aponeurosis pasan por DELANTE del recto; la cara posterior queda en contacto directo solo con la fascia transversalis y peritoneo."
+  },
+  {
+    "id": "23-o-1",
+    "bolilla": 23,
+    "topic": "Escroto y Testículo",
+    "kind": "corta",
+    "prompt": "Ordená el transporte desde túbulos seminíferos hasta epidídimo.",
+    "answer": "Túbulos seminíferos, túbulos rectos, rete testis, conductillos eferentes y epidídimo."
+  },
+  {
+    "id": "23-o-2",
+    "bolilla": 23,
+    "topic": "Escroto y Testículo",
+    "kind": "corta",
+    "prompt": "¿Qué cápsula fibrosa envuelve al testículo y emite tabiques hacia su interior?",
+    "answer": "Túnica albugínea."
+  },
+  {
+    "id": "23-o-oral",
+    "bolilla": 23,
+    "topic": "Escroto y Testículo",
+    "kind": "oral",
+    "prompt": "Escroto y Testículo. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Desde piel y dartos distinguí fascias espermáticas y túnica vaginal. Bajo la túnica albugínea, los lobulillos contienen túbulos seminíferos. Seguí rete testis, conductillos eferentes y epidídimo.\n\nEscroto y Testículo: Escroto: bolsa cutánea multilaminar (piel, dartos contráctil, fascia espermática externa, cremáster derivado del oblicuo interno con reflejo cremastérico, fascia espermática interna y túnica vaginal serosa). Testículo: gónada masculina envuelta por la túnica albugínea. Parénquima con lobulillos y túbulos seminíferos (espermatogénesis) que drenan en la rete testis y epidídimo. Irrigado por la arteria testicular (aorta abdominal)."
+  },
+  {
+    "id": "23-t-1",
+    "bolilla": 23,
+    "topic": "Arteria Facial",
+    "kind": "corta",
+    "prompt": "¿De qué arteria nace la facial?",
+    "answer": "Carótida externa."
+  },
+  {
+    "id": "23-t-2",
+    "bolilla": 23,
+    "topic": "Arteria Facial",
+    "kind": "corta",
+    "prompt": "¿Dónde se palpa sobre el borde mandibular?",
+    "answer": "Por delante del borde anterior del masetero."
+  },
+  {
+    "id": "23-t-oral",
+    "bolilla": 23,
+    "topic": "Arteria Facial",
+    "kind": "oral",
+    "prompt": "Arteria Facial. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Rama de carótida externa. Rodea el borde inferior de mandíbula por delante del masetero. Emite ramas labiales y termina clásicamente como angular.\n\nArteria Facial: Rama anterior de la arteria carótida externa en el triángulo carotídeo. Cruza profunda al digástrico y estilohioideo, pasa por la celda submandibular, contornea el borde inferior de la mandíbula por delante del masetero (donde se hace palpable) y asciende tortuosa por la comisura labial y surco nasogeniano hasta el ángulo interno del ojo como arteria angular."
+  },
+  {
+    "id": "23-n-1",
+    "bolilla": 23,
+    "topic": "Médula Espinal",
+    "kind": "corta",
+    "prompt": "¿Dónde se encuentra la sustancia gris en el corte transversal de la médula?",
+    "answer": "Central, con astas, rodeada por sustancia blanca."
+  },
+  {
+    "id": "23-n-2",
+    "bolilla": 23,
+    "topic": "Médula Espinal",
+    "kind": "corta",
+    "prompt": "¿Qué tipo de somas predominan en el asta anterior?",
+    "answer": "Motoneuronas somáticas."
+  },
+  {
+    "id": "23-n-oral",
+    "bolilla": 23,
+    "topic": "Médula Espinal",
+    "kind": "oral",
+    "prompt": "Médula Espinal. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Ubicá intumescencias, cono y cauda. En corte, distinguí astas anteriores motoras, posteriores sensitivas y laterales simpáticas en niveles toracolumbares.\n\nMédula Espinal: Vías motoras descendentes (haz corticoespinal lateral piramidal) y vías sensitivas ascendentes (haz espinotalámico para dolor/temperatura, y cordones posteriores para tacto discriminativo y propiocepción)."
+  },
+  {
+    "id": "24-h-1",
+    "bolilla": 24,
+    "topic": "Huesos del pie (Tarso y Metatarso)",
+    "kind": "corta",
+    "prompt": "Enumerá los siete huesos del tarso.",
+    "answer": "Astrágalo, calcáneo, navicular, cuboides y tres cuneiformes."
+  },
+  {
+    "id": "24-h-2",
+    "bolilla": 24,
+    "topic": "Huesos del pie (Tarso y Metatarso)",
+    "kind": "corta",
+    "prompt": "¿Cómo se numera la serie metatarsiana de medial a lateral?",
+    "answer": "Del primer metatarsiano junto al hallux al quinto en el borde lateral."
+  },
+  {
+    "id": "24-h-oral",
+    "bolilla": 24,
+    "topic": "Huesos del pie (Tarso y Metatarso)",
+    "kind": "oral",
+    "prompt": "Huesos del pie (Tarso y Metatarso). Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Siete tarsianos: astrágalo, calcáneo, navicular, cuboides y tres cuneiformes. Cinco metatarsianos numerados de medial a lateral. Reconocé base, cuerpo y cabeza.\n\nHuesos del pie (Tarso y Metatarso): Tarso (7 huesos): fila posterior con astrágalo (talus) y calcáneo; fila anterior con navicular (escafoides), cuboides y 3 cuneiformes (medial, intermedio, lateral). Metatarso: 5 metatarsianos numerados I al V de medial a lateral. Forman los arcos longitudinal medial, longitudinal lateral y transverso para la bipedestación y marcha."
+  },
+  {
+    "id": "24-a-1",
+    "bolilla": 24,
+    "topic": "Radiocarpiana",
+    "kind": "corta",
+    "prompt": "¿Qué relación tiene el pisiforme con la articulación radiocarpiana principal?",
+    "answer": "No participa directamente en ella. Se articula con el piramidal."
+  },
+  {
+    "id": "24-a-2",
+    "bolilla": 24,
+    "topic": "Radiocarpiana",
+    "kind": "corta",
+    "prompt": "¿Qué superficie se interpone entre ulna y fila proximal del carpo?",
+    "answer": "El disco articular distal."
+  },
+  {
+    "id": "24-a-oral",
+    "bolilla": 24,
+    "topic": "Radiocarpiana",
+    "kind": "oral",
+    "prompt": "Radiocarpiana. Nombrá tipo, superficies, medios de unión y movimientos.",
+    "answer": "Nombrá las superficies proximales y distales y explicá la relación indirecta del cúbito con el carpo por el disco.\n\nRadiocarpiana: Diartrosis condílea elipsoidea biaxial de la muñeca."
+  },
+  {
+    "id": "24-m-1",
+    "bolilla": 24,
+    "topic": "Manguito rotador",
+    "kind": "corta",
+    "prompt": "¿Qué tres tendones del manguito llegan al tubérculo mayor y cuál al menor?",
+    "answer": "Supraespinoso, infraespinoso y redondo menor al mayor. Subescapular al menor."
+  },
+  {
+    "id": "24-m-2",
+    "bolilla": 24,
+    "topic": "Manguito rotador",
+    "kind": "corta",
+    "prompt": "¿Qué dos componentes del manguito son rotadores laterales especialmente importantes?",
+    "answer": "Infraespinoso y redondo menor."
+  },
+  {
+    "id": "24-m-oral",
+    "bolilla": 24,
+    "topic": "Manguito rotador",
+    "kind": "oral",
+    "prompt": "Manguito rotador. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Usá «SITS»: supraespinoso, infraespinoso, teres menor y subescapular. Los tres primeros llegan al tubérculo mayor y el subescapular al menor. Todos contribuyen a centrar la cabeza humeral.\n\nManguito rotador: Conjunto de cuatro músculos que coaptan y estabilizan dinámicamente la cabeza humeral en la cavidad glenoidea: Supraespinoso: inicia la abducción del brazo (N. Supraescapular). Infraespinoso y Redondo menor: rotadores laterales/externos del brazo (N. Supraescapular y N. Axilar respectivamente). Subescapular: fosa subescapular al troquín; rotador medial/interno del brazo (N. Subescapulares superior e inferior)."
+  },
+  {
+    "id": "24-o-1",
+    "bolilla": 24,
+    "topic": "Tráquea",
+    "kind": "corta",
+    "prompt": "¿A qué nivel aproximado comienza la tráquea y dónde está la carina?",
+    "answer": "Comienza bajo el cricoides hacia C6 y se bifurca cerca del plano T4–T5 en condiciones habituales."
+  },
+  {
+    "id": "24-o-2",
+    "bolilla": 24,
+    "topic": "Tráquea",
+    "kind": "corta",
+    "prompt": "¿Qué estructura ocupa la abertura posterior de los cartílagos traqueales?",
+    "answer": "El músculo traqueal con tejido fibroelástico posterior."
+  },
+  {
+    "id": "24-o-oral",
+    "bolilla": 24,
+    "topic": "Tráquea",
+    "kind": "oral",
+    "prompt": "Tráquea. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Desde el borde inferior del cricoides hacia C6 hasta la carina, alrededor del plano del ángulo esternal. Anillos cartilaginosos abiertos atrás, músculo traqueal posterior y esófago por detrás.\n\nTráquea: Tubo fibrocartilaginoso de 10-12 cm desde C6 hasta T5 (carina traqueal) en cuello y mediastino superior. Formada por 16-20 anillos cartilaginosos incompletos en 'C' cerrados posteriormente por el músculo traqueal liso en relación con el esófago. Epitelio pseudoestratificado cilíndrico ciliado."
+  },
+  {
+    "id": "24-t-1",
+    "bolilla": 24,
+    "topic": "Celda Parotídea",
+    "kind": "corta",
+    "prompt": "Ordená de superficial a profundo los tres elementos que atraviesan la parótida.",
+    "answer": "Nervio facial, vena retromandibular y arteria carótida externa."
+  },
+  {
+    "id": "24-t-2",
+    "bolilla": 24,
+    "topic": "Celda Parotídea",
+    "kind": "corta",
+    "prompt": "¿Qué músculo perfora el conducto parotídeo antes de abrirse en el vestíbulo?",
+    "answer": "Buccinador."
+  },
+  {
+    "id": "24-t-oral",
+    "bolilla": 24,
+    "topic": "Celda Parotídea",
+    "kind": "oral",
+    "prompt": "Celda Parotídea. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Entre rama mandibular y región mastoidea. Dentro de la glándula, de superficial a profundo, ubicá plexo facial, vena retromandibular y carótida externa. El conducto cruza masetero y perfora buccinador.\n\nCelda Parotídea: Celda osteofibrosa en la región retromandibular. Límites: Anterior (rama ascendente de la mandíbula, masetero y pterigoideo medial), Posterior (apófisis mastoides y ECM), Superior (conducto auditivo externo y ATM). Contenido: Glándula parótida atravesada de medial a profundo por: Arteria Carótida Externa, Vena Retromandibular y el Nervio Facial (VII) con su plexo terminal intraparotídeo."
+  },
+  {
+    "id": "24-n-1",
+    "bolilla": 24,
+    "topic": "Pares Craneales V y XII",
+    "kind": "corta",
+    "prompt": "¿Qué rama lleva sensibilidad general de la porción anterior de la lengua?",
+    "answer": "Nervio lingual, rama de V3."
+  },
+  {
+    "id": "24-n-2",
+    "bolilla": 24,
+    "topic": "Pares Craneales V y XII",
+    "kind": "corta",
+    "prompt": "¿Qué nervio moviliza el geniogloso?",
+    "answer": "XII."
+  },
+  {
+    "id": "24-n-oral",
+    "bolilla": 24,
+    "topic": "Pares Craneales V y XII",
+    "kind": "oral",
+    "prompt": "Pares Craneales V y XII. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "V cubre sensibilidad facial y masticación. XII controla la mayoría de movimientos linguales. Relacioná la rama lingual de V3 con sensibilidad general y el XII con función motora.\n\nPares Craneales V y XII: V Trigémino: gran par craneal mixto de la sensibilidad de la cabeza y motilidad masticatoria. XII Hipogloso: par craneal motor puro originado en el bulbo que sale por el conducto hipogloso para inervar todos los músculos intrínsecos y extrínsecos de la lengua."
+  },
+  {
+    "id": "25-h-1",
+    "bolilla": 25,
+    "topic": "Base del cráneo: Exocráneo",
+    "kind": "corta",
+    "prompt": "¿Qué aberturas nasales posteriores se observan en la base externa del cráneo?",
+    "answer": "Las coanas."
+  },
+  {
+    "id": "25-h-2",
+    "bolilla": 25,
+    "topic": "Base del cráneo: Exocráneo",
+    "kind": "corta",
+    "prompt": "¿Qué contenido principal asociás con foramen yugular y conducto hipogloso?",
+    "answer": "Yugular con IX, X y XI y drenaje venoso; conducto hipogloso con XII."
+  },
+  {
+    "id": "25-h-oral",
+    "bolilla": 25,
+    "topic": "Base del cráneo: Exocráneo",
+    "kind": "oral",
+    "prompt": "Base del cráneo: Exocráneo. Ubicá y orientá la estructura. Describí sus accidentes y relaciones.",
+    "answer": "Recorré paladar, coanas y pterigoides, región temporal y zona occipital. Ubicá foramen magno, yugular, orificio carotídeo externo y conducto hipogloso. Asociá cada uno a su contenido principal.\n\nBase del cráneo: Exocráneo: Visión inferior externa del cráneo. Dividida en 3 zonas por las líneas bicigomática y bimastoidea: Zona facial (anterior): paladar duro óseo y orificios de las coanas nasales. Zona yugular (media): foramen oval, foramen espinoso, orificio del conducto carotídeo, foramen yugular y apófisis estiloides. Zona occipital (posterior): foramen magno, cóndilos del occipital, apófisis mastoides y líneas nucales."
+  },
+  {
+    "id": "25-m-1",
+    "bolilla": 25,
+    "topic": "Dorsal Ancho y Serrato Anterior",
+    "kind": "corta",
+    "prompt": "¿Qué nervio inerva dorsal ancho y cuál serrato anterior?",
+    "answer": "Toracodorsal y torácico largo, respectivamente."
+  },
+  {
+    "id": "25-m-2",
+    "bolilla": 25,
+    "topic": "Dorsal Ancho y Serrato Anterior",
+    "kind": "corta",
+    "prompt": "¿Por qué una falla del serrato dificulta elevar el miembro superior?",
+    "answer": "Porque se pierde parte de la rotación superior y fijación escapular contra la pared torácica."
+  },
+  {
+    "id": "25-m-oral",
+    "bolilla": 25,
+    "topic": "Dorsal Ancho y Serrato Anterior",
+    "kind": "oral",
+    "prompt": "Dorsal Ancho y Serrato Anterior. Explicá ubicación, inserciones, inervación y acción.",
+    "answer": "Dorsal ancho extiende, aduce y rota medialmente el brazo, con nervio toracodorsal. Serrato anterior protruye y rota superiormente la escápula, con nervio torácico largo.\n\nDorsal Ancho y Serrato Anterior: Dorsal ancho: espinosas T7-L5, cresta sacra, cresta ilíaca y fascia toracolumbar hasta la cresta del tubérculo menor / fondo de la corredera bicipital del húmero; aductor, extensor y rotador medial del brazo (Nervio Toracodorsal C6-C8). Serrato anterior (mayor): caras laterales de costillas 1ª a 9ª hacia el labio anterior del borde medial de la escápula; fija y protruye la escápula (Nervio Torácico Largo de Charles Bell)."
+  },
+  {
+    "id": "25-o-1",
+    "bolilla": 25,
+    "topic": "Trompa Uterina",
+    "kind": "corta",
+    "prompt": "Ordená las porciones de la trompa desde el útero al ovario.",
+    "answer": "Uterina o intramural, istmo, ampolla e infundíbulo con fimbrias."
+  },
+  {
+    "id": "25-o-2",
+    "bolilla": 25,
+    "topic": "Trompa Uterina",
+    "kind": "corta",
+    "prompt": "¿En qué repliegue del ligamento ancho se aloja la trompa uterina?",
+    "answer": "Mesosálpinx."
+  },
+  {
+    "id": "25-o-oral",
+    "bolilla": 25,
+    "topic": "Trompa Uterina",
+    "kind": "oral",
+    "prompt": "Trompa Uterina. Describí ubicación, partes, relaciones, vasos o drenaje.",
+    "answer": "Porción uterina, istmo, ampolla e infundíbulo con fimbrias. Va por el mesosálpinx y se abre hacia la cavidad peritoneal. La fecundación suele ocurrir en la ampolla.\n\nTrompa Uterina: Conducto muscular de ~10-12 cm dentro del ligamento ancho. Porciones de lateral a medial: Infundíbulo (pabellón con fimbrias en contacto con el ovario), Ampolla (sitio más frecuente de fecundación), Istmo (estrecho) y Porción uterina (intramural)."
+  },
+  {
+    "id": "25-t-1",
+    "bolilla": 25,
+    "topic": "Espacios Axilares",
+    "kind": "corta",
+    "prompt": "Compará el contenido de espacio cuadrangular, triangular e intervalo triangular.",
+    "answer": "Cuadrangular: axilar y circunfleja humeral posterior. Triangular: circunfleja escapular. Intervalo: radial y braquial profunda."
+  },
+  {
+    "id": "25-t-2",
+    "bolilla": 25,
+    "topic": "Espacios Axilares",
+    "kind": "corta",
+    "prompt": "¿Qué músculo forma el borde inferior del espacio cuadrangular?",
+    "answer": "Redondo mayor."
+  },
+  {
+    "id": "25-t-oral",
+    "bolilla": 25,
+    "topic": "Espacios Axilares",
+    "kind": "oral",
+    "prompt": "Espacios Axilares. De una región, explicá límites y contenido. De un vaso o nervio, seguí origen, trayecto y ramas.",
+    "answer": "Cuadrangular con nervio axilar y arteria circunfleja humeral posterior. Triangular con arteria circunfleja escapular. Intervalo triangular con radial y arteria braquial profunda. Ubicá redondos, cabeza larga del tríceps y húmero para diferenciarlos.\n\nEspacios Axilares: Espacio axilar lateral o Cuadrilátero de Velpeau (Nervio axilar y vasos circunflejos humerales posteriores), Espacio axilar inferior o Triángulo de Gutiérrez (Nervio radial y arteria braquial profunda) y Triángulo Omotricipital medial (Arteria circunfleja de la escápula)."
+  },
+  {
+    "id": "25-n-1",
+    "bolilla": 25,
+    "topic": "Cerebro: Configuración Externa",
+    "kind": "corta",
+    "prompt": "¿Sobre qué cara ubicás el surco calcarino y con qué lóbulo se asocia?",
+    "answer": "Cara medial del hemisferio, en el lóbulo occipital."
+  },
+  {
+    "id": "25-n-2",
+    "bolilla": 25,
+    "topic": "Cerebro: Configuración Externa",
+    "kind": "corta",
+    "prompt": "¿Qué surco separa los giros precentral y poscentral?",
+    "answer": "Surco central."
+  },
+  {
+    "id": "25-n-oral",
+    "bolilla": 25,
+    "topic": "Cerebro: Configuración Externa",
+    "kind": "oral",
+    "prompt": "Cerebro: Configuración Externa. Ubicá la estructura. Explicá su organización, función y relaciones.",
+    "answer": "Orientá caras lateral, medial e inferior. Dibujá surco central y lateral, ubicá ínsula en profundidad y señalá los giros precentral y poscentral.\n\nCerebro - Configuración Externa: Hemisferios cerebrales con surcos primarios: Cisura lateral de Silvio, Cisura central de Rolando y Cisura parietooccipital. Giros precentral (motor) y poscentral (sensitivo). Lóbulos frontal, parietal, temporal, occipital, insular y límbico."
+  }
+]

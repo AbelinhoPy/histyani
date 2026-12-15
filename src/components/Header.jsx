@@ -3,6 +3,7 @@ import { Microscope, Brain, Clock, GitCompare, BookOpen, GraduationCap, Heart, S
 
 export default function Header({ activeTab, setActiveTab, stats }) {
   const tabs = [
+    { id: 'anatomia', label: 'Anatomía', icon: BookOpen, badge: '25 bolillas' },
     { id: 'final', label: 'Examen Final', icon: GraduationCap, badge: '431 Teórico' },
     { id: 'profe', label: 'Simulador Profe', icon: Sparkles, badge: '66 Láminas' },
     { id: 'atlas', label: 'Atlas & Preparados', icon: Microscope, badge: 'Histology Guide' },
@@ -60,14 +61,14 @@ export default function Header({ activeTab, setActiveTab, stats }) {
         </div>
 
         {/* Tab Navigation */}
-        <nav className="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0 scrollbar-none">
+        <nav className="flex items-center gap-1.5 min-w-0 max-w-full overflow-x-auto pb-1 md:pb-0 scrollbar-none">
           {tabs.map((tab) => {
             const Icon = tab.icon;
             const isActive = activeTab === tab.id;
             return (
               <button
                 key={tab.id}
-                onClick={() => setActiveTab(tab.id)}
+                aria-current={isActive ? "page" : undefined} onClick={() => setActiveTab(tab.id)}
                 className={`flex items-center gap-2 px-3 py-2 rounded-lg text-xs md:text-sm font-semibold transition-all whitespace-nowrap cursor-pointer ${
                   isActive
                     ? 'bg-gradient-to-r from-pink-600 to-indigo-600 text-white shadow-sm shadow-pink-500/20'

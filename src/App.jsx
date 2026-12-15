@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, lazy, Suspense } from 'react';
 import Header from './components/Header';
 import AtlasViewer from './components/AtlasViewer';
 import DeepTutor from './components/DeepTutor';
@@ -10,8 +10,10 @@ import FinalExamView from './components/FinalExamView';
 import { SLIDES_DATA } from './data/slidesData';
 import { Heart, Sparkles, BookOpen, Microscope, Flame } from 'lucide-react';
 
+const AnatomyView = lazy(() => import('./components/AnatomyView'));
+
 export default function App() {
-  const [activeTab, setActiveTab] = useState('final');
+  const [activeTab, setActiveTab] = useState(() => window.location.hash === '#anatomia' ? 'anatomia' : 'final');
   const [selectedSlideForTutor, setSelectedSlideForTutor] = useState(null);
   
   // Persisted bookmarks
@@ -79,6 +81,11 @@ export default function App() {
 
       <main className="flex-1 pb-16">
         {activeTab === 'final' && <FinalExamView />}
+        {activeTab === 'anatomia' && (
+          <Suspense fallback={<p role="status" className="p-6">Cargando Anatomía…</p>}>
+            <AnatomyView />
+          </Suspense>
+        )}
 
         {activeTab === 'profe' && <ProfesorSimulatorView />}
 
