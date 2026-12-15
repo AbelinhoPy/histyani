@@ -72,7 +72,7 @@ function Quiz({initialBolilla}) {
   if (!current) return (
     <section className="rounded-2xl border border-slate-200 bg-white p-5">
       <h2 className="text-lg font-bold">Selección múltiple</h2>
-      <p className="mt-1 text-sm text-slate-600">Practicá una bolilla completa o elegí una ronda mezclada de diez preguntas.</p>
+      <p className="mt-1 text-sm text-slate-600">Cada bolilla tiene entre 25 y 26 preguntas. También podés hacer una ronda mezclada de diez.</p>
       <label className="mt-4 block text-sm font-semibold" htmlFor="anat-unit">Banco de práctica</label>
       <select className={quiet+' mt-2 mr-2'} id="anat-unit" value={unit} onChange={e=>setUnit(e.target.value)}>
         {bolillas.map(b=><option key={b.id} value={b.id}>Bolilla {String(b.id).padStart(2,'0')}</option>)}
@@ -107,7 +107,7 @@ function Quiz({initialBolilla}) {
       </div>
       {answered && <div className="mt-4 rounded-xl bg-indigo-50 p-4" role="status">
         <p className="font-bold">{picks[position]?'Correcto':'Para repasar'}</p>
-        <p className="mt-1"><strong>Respuesta:</strong> {current.a[current.c]}</p><p className="mt-1">{current.e}</p>
+        <p className="mt-1"><strong>Respuesta:</strong> {current.a[current.c]}</p><p className="mt-1">{current.bolilla && <strong>Repaso del tema. </strong>}{current.e}</p>
         <button className={primary+' mt-3'} onClick={()=>setPosition(position+1)}>{position+1===round.length?'Ver resultado':'Siguiente'}</button>
       </div>}
     </section>
